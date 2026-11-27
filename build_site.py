@@ -25,6 +25,7 @@ import urllib.request
 from datetime import datetime, timezone
 from typing import List
 
+import audit
 import server
 import signals
 
@@ -75,6 +76,19 @@ def main() -> int:
         except Exception as exc:  # first run, or site not published yet
             print(f"No previous snapshot ({exc}); this run starts fresh.")
 
+    # Model Auditor: bring back the projection log from the last published build.
+    log = {}
+    if args.prev_snapshot_url:
+        try:
+            log_url = args.prev_snapshot_url.rsplit("/", 1)[0] + "/projection_log.json"
+            req = urllib.request.Request(log_url, headers={"User-Agent": server.UA})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                log = json.loads(resp.read().decode("utf-8"))
+        except Exception:
+            log = {}
+    projections: dict = {}
+    squads: dict = {}
+
     index = []
     for tid in ids:
         try:
@@ -92,6 +106,9 @@ def main() -> int:
             json.dump(team, fh, default=str)
         with open(os.path.join(tdir, "signals.json"), "w", encoding="utf-8") as fh:
             json.dump(sig, fh, default=str)
+        for p in team["players"] + team["squad"]:
+            projections[p["id"]] = p["xpts_next"]
+        squads[str(tid)] = [p["id"] for p in team["squad"]]
         index.append({"id": tid, "team_name": team["manager"]["team_name"], "manager": team["manager"]["manager"],
                       "overall_rank": team["manager"]["overall_rank"]})
         print(f"Built team {tid} ({team['manager']['team_name']}): GW{team['meta']['next_gw']}, {len(team['actions'])} actions.")
@@ -99,6 +116,16 @@ def main() -> int:
     if not any("error" not in t for t in index):
         print("No teams could be built.", file=sys.stderr)
         return 1
+    bootstrap = server.fpl_get("/bootstrap-static/")
+    nxt = next((e for e in bootstrap["events"] if e.get("is_next")), None)
+    if nxt and projections:
+        audit.record(log, nxt["id"], nxt["deadline_time"], projections)
+    report = audit.score(log, bootstrap, lambda gw: server.fpl_get(f"/event/{gw}/live/", ttl=3600), squads)
+    with open(os.path.join(data_dir, "projection_log.json"), "w", encoding="utf-8") as fh:
+        json.dump(log, fh)
+    with open(os.path.join(data_dir, "audit.json"), "w", encoding="utf-8") as fh:
+        json.dump(report, fh)
+    print(f"Model audit: {len(report['gameweeks'])} gameweek(s) scored; {len(log.get('gameweeks', {}))} in the log.")
     with open(os.path.join(data_dir, "teams.json"), "w", encoding="utf-8") as fh:
         json.dump({"teams": index, "repo": os.environ.get("GITHUB_REPOSITORY", "")}, fh)
     with open(os.path.join(data_dir, "build.json"), "w", encoding="utf-8") as fh:

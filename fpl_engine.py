@@ -995,6 +995,41 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             out.append(cell)
         return out
 
+    # Replacement level: what a cheap regular starter in each position projects over the horizon.
+    cheap_cap = {1: 45, 2: 45, 3: 50, 4: 55}
+    replacement: Dict[int, float] = {}
+    for pp in (1, 2, 3, 4):
+        vals = sorted(sum(xpts[i][:TRANSFER_HORIZON]) for i, el in elements.items()
+                      if pos[i] == pp and int(_f(el.get("now_cost"))) <= cheap_cap[pp]
+                      and proj.rates[i].start_rate >= 0.7 and (el.get("status") or "a") == "a")
+        replacement[pp] = vals[int(len(vals) * 0.75)] if vals else 0.0
+
+    def captain_stats(pid: int) -> Dict[str, Any]:
+        """Start probability, chance of a return (goal or assist), chance of a haul (2+), floor and ceiling."""
+        el = elements[pid]
+        r = proj.rates[pid]
+        av = availability(el, 0)
+        ps = _clip(r.start_rate * av, 0.0, 1.0)
+        lam = 0.0
+        for g in fx.get(el["team"], next_gw):
+            am, _ = proj.tm.fixture(el["team"], g["opp"], g["home"])
+            lam += (r.xg90 + r.xa90) * (r.mps / 90.0) * am
+        p_ret = ps * (1 - math.exp(-lam))
+        p_haul = ps * (1 - math.exp(-lam) * (1 + lam))
+        floor = 2.0 * ps
+        goal = proj.rules["goal"][pos[pid]]
+        ceiling = 2 + goal + 3 + 3 if pos[pid] >= 3 else 2 + proj.rules["cs"][pos[pid]] + goal + 3
+        return {"start_prob": int(round(ps * 100)), "p_return": int(round(p_ret * 100)),
+                "p_haul": int(round(p_haul * 100)), "floor": _r(floor, 1), "ceiling": ceiling}
+
+    def set_pieces(el: Dict[str, Any]) -> Dict[str, Any]:
+        out = {}
+        for key, label in (("penalties_order", "pens"), ("direct_freekicks_order", "fk"),
+                           ("corners_and_indirect_freekicks_order", "corners")):
+            if el.get(key):
+                out[label] = int(el[key])
+        return out
+
     def player_view(pid: int) -> Dict[str, Any]:
         p = elements[pid]
         t = teams.get(p["team"], {})
@@ -1029,6 +1064,10 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             "net_transfers": net,
             "price_trend": "rising" if net / owners > 0.04 and net > 20000 else "falling" if net / owners < -0.04 and net < -20000 else "",
             "cost_change_event": _price(p.get("cost_change_event")),
+            "set_pieces": set_pieces(p),
+            "start_prob": int(round(_clip(proj.rates[pid].start_rate * availability(p, 0), 0, 1) * 100)),
+            "vorp": _r(sum(xs[:TRANSFER_HORIZON]) - replacement.get(p["element_type"], 0.0), 1),
+            "ppm": _r(sum(xs[:TRANSFER_HORIZON]) / max(_f(p.get("now_cost")) / 10.0, 3.5), 2),
             "recent_starts": recent_starts(pid),
             "recent": recent_view(pid),
             "competition": (f"{competition[pid]['returner_name']} (£{competition[pid]['returner_price']:.1f}m) is fit again"
@@ -1466,7 +1505,8 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     captaincy = []
     for i in cap_list:
         pv = player_view(i)
-        captaincy.append({**pv, "eo_note": "Template pick: safe" if pv["selected"] >= 30 else "Differential: high risk, high reward" if pv["selected"] < 10 else ""})
+        captaincy.append({**pv, **captain_stats(i),
+                          "eo_note": "Template pick: safe" if pv["selected"] >= 30 else "Differential: high risk, high reward" if pv["selected"] < 10 else ""})
 
     # ---- price watch
     price_watch = [player_view(i) for i in squad if player_view(i)["price_trend"]]
@@ -1550,6 +1590,7 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             "team_value": _price(sum(elements[i]["now_cost"] for i in squad)),
             "picks_gw": eh.get("event"),
             "pending_transfers": pending_applied,
+            "replacement_level": {POS[k]: _r(v, 1) for k, v in replacement.items()},
             "notes": notes + ([f"Match data (xG by match, recent form, defensive actions): FPL-Core-Insights, GW1–{max((m['gw'] for ms in core['team_matches'].values() for m in ms), default=0)}."]
                               if core and core.get("team_matches") else ["Match-level data unavailable this run; using FPL season totals."]) + ["Free transfers are estimated from your transfer history.",
                               "Transfers you've already made for the next GW aren't visible until the deadline passes."],

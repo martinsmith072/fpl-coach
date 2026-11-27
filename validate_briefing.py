@@ -50,16 +50,27 @@ def main(path: str) -> int:
         o = t.get("outlook")
         if o is not None and not (isinstance(o, (int, float)) and -2 <= o <= 2):
             problems.append(f"teams[{i}]: outlook must be -2 to 2")
+    roles_needed = ("analyst", "fixture_planner", "risk_manager", "captain_specialist", "template_watcher",
+                    "chaos_agent", "scout", "set_piece_expert", "sentinel", "architect", "model_auditor")
     for tid, panel in (data.get("panel") or {}).items():
         if not str(tid).isdigit():
             problems.append(f"panel: keys must be FPL team IDs, got '{tid}'")
             continue
-        for role in ("analyst", "scout", "terrace", "owner", "verdict"):
-            if not panel.get(role):
-                problems.append(f"panel[{tid}]: missing '{role}'")
-        v = panel.get("verdict") or {}
-        if v and not isinstance(v, dict):
-            problems.append(f"panel[{tid}].verdict must be an object (transfers, captain, lineup, chip, summary)")
+        roles = panel.get("roles") or {}
+        for role in roles_needed:
+            r = roles.get(role)
+            if not isinstance(r, dict) or not r.get("recommendation"):
+                problems.append(f"panel[{tid}].roles.{role}: missing or has no recommendation")
+                continue
+            c = r.get("confidence")
+            if not (isinstance(c, (int, float)) and 0 <= c <= 100):
+                problems.append(f"panel[{tid}].roles.{role}: confidence must be 0-100")
+        chair = panel.get("chair") or {}
+        for key in ("summary", "verdict", "confidence"):
+            if chair.get(key) in (None, ""):
+                problems.append(f"panel[{tid}].chair: missing '{key}'")
+        if chair.get("verdict") not in (None, "act", "wait", "avoid"):
+            problems.append(f"panel[{tid}].chair.verdict must be act, wait or avoid")
     cap = data.get("captain")
     if cap is not None and not (isinstance(cap, dict) and cap.get("pick")):
         problems.append("captain must be an object with a 'pick'")

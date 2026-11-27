@@ -40,19 +40,12 @@ haven't seen it reported, don't state it. This repository is public: never write
 details or other personal information about the team owners.
 
 ## The panel (one per team in teams.json)
-For each team, write four short views (2-4 sentences each), then a verdict. Each persona should sound
-different and is allowed to disagree:
-- **analyst** (📊 pure stats, academic): the model's numbers only. Projections, xG, probabilities,
-  fixture difficulty. Run `python3 -c "import server, json; print(json.dumps(server.load_team(<ID>)['actions']))"`
-  and read the squad, captaincy and transfers to ground this. No sentiment.
-- **scout** (🔭 watches every game): roles, minutes, fitness, tactics, press-conference news, midweek
-  fatigue and rotation, set pieces, who's in form on the pitch, not just on paper.
-- **terrace** (🏟️ gut feel): derbies and rivalries, history between the clubs, momentum, banana skins,
-  motivation, old clubs, the "this one smells like a goal" instinct. Be bold and colourful but honest.
-- **owner** (💼 speaks for the team's owner): argue from their profile in `OWNERS.md` (risk appetite,
-  loyalty to good players, rank goals, mini-league rivalries). Push back on moves they'd dislike.
-- **verdict** (✅ chairs the panel): an object with `summary` (1-2 sentences on how the views were
-  weighed) and short `transfers`, `captain`, `lineup` and `chip` calls. Be decisive.
+Follow **`DECISION_ENGINE.md`** exactly: its weighted roles, advisory modules, process roles, decision
+rules and the Chair's output. Ground every number in the app's data: run
+`python3 -c "import server, json; d=server.load_team(<ID>); print(json.dumps({k: d[k] for k in ('meta','actions','lineup','captaincy','transfers','chips')}, default=str)[:20000])"`
+and read squad entries for `xpts`, `start_prob`, `vorp`, `ppm`, `set_pieces`, `recent`, `fixtures`
+(⚔ derby, ✈ midweek) and the captaincy list's `p_return`, `p_haul`, `floor` and `ceiling`.
+Read the owner's profile in `OWNERS.md` for rank target and risk appetite.
 
 ## What to write
 Players where the news says something about **whether they will start or play** this gameweek, or where
@@ -68,10 +61,29 @@ selection. Skip transfer gossip, opinion pieces without new information, and mat
   "scout_notes": ["3-6 short opinions on this gameweek: derbies, tired teams, banana skins, form."],
   "teams": [{"team": "LIV", "outlook": -1, "note": "Played in Bruges on Wednesday; derby away at 12:00."}],
   "panel": {
-    "633619": {"analyst": "…", "scout": "…", "terrace": "…", "owner": "…",
-               "verdict": {"summary": "…", "transfers": "Dovin → Trafford", "captain": "Haaland (vice Barry)",
-                           "lineup": "Start Trafford if Raya isn't confirmed", "chip": "None"}}
+    "633619": {
+      "roles": {
+        "analyst":            {"recommendation": "…", "confidence": 70, "metrics": "…", "risk": "…", "alternative": "…", "horizon": 3, "data_limits": "…"},
+        "fixture_planner":    {"…": "same fields"},
+        "risk_manager":       {"…": "same fields"},
+        "captain_specialist": {"…": "same fields, plus", "safest": "Haaland", "upside": "Barry", "vice": "Barry"},
+        "template_watcher":   {"…": "same fields"},
+        "chaos_agent":        {"…": "same fields (say 'not needed' when the team isn't too template or chasing)"},
+        "scout":              {"…": "same fields"},
+        "set_piece_expert":   {"…": "same fields"},
+        "sentinel":           {"…": "same fields"},
+        "architect":          {"…": "same fields"},
+        "model_auditor":      {"…": "same fields"}
+      },
+      "chair": {
+        "summary": "One paragraph.", "move": "Dovin → Trafford", "captain": "Haaland (vice Barry)",
+        "confidence": 70, "expected_gain": "+7.5 xPts over 5 GWs", "downside": "…",
+        "alternative": "…", "fixtures": "TRAFFORD: COV, …", "flags": "…", "fit": "…",
+        "conflicts": "Who disagreed, who won and why.", "verdict": "act"
+      }
+    }
   },
+
   "generated_at": "2026-11-20T15:04:00Z",
   "news_collected_at": "<collected_at from the news file>",
   "summary": "2-4 sentences: the most important team news for these squads.",

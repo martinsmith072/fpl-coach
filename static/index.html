@@ -176,6 +176,8 @@ details.mv[open]{border-color:var(--accent)}
 .mvx{font:700 13px "Space Grotesk",Inter,sans-serif;margin-top:3px}
 .mvn{min-width:150px}
 tr.mvdiff td{border-top:2px solid var(--line)}
+.conf{display:inline-block;width:70px;height:7px;border-radius:4px;background:var(--line);vertical-align:middle;overflow:hidden}.conf i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--accent))}
+details.persona summary{list-style:none;cursor:pointer}details.persona summary::-webkit-details-marker{display:none}details.persona summary::before{content:none}
 .persona{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}
 .ph{display:flex;gap:10px;align-items:center}
 .pic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:var(--panel);border:1px solid var(--line)}
@@ -459,6 +461,17 @@ function players(){
   <div class="note">Bold names are in your squad. ▲▼ = net transfers suggest a price change soon. “xGI/90 L6” = expected goals plus assists per 90 minutes over the last 6 league matches: the best guide to whether form is real.</div></div>`;
 }
 
+function auditCard(){
+  const A=window.AUDIT;if(!A)return "";
+  if(!(A.gameweeks||[]).length)return `<div class="card" style="margin-bottom:14px"><h2>Model audit</h2><p class="small muted">${esc(A.note||"No audit yet.")}</p></div>`;
+  const g=A.gameweeks;
+  return `<div class="card" style="margin-bottom:14px"><h2>Model audit: projected vs actual</h2>
+   <div class="scroll"><table><tr><th>GW</th><th class="num">Players</th><th class="num">Avg error</th><th class="num">Bias</th><th class="num">Top-20 proj.</th><th class="num">Top-20 actual</th><th class="num">Your squad proj./actual</th></tr>
+   ${g.map(x=>{const s=(x.squads||{})[String(D.manager.id)];return `<tr><td>GW${x.gw}</td><td class="num">${x.players}</td><td class="num">${fmt(x.mae,2)}</td><td class="num" style="color:${x.bias<0?"var(--bad)":"var(--good)"}">${x.bias>0?"+":""}${fmt(x.bias,2)}</td><td class="num">${fmt(x.top20_projected)}</td><td class="num">${fmt(x.top20_actual)}</td><td class="num">${s?`${s.projected} / ${s.actual}`:"–"}</td></tr>`}).join("")}</table></div>
+   ${(A.calibration||[]).length?`<h3>Calibration</h3><div class="small">${A.calibration.map(c=>`Projected ${c.band}: avg ${fmt(c.projected)} → actual ${fmt(c.actual)} (${c.players} players)`).join("<br>")}</div>`:""}
+   ${Object.keys(A.by_position||{}).length?`<h3>Bias by position</h3><div class="small">${Object.entries(A.by_position).map(([k,v])=>`${k}: ${v.bias>0?"+":""}${fmt(v.bias,2)} (avg error ${fmt(v.mae,2)})`).join(" · ")}</div>`:""}
+   <div class="note">Bias = actual minus projected (negative means the model was too optimistic). Projections are logged just before each deadline.</div></div>`;
+}
 function history(){
   const H=D.history,g=H.gws;
   if(!g.length)return head()+`<div class="card">No history yet.</div>`;
@@ -470,7 +483,7 @@ function history(){
    <path d="${line("points")}" fill="none" stroke="var(--accent-text)" stroke-width="2.5"/>
    ${g.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.points||0)}" r="3.5" fill="var(--accent-text)"><title>GW${x.gw}: ${x.points} pts (avg ${x.avg})</title></circle>`).join("")}
    ${g.map((x,i)=>i%2===0||g.length<12?`<text x="${X(i)}" y="${Ht-8}" text-anchor="middle">${x.gw}</text>`:"").join("")}</svg>`;
-  return head()+`<div class="grid g4" style="margin-bottom:14px">
+  return head()+auditCard()+`<div class="grid g4" style="margin-bottom:14px">
    <div class="card stat"><div class="k">Beat the average</div><div class="v">${H.totals.above_avg}/${H.totals.weeks}</div></div>
    <div class="card stat"><div class="k">Points left on bench</div><div class="v">${H.totals.bench_points}</div></div>
    <div class="card stat"><div class="k">Points spent on hits</div><div class="v">${H.totals.hits}</div></div>
@@ -499,16 +512,24 @@ function briefCard(full){
    ${rows||'<p class="small muted">Nothing affecting your players.</p>'}
    <div class="note">Written by Claude as a scout: press conferences, club and fan-site news, derbies, midweek games, form and gut feel. Start chances and outlooks (▲▼) feed into this gameweek's projections. ⚔ = derby, ✈ = played midweek.</div></div>`;
 }
+const ROLES=[["analyst","📊","Analyst","30%"],["fixture_planner","🗓️","Fixture Planner","20%"],["risk_manager","🛡️","Risk Manager","20%"],["captain_specialist","©️","Captain Specialist","15%"],["template_watcher","👥","Template Watcher","10%"],["chaos_agent","🎲","Chaos Agent","5%"],["scout","🔭","Scout","advisory"],["set_piece_expert","🎯","Set-Piece Expert","advisory"],["sentinel","🩺","Injury & Rotation Sentinel","advisory"],["architect","🏗️","Architect","process"],["model_auditor","🔍","Model Auditor","process"]];
+function confBar(c){c=Math.max(0,Math.min(100,+c||0));return `<span class="conf" title="Confidence ${c}/100"><i style="width:${c}%"></i></span><span class="small muted"> ${c}</span>`}
 function panelCard(){
   const P=(D.briefing||{}).panel;
-  if(!P)return "";
-  const roles=[["analyst","📊","The Analyst","Pure stats"],["scout","🔭","The Scout","Watches every game"],["terrace","🏟️","The Terrace","Gut feel & rivalries"],["owner","💼","The Owner","Speaks for you"]];
-  const V=P.verdict||{};
-  const vrows=[["Transfers",V.transfers],["Captain",V.captain],["Lineup",V.lineup],["Chip",V.chip]].filter(r=>r[1]);
-  return `<div class="card" style="margin-bottom:14px"><h2>The dugout: GW${D.meta.next_gw} panel</h2>
-   <div class="grid g2" style="gap:10px">${roles.map(([k,ic,name,sub])=>P[k]?`<div class="persona"><div class="ph"><span class="pic">${ic}</span><div><b>${name}</b><div class="small muted">${sub}</div></div></div><p class="small" style="margin:8px 0 0">${esc(P[k])}</p></div>`:"").join("")}</div>
-   ${vrows.length||V.summary?`<div class="verdict"><div class="ph"><span class="pic">✅</span><b>The Verdict</b></div>${V.summary?`<p class="small" style="margin:6px 0">${esc(V.summary)}</p>`:""}
-    <table>${vrows.map(r=>`<tr><td class="small muted" style="width:90px">${r[0]}</td><td class="small"><b>${esc(r[1])}</b></td></tr>`).join("")}</table></div>`:""}</div>`;
+  if(!P||!P.chair)return "";
+  const C=P.chair,R=P.roles||{};
+  const vcls={act:"good",wait:"warn",avoid:"bad"}[C.verdict]||"";
+  const rows=[["Move",C.move],["Captain",C.captain],["Expected gain",C.expected_gain],["Downside",C.downside],["Alternative",C.alternative],["Fixtures",C.fixtures],["Flags",C.flags],["Fits squad & chips?",C.fit],["Conflicts",C.conflicts]].filter(r=>r[1]);
+  const role=([k,ic,name,w])=>{const r=R[k];if(!r)return "";
+    const det=[["Metrics",r.metrics],["Risk",r.risk],["Alternative",r.alternative],["Horizon",r.horizon?`next ${r.horizon} GW${r.horizon>1?"s":""}`:""],["Data limits",r.data_limits],["Safest",r.safest],["Upside",r.upside],["Vice",r.vice]].filter(x=>x[1]);
+    return `<details class="persona"><summary><div class="ph"><span class="pic">${ic}</span><div style="flex:1"><b>${name}</b> <span class="small muted">${w}</span><div class="small">${esc(r.recommendation)}</div></div><div style="white-space:nowrap">${confBar(r.confidence)}</div></div></summary>
+     <table style="margin-top:8px">${det.map(x=>`<tr><td class="small muted" style="width:96px">${x[0]}</td><td class="small">${esc(x[1])}</td></tr>`).join("")}</table></details>`};
+  return `<div class="card" style="margin-bottom:14px"><h2>Decision engine: GW${D.meta.next_gw}</h2>
+   <div class="verdict"><div class="ph" style="justify-content:space-between;flex-wrap:wrap"><div class="ph"><span class="pic">⚖️</span><b>The Chair</b> <span class="pill ${vcls}" style="font-size:13px;text-transform:uppercase">${esc(C.verdict||"")}</span></div><div>${confBar(C.confidence)}</div></div>
+    <p class="small" style="margin:8px 0">${esc(C.summary||"")}</p>
+    <table>${rows.map(r=>`<tr><td class="small muted" style="width:120px">${r[0]}</td><td class="small"><b>${esc(r[1])}</b></td></tr>`).join("")}</table></div>
+   <h3>The panel</h3><div class="grid" style="gap:8px">${ROLES.map(role).join("")}</div>
+   <div class="note">Tap a role to see its metrics, risk, alternative, horizon and data limits. Weighted roles feed the Chair; advisory and process roles inform them.</div></div>`;
 }
 function compCard(){
   const C=D.competition||[];
@@ -645,6 +666,7 @@ async function boot(){
   if(idx||await fetch("data/team.json",{method:"HEAD",cache:"no-store"}).then(r=>r.ok).catch(()=>false)){
     TEAMS=(idx&&idx.teams)||[];REPO=(idx&&idx.repo)||"";
     STATIC=await getJSON("data/build.json").catch(()=>({}));
+    try{window.AUDIT=await getJSON("data/audit.json")}catch(e){window.AUDIT=null}
     $("#tid").classList.add("hide");$("#go").classList.add("hide");
     const want=+(new URLSearchParams(location.search).get("team")||store.get("team")||0);
     const ok=TEAMS.filter(t=>!t.error);
