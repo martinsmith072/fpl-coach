@@ -1,0 +1,289 @@
+{
+ "team": 633619,
+ "gameweeks": [
+  {
+   "gw": 3,
+   "your_points": 55,
+   "captain_you": "Haaland",
+   "captain_you_pts": 18,
+   "captain_model": "B.Fernandes",
+   "captain_model_pts": 4,
+   "captain_model_xpts": 6.92,
+   "captain_you_xpts": 5.59,
+   "xi_you_xpts": 60.2,
+   "xi_model_xpts": 61.5,
+   "xi_you": 46,
+   "xi_model": 39,
+   "your_transfers": [],
+   "model_transfer": {
+    "out": "Konsa",
+    "in": "De Cuyper",
+    "projected_3gw": 17.8,
+    "actual_gain_3gw": 10
+   }
+  },
+  {
+   "gw": 4,
+   "your_points": 83,
+   "captain_you": "Jo\u00e3o Pedro",
+   "captain_you_pts": 24,
+   "captain_model": "Haaland",
+   "captain_model_pts": 18,
+   "captain_model_xpts": 6.7,
+   "captain_you_xpts": 5.52,
+   "xi_you_xpts": 57.5,
+   "xi_model_xpts": 61.6,
+   "xi_you": 83,
+   "xi_model": 75,
+   "your_transfers": [
+    {
+     "out": "Thiago",
+     "in": "Isak",
+     "gain_3gw": 0
+    },
+    {
+     "out": "B.Fernandes",
+     "in": "Palmer",
+     "gain_3gw": 10
+    },
+    {
+     "out": "Mbeumo",
+     "in": "Rogers",
+     "gain_3gw": 7
+    }
+   ],
+   "model_transfer": {
+    "out": "Crooks",
+    "in": "Tavernier",
+    "projected_3gw": 15.6,
+    "actual_gain_3gw": 9
+   }
+  },
+  {
+   "gw": 5,
+   "your_points": 43,
+   "captain_you": "Jo\u00e3o Pedro",
+   "captain_you_pts": 0,
+   "captain_model": "Haaland",
+   "captain_model_pts": 12,
+   "captain_model_xpts": 4.95,
+   "captain_you_xpts": 3.02,
+   "xi_you_xpts": 40.8,
+   "xi_model_xpts": 44.3,
+   "xi_you": 37,
+   "xi_model": 40,
+   "your_transfers": [],
+   "model_transfer": {
+    "out": "Crooks",
+    "in": "Gibbs-White",
+    "projected_3gw": 10.1,
+    "actual_gain_3gw": 1
+   }
+  },
+  {
+   "gw": 6,
+   "your_points": 71,
+   "captain_you": "Rogers",
+   "captain_you_pts": 18,
+   "captain_model": "Haaland",
+   "captain_model_pts": 12,
+   "captain_model_xpts": 5.23,
+   "captain_you_xpts": 4.09,
+   "xi_you_xpts": 46.6,
+   "xi_model_xpts": 49.3,
+   "xi_you": 71,
+   "xi_model": 66,
+   "your_transfers": [
+    {
+     "out": "M.Sangar\u00e9",
+     "in": "Schade",
+     "gain_3gw": -3
+    },
+    {
+     "out": "Crooks",
+     "in": "Gro\u00df",
+     "gain_3gw": 8
+    },
+    {
+     "out": "Isak",
+     "in": "Thiago",
+     "gain_3gw": -5
+    }
+   ],
+   "model_transfer": {
+    "out": "Isak",
+    "in": "Barry",
+    "projected_3gw": 8.4,
+    "actual_gain_3gw": -8
+   }
+  },
+  {
+   "gw": 7,
+   "your_points": 66,
+   "captain_you": "Haaland",
+   "captain_you_pts": 26,
+   "captain_model": "Haaland",
+   "captain_model_pts": 26,
+   "captain_model_xpts": 5.04,
+   "captain_you_xpts": 5.04,
+   "xi_you_xpts": 44.5,
+   "xi_model_xpts": 45.8,
+   "xi_you": 66,
+   "xi_model": 68,
+   "your_transfers": [],
+   "model_transfer": {
+    "out": "Konsa",
+    "in": "Thomas",
+    "projected_3gw": 6.3,
+    "actual_gain_3gw": -29
+   }
+  },
+  {
+   "gw": 8,
+   "your_points": 51,
+   "captain_you": "Haaland",
+   "captain_you_pts": 16,
+   "captain_model": "Haaland",
+   "captain_model_pts": 16,
+   "captain_model_xpts": 5.5,
+   "captain_you_xpts": 5.5,
+   "xi_you_xpts": 44.6,
+   "xi_model_xpts": 46.7,
+   "xi_you": 51,
+   "xi_model": 40,
+   "your_transfers": [],
+   "model_transfer": {
+    "out": "Kayode",
+    "in": "Thomas",
+    "projected_3gw": 6.1,
+    "actual_gain_3gw": -9
+   }
+  },
+  {
+   "gw": 9,
+   "your_points": 71,
+   "captain_you": "Haaland",
+   "captain_you_pts": 4,
+   "captain_model": "Haaland",
+   "captain_model_pts": 4,
+   "captain_model_xpts": 5.89,
+   "captain_you_xpts": 5.89,
+   "xi_you_xpts": 43.7,
+   "xi_model_xpts": 44.6,
+   "xi_you": 71,
+   "xi_model": 65,
+   "your_transfers": [
+    {
+     "out": "Gomez",
+     "in": "Rayan",
+     "gain_3gw": -7
+    },
+    {
+     "out": "N.Williams",
+     "in": "De Cuyper",
+     "gain_3gw": 12
+    },
+    {
+     "out": "Jo\u00e3o Pedro",
+     "in": "N.Jackson",
+     "gain_3gw": 22
+    }
+   ],
+   "model_transfer": {
+    "out": "Jo\u00e3o Pedro",
+    "in": "Isak",
+    "projected_3gw": 10.4,
+    "actual_gain_3gw": 15
+   }
+  },
+  {
+   "gw": 10,
+   "your_points": 46,
+   "captain_you": "Haaland",
+   "captain_you_pts": 4,
+   "captain_model": "Haaland",
+   "captain_model_pts": 4,
+   "captain_model_xpts": 4.34,
+   "captain_you_xpts": 4.34,
+   "xi_you_xpts": 44.6,
+   "xi_model_xpts": 44.9,
+   "xi_you": 46,
+   "xi_model": 55,
+   "your_transfers": [],
+   "model_transfer": {
+    "out": "Kayode",
+    "in": "Van Hecke",
+    "projected_3gw": 7.7,
+    "actual_gain_3gw": 3
+   }
+  },
+  {
+   "gw": 11,
+   "your_points": 25,
+   "captain_you": "Haaland",
+   "captain_you_pts": 4,
+   "captain_model": "Haaland",
+   "captain_model_pts": 4,
+   "captain_model_xpts": 5.32,
+   "captain_you_xpts": 5.32,
+   "xi_you_xpts": 52.6,
+   "xi_model_xpts": 52.6,
+   "xi_you": 25,
+   "xi_model": 25,
+   "your_transfers": [
+    {
+     "out": "Konsa",
+     "in": "Vuskovic",
+     "gain_3gw": -1
+    },
+    {
+     "out": "Thiago",
+     "in": "Barry",
+     "gain_3gw": 2
+    }
+   ],
+   "model_transfer": {
+    "out": "Thiago",
+    "in": "Barry",
+    "projected_3gw": 12.7,
+    "actual_gain_3gw": 2
+   }
+  }
+ ],
+ "totals": {
+  "captain_model": 100,
+  "captain_you": 114,
+  "xi_model": 473,
+  "xi_you": 496,
+  "gws": 9,
+  "captain_model_xpts": 99.78713686360958,
+  "captain_you_xpts": 88.62446486584203,
+  "xi_model_xpts": 451.3414297885964,
+  "xi_you_xpts": 434.9833634436546
+ },
+ "projection_quality": {
+  "model": {
+   "players": 3916,
+   "mae": 1.64,
+   "bias": 0.35,
+   "correlation": 0.435,
+   "top_projected_avg_actual": 4.81
+  },
+  "ep_next": {
+   "players": 3916,
+   "mae": 1.81,
+   "bias": 0.08,
+   "correlation": 0.367,
+   "top_projected_avg_actual": 3.79
+  },
+  "ppg": {
+   "players": 3916,
+   "mae": 2.13,
+   "bias": -0.5,
+   "correlation": 0.277,
+   "top_projected_avg_actual": 3.5
+  }
+ },
+ "generated": "2026-11-27T14:05:43+00:00",
+ "note": "Core model only: no press-conference news or briefings existed for past weeks."
+}

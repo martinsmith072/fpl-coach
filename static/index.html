@@ -461,6 +461,20 @@ function players(){
   <div class="note">Bold names are in your squad. ▲▼ = net transfers suggest a price change soon. “xGI/90 L6” = expected goals plus assists per 90 minutes over the last 6 league matches: the best guide to whether form is real.</div></div>`;
 }
 
+function backtestCard(){
+  const B=window.BACKTEST;if(!B||!(B.gameweeks||[]).length)return "";
+  const t=B.totals,q=B.projection_quality||{};
+  const g=B.gameweeks;
+  const qrow=(k,l)=>q[k]?`<tr><td>${l}</td><td class="num">${fmt(q[k].mae,2)}</td><td class="num">${fmt(q[k].correlation,2)}</td><td class="num">${fmt(q[k].top_projected_avg_actual,2)}</td></tr>`:"";
+  return `<div class="card" style="margin-bottom:14px"><h2>Backtest: GW${g[0].gw}–${g[g.length-1].gw}</h2>
+   <p class="small muted">What the model would have recommended each week using only information available before that deadline, against what actually happened. ${esc(B.note||"")}</p>
+   <h3>Forecast accuracy (every player who featured)</h3><div class="scroll"><table><tr><th>Method</th><th class="num">Avg error</th><th class="num">Correlation</th><th class="num">Top picks' avg pts</th></tr>${qrow("model","This model")}${qrow("ep_next","FPL's own forecast")}${qrow("ppg","Points per game")}</table></div>
+   <h3>Your decisions vs the model's</h3><div class="scroll"><table><tr><th></th><th class="num">You: expected</th><th class="num">You: actual</th><th class="num">Model: expected</th><th class="num">Model: actual</th></tr>
+    <tr><td>Captain points</td><td class="num">${fmt(t.captain_you_xpts)}</td><td class="num"><b>${t.captain_you}</b></td><td class="num">${fmt(t.captain_model_xpts)}</td><td class="num"><b>${t.captain_model}</b></td></tr>
+    <tr><td>Starting XI points</td><td class="num">${fmt(t.xi_you_xpts)}</td><td class="num"><b>${t.xi_you}</b></td><td class="num">${fmt(t.xi_model_xpts)}</td><td class="num"><b>${t.xi_model}</b></td></tr></table></div>
+   <details style="margin-top:8px"><summary class="small"><b>Week by week</b></summary><div class="scroll"><table><tr><th>GW</th><th>Your captain</th><th>Model's captain</th><th class="num">XI you / model</th><th>Your transfers (3-GW gain)</th><th>Model's transfer (3-GW gain)</th></tr>
+    ${g.map(x=>`<tr><td>GW${x.gw}</td><td class="small">${esc(x.captain_you||"")} ${x.captain_you_pts}</td><td class="small">${esc(x.captain_model||"")} ${x.captain_model_pts}</td><td class="num">${x.xi_you} / ${x.xi_model}</td><td class="small">${(x.your_transfers||[]).map(m=>`${esc(m.out)}→${esc(m.in)} ${m.gain_3gw>0?"+":""}${m.gain_3gw}`).join("; ")||"–"}</td><td class="small">${x.model_transfer?`${esc(x.model_transfer.out)}→${esc(x.model_transfer.in)} ${x.model_transfer.actual_gain_3gw>0?"+":""}${x.model_transfer.actual_gain_3gw}`:"–"}</td></tr>`).join("")}</table></div></details></div>`;
+}
 function auditCard(){
   const A=window.AUDIT;if(!A)return "";
   if(!(A.gameweeks||[]).length)return `<div class="card" style="margin-bottom:14px"><h2>Model audit</h2><p class="small muted">${esc(A.note||"No audit yet.")}</p></div>`;
@@ -484,7 +498,7 @@ function history(){
    <path d="${line("points")}" fill="none" stroke="var(--accent-text)" stroke-width="2.5"/>
    ${g.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.points||0)}" r="3.5" fill="var(--accent-text)"><title>GW${x.gw}: ${x.points} pts (avg ${x.avg})</title></circle>`).join("")}
    ${g.map((x,i)=>i%2===0||g.length<12?`<text x="${X(i)}" y="${Ht-8}" text-anchor="middle">${x.gw}</text>`:"").join("")}</svg>`;
-  return head()+auditCard()+`<div class="grid g4" style="margin-bottom:14px">
+  return head()+backtestCard()+auditCard()+`<div class="grid g4" style="margin-bottom:14px">
    <div class="card stat"><div class="k">Beat the average</div><div class="v">${H.totals.above_avg}/${H.totals.weeks}</div></div>
    <div class="card stat"><div class="k">Points left on bench</div><div class="v">${H.totals.bench_points}</div></div>
    <div class="card stat"><div class="k">Points spent on hits</div><div class="v">${H.totals.hits}</div></div>
@@ -629,6 +643,7 @@ async function showTeam(id){
   $("#app").innerHTML=`<div class="empty">Loading…</div>`;
   try{D=await getJSON(base+"team.json")}catch(e){D=await getJSON("data/team.json")}
   S=await getJSON(base+"signals.json").catch(()=>getJSON("data/signals.json").catch(()=>null));
+  window.BACKTEST=await getJSON(base+"backtest.json").catch(()=>null);
   pAll.m=null;W=null;switcher();navs();render();
 }
 function switcher(){

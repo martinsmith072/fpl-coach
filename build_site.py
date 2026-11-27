@@ -134,6 +134,10 @@ def main() -> int:
         json.dump({"built": datetime.now(timezone.utc).isoformat(), "teams": ids,
                    "trigger": os.environ.get("GITHUB_EVENT_NAME", "manual")}, fh)
     shutil.copy(os.path.join(ROOT, "static", "index.html"), os.path.join(args.out, "index.html"))
+    for tid in ids:  # backtest results committed to the repo (python3 backtest.py --team ID --out backtest_ID.json)
+        src = os.path.join(ROOT, f"backtest_{tid}.json")
+        if os.path.exists(src):
+            shutil.copy(src, os.path.join(data_dir, "teams", str(tid), "backtest.json"))
     open(os.path.join(args.out, ".nojekyll"), "w").close()
     return 0
 
