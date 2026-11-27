@@ -350,6 +350,13 @@
    "call": "under",
    "model_xpts": 3.22,
    "reason": "Played 89 minutes in Vigo on Thursday night with ten men, then a Sunday lunchtime away game."
+  },
+  {
+   "id": 124,
+   "name": "Groß",
+   "call": "over",
+   "model_xpts": 4.17,
+   "reason": "Owner's captain pick: takes all Brighton set pieces, at home, near-certain to play the full game with seven teammates missing."
   }
  ]
 }
