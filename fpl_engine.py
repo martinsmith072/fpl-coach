@@ -36,7 +36,7 @@ ROLL_VALUE = 1.5  # rough value of banking a free transfer
 HIT_MARGIN = 2.0  # extra points a -4 hit must clear, because projections are uncertain
 PREFER_FEWER_MARGIN = 1.5  # a plan with more transfers must beat a smaller one by this much
 FODDER_GK_MAX = 45  # £4.5m: a backup keeper this cheap is assumed to be bench fodder
-WC_LOYALTY = 2.5  # a Wildcard only swaps a player you own if the new one is ~2.5 pts better over 5 GWs
+WC_LOYALTY = 4.0  # a Wildcard only swaps a player you own if the new one is ~4 pts better over 5 GWs
 QUALITY_PER_M = 0.25  # tie-break towards proven (pricier) players when projections are close
 
 CHIP_LABELS = {
@@ -311,6 +311,8 @@ def availability(p: Dict[str, Any], k: int) -> float:
     c = _f(c) / 100.0
     if k <= 0:
         return c
+    if status == "d" and c >= 0.5:
+        return 1.0  # a short-term doubt (50%+) is normally back within a week
     return c + (1 - c) * min(1.0, k / 3.0)
 
 
