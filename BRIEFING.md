@@ -5,13 +5,20 @@ uses each player's start chance in this gameweek's projections, so be accurate a
 
 ## Inputs
 1. `news/latest.json` on the `news-data` branch: headlines and snippets per player and club,
-   collected by the "Collect team news" workflow. Fetch it with:
+   collected by the "Collect team news" workflow. GitHub often runs scheduled jobs hours late,
+   so **start a fresh collection yourself** when the next deadline is within 36 hours and the
+   file is more than 3 hours old:
+   `gh api -X POST repos/martinsmith072/fpl-coach/actions/workflows/news.yml/dispatches -f ref=main -F 'inputs[force]=true'`
+   then check `gh api "repos/martinsmith072/fpl-coach/actions/workflows/news.yml/runs?per_page=1"`
+   every 20 seconds until it has completed (usually about a minute; give up after 5 minutes and
+   use the file you have, saying so in the summary). Then fetch it:
    `git fetch --depth=1 origin news-data && git show origin/news-data:news/latest.json > /tmp/news.json`
 2. Current FPL data (status, chance of playing, news) for context: `python3 -c "import server; ..."`
    or the `fpl_status`, `fpl_chance` and `fpl_news` fields already in the news file.
 
 ## When to stop without writing anything
-- The news file's `gameweek` is not the next FPL gameweek, or `collected_at` is more than 6 hours old.
+- The news file's `gameweek` is not the next FPL gameweek, or `collected_at` is more than 6 hours old
+  even after you tried a fresh collection (see Inputs).
 - The deadline is more than 36 hours away, or has passed.
 - `team_news.json` already exists for this gameweek and nothing material has changed since.
 

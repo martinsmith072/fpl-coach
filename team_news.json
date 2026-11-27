@@ -1,73 +1,73 @@
 {
- "gameweek": 11,
- "generated_at": "2026-11-18T17:35:26+00:00",
- "news_collected_at": "2026-11-18T17:33:48.527197+00:00",
- "summary": "Early read on Wednesday, before the press conferences. The main question is Arsenal's defence: Saliba is back to full fitness and Sky Sports frames it as Saliba or Konsa. Villa's Manzambi looks doubtful with his calf problem, while Rayan's knock on international duty isn't serious. Thiago's suspension starts against Everton, as FPL already shows. Friday's 15:00 briefing will update this after the managers have spoken.",
+ "gameweek": 12,
+ "generated_at": "2026-11-27T12:52:28+00:00",
+ "news_collected_at": "2026-11-27T12:51:27.095033+00:00",
+ "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal face Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
  "players": [
   {
-   "id": 31,
-   "name": "Konsa",
-   "start_chance": 50,
+   "id": 1,
+   "name": "Raya",
+   "start_chance": 45,
    "confidence": "medium",
-   "verdict": "Coin-flip: Sky Sports says Arteta has a selection dilemma now Saliba is fully fit, although Konsa scored for England over the break.",
+   "verdict": "Genuine doubt for Man City away: a shoulder injury that isn't serious long-term (Guardian), but FPL has him at 50% and Arteta's latest update hasn't cleared him.",
    "sources": [
     {
-     "title": "William Saliba or Ezri Konsa? Mikel Arteta has tough Arsenal selection dilemma when French defender returns to full fitness",
-     "source": "Sky Sports",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORGNDUHBmSW5hb29MVDdDb0d4dmNORk9xcjM4NEJabHEzRFBOZF9uZk0tTTloa0twNzZRM0VNTUppYVFNaWdodXJaTHJNbFBGcGI4ODdkREdvN08tc2gzc1F4dnFpby0zazgtajQ4TU9OQ1E3RjlxQlhkekJmd0tacS1zUDZ0eXF3MDJFSkw4R0kzWjNxaUNGSHo1N2xFNEs3YkdSeVFSbEs3TzlDYzRwWDdYNzNHbnhiTG9wbVREVGVZcXJJUzNvcm8yN0xOdUZ1enRJUURKV0lhRFBCRTlrdEdjZ2lOZ19FQmdPY1FjUDRhU2o4TlViX0FGeTd6UXM2?oc=5"
+     "title": "Arteta issues fresh Raya injury update ahead of Arsenal vs Man City",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVlMUnNla1NMRUlFTHNGeXNicllxQk4tT0xCSmhFM3d6ZzZGWkxSaG84dXVkV0NCOU0wVTkwUlYyMjc1dEctRm9uWFFDaG9jVFBvcEdlRkdLdEF1eEd2WHlHSHpjSW5zeGVtTmxpUmpuSDR3SVhxdTFabE1weEhMRUtKb1NzMmNkRDRiSG8yazhJZUNGVVh1UWF5NVBOVThwNkYw?oc=5"
     },
     {
-     "title": "Rotation incoming! What to do with the Arsenal defence in FPL?",
-     "source": "Premier League",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHM1ZFRPZV9YSVF0Z0VoZl9ZUG5DemFUYjFjay1Hc2RfV0ZSTkg3N21YZEZld1laVjdhbHowckRRWUhZeU1iQ1VLLUd2LTByb0lUQnIyV3VJX3dhMXc0OGxrakx5bzJQSnR3TFpqT3liV3IxTl9QZHdNWkYyUmlva1FSZkdEZ0lOR1VJZHROdDRqQkVVVmk3WVFQaWJSMnZzUlpMQXRmMjdjQQ?oc=5"
+     "title": "David Raya’s shoulder injury ‘not too serious’ and no surgery needed for Arsenal goalkeeper",
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTFJR1FEOFFEQWNMaGFxeEFUUnBHWGdQUUlzOThHaG9ac2pyTTBreHFpVHlvcV91Y0NHWlpGWW1PVU1PTnBNMDlVTkVGbXRjcGdnNTNLcHg4dGZLNVFDQi1uOFBHanJiSjhvLWZBZEdlYVpNX3NNSXhTWHcwdWw1ZF9UbUctQU4tU0UyMjdDcng1N1dGUm1JcGkyS0JqSEdraGlvQ3dCYw?oc=5"
     },
     {
-     "title": "Konsa and White score as England win in Spain",
-     "source": "Arsenal.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEw3RTdQSzNEb3ZjcDNWRXpyeTlJb1BOQ1hEcVpEd1ZZM0hya2FZNTdacDhnam53UVJaOUNreWN1VGk2UzZSbkNlejVfcXc0dWhzZWZZeGlDelkteEVsaU04QUFJcXRUbFJCYjdtTldTX1g2Nko2RUFINi16TzI2WWgyeWUtd05uQlBlNjc4Wk8?oc=5"
+     "title": "Injury Expert Delivers David Raya Verdict Ahead of Man City Clash",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXZNeEdBUjJTVm11V191NXlTVl9rSzgxel9Pa3dMOERZVk9pd2hBZ1d4NHFIY3NibWctcGZaaGtqQnVDSHpxM2oteW5UeVZyQTl6TENCTjdCOFNPSHp0MjVrYmVQSjJlQnYwTDZOOURxVkhEdTl1MDVoZ0pkZ0lhSjcxejh4blFKZ0JOOGRjVjd4a1k?oc=5"
     }
    ]
   },
   {
-   "id": 53,
-   "name": "Manzambi",
-   "start_chance": 40,
+   "id": 94,
+   "name": "Schade",
+   "start_chance": 45,
    "confidence": "medium",
-   "verdict": "Doubtful: several outlets list his calf injury among Villa's likely absentees against Sunderland. Check Emery's press conference.",
+   "verdict": "Lost his place last time: Wilson started ahead of him against Everton, and Brentford won 4-0, so he may stay on the bench.",
    "sources": [
     {
-     "title": "Aston Villa injury news | Wan-Bissaka, Cash and Manzambi latest",
-     "source": "Read Aston Villa",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXpuVkxkNFZkaXF2QWx4ckZMQ0luVjhCTTVvYkhPcHpVZzB0ZnYtS0pNLVpRV1Y0OFM1bzduT0pXYnZEOXlIUnlVa3VvSE5EZ2JZWEpycElwNXdsM1lVdmJTOXhNT2xOSmpUN3RIaUFHUl95ak1WTnpXLVFjTXlpZk1EWG9zN0FKU0NkSzVhblJSdw?oc=5"
+     "title": "Brentford Team News v Everton: Wilson starts as Schade drops out",
+     "source": "Hounslow Herald",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVU5STNTMmVYeHVkRkdEZG5aa251emNTV0pBMnJpdnBhcDBrYUx1NUUyaXNlUU1OcHVkMy1RcVhMNlF3OWpFR2wta0Y2T3BScURRUWNlNGFxeHlnWlJhYzQ5aHdEZEVtSHdRS0FGTHdEYTJhZ2VaOXc3NVhFUERHQmRQWjZYWWdEUFBhc2E2VUtOTTNpQTRVUmNCTkhRSHdiZHl4U2lZRlI?oc=5"
     },
     {
-     "title": "Manzambi, Cash and Ruggeri: Aston Villa injury list ahead of Sunderland clash",
-     "source": "3 Added Minutes",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVR6OWRkTWUxSkZJT1Brdllwbm5xMXEwZ25tM1pZUEFtWmhhSUV6T25rU3RSSDFUYTVZZHJnRVZkSTRPOVpLbVprcm5ZOUVnaVJpM3pwNnJXNE1TamVMTzJfcUJpRFc2d3ZKeWRqQktLUF8zc204NmZodnNteGFZWHNOSGdOTFZScU96WFJCMk44TUhWcExSVWdTelBmWi1Cb3RXMHdWc3JnejhkM20xMVBKd1g3MXd6RS1XaVh3?oc=5"
+     "title": "Confirmed Brentford v Everton team news: Wilson makes first Bees Premier League start",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYTdoYk5YRmVyM0RNbG5NRzhqS3dwRGJvUFU4X25XdzkwTUFHVEdvQUxZSW9tRl9DMDNxYkZ1aTVORkZiR0hYaXQ5OE5Zd0JhVHo5bWI4RkpYVDdaYmRPd1JIVXJmaVpteXpQa0JCVnItYjVZZDR0VnVvUXBkVnFzS2d3WW5qTmlVbWJKaXBaa0ZmeUNRQXVoaGFEVXVVd0l2ZmI0TGxIbVBuMDU1RmdFbUFyMUliQkFFVGJfZnlRTkFYblh1?oc=5"
     },
     {
-     "title": "Nine players could miss Aston Villa vs Sunderland after Johan Manzambi and Matty Cash blows",
-     "source": "Birmingham Live",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEVaTjBLQzhzNHVXb2p6c2R1TmVwNVZaVmxYeU52ajJnaWVOZEJfemJhRGkxbmtOWnowcFAwYW84a01TNXVJOXFhQzBZalU0QmpHaE15VUpfeXg5Q0s1TW5OR21nNV9tTF9kbk1sT3EwdTBMLUt0X1JtRnVocDN4Y2hmdFF4dHZRSm9LTnFRSWg5cTdCRTBhc1pJU3BYZDlJMGRGS1hKWHFNazA3SlFFeQ?oc=5"
+     "title": "Brentford v Everton team news: Schade, Grealish + Sangare subs",
+     "source": "Fantasy Football Scout",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUlZEeDEzM1FoVktsLU5zaWZCU1N4WGNyWndSbjk0UVpoR28yUE40RnBQR2puTWhJb0xLZ19EQmkyV09pb3UyMkN3dXUtblBXeElFXzVXWS0zOFN2RkZyOUh6MndyeGFIenczdXdDZ29UbDAxR3hiQ0FDeURfRnVBTzZQaVJaYnlNNkY4QVZjclYxR00wbURWelZuYzA3SDcyaGFmRkZzbDdRYjdXbFE?oc=5"
     }
    ]
   },
   {
-   "id": 67,
-   "name": "Rayan",
-   "start_chance": 90,
-   "confidence": "medium",
-   "verdict": "Should be fine: Ancelotti said his knock with Brazil wasn't serious, and he scored in the next game.",
+   "id": 8,
+   "name": "Calafiori",
+   "start_chance": 70,
+   "confidence": "low",
+   "verdict": "Started on the bench in the Champions League in midweek. That's probably rest before Man City, but there's some rotation risk.",
    "sources": [
     {
-     "title": "Rayan picks up knock with Brazil but Ancelotti confirms it's not serious",
-     "source": "Bournemouth Echo",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazkzMkF2NjVTWVROMHpXeUN3S2NpUGRtTWt6ZHJhSFB1eTZfRW9CNWlaUlUyOFh6SmIxdkxLTUwydHpKNVlqODlwWkVhd3dMSmctR09BX0lxU1A4dlJRR3dORnVKQ2hXcU9pdUNfU2Nmd3ZXTmRHT3BYd0FGUzdWNEFEZS1VOGIxOVpTdGl4MjkyYzAwMlJLb3daeTFHUQ?oc=5"
+     "title": "Calafiori starts on the bench for Arsenal against Dortmund",
+     "source": "Tu Futbolero",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlBIZGZiSTJJM1lIcGc1ZUhIMGpWQ0YzUjUwZ2paZFlRX2FfSVpkRXdEMzVmSlRXRTdIdUJZVnRRei1VV01jWHFkSzFOSm9tdi1FY19pb1ctR1ltMjBHVmdCQWk1OUkwcFpuQWRVcjRFQlBicE9pOFFZUlF0bVVVWVc5eGVnUE1zMm56NmxxNWpSZ1ExN2s5QVdPckxnTXhfUnhv?oc=5"
     },
     {
-     "title": "Rayan Shakes Off Knock To Score In Brazil's Emphatic Win Over Singapore",
-     "source": "roundtable.io",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRGpjSXVnQVUwQ09TRVRQUVg0VmRUX2FRTUFFcFlHRi1CSWZIZ1l3YTlXMW1UMXpSTmZiYXEwU1ZYMkhNc2U4N2xkWGtnZHlDSG4yUGl3OExXLXQ1WXFCWkpONC1TVk5xT05OY0Zva0xVbUk3dHRYa1V5VnFQTlRfeGppUjJ1N1dRTVhNbm1IN1htbFk3R0p1N3BITGl4UGpkYWp5Szl6Ry1FNG1RQl9sOUNTaVJNbHg1T2Y0Rzg3aTBsSDVRZzRYeUhCRjVWejhnWEpQenh0amFZZw?oc=5"
+     "title": "Arsenal XI vs Man City: Confirmed team news and predicted lineup",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOTFJMGo4VWRhZmY0anZhYlBpWDhtU2hUMVQxcUdXZ2owVHBoS3hxcXhzczc5OWJIeE80eXdVQWplSnFKanZXaHpIV0JDaU9IeUVrNmNaVHBzM2JlNFRJRTR6R0FuZThXVEdXcjRuWEwwWW5MZzdZNXpFMk1Ca3pGVmQzVm9wQVRqSjFqRjZ0eV9kSk0yZ0JuQ0RvTWpqTDhPREJ3bW1QMXplZm9pUTQ3Vmc2S1JTck9OWkc5ODFYOFlkcW42RVo5LWhGbGs2cGRqWlBrdW1XLTFzb3NjSGg3UHdoQ3J1YWstUlg5WDlB?oc=5"
     }
    ]
   }

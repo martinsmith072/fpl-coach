@@ -34,6 +34,7 @@ TRANSFER_HORIZON = 5  # gameweeks used to judge a transfer
 HIT_COST = 4
 ROLL_VALUE = 1.5  # rough value of banking a free transfer
 HIT_MARGIN = 2.0  # extra points a -4 hit must clear, because projections are uncertain
+PREFER_FEWER_MARGIN = 1.5  # a plan with more transfers must beat a smaller one by this much
 FODDER_GK_MAX = 45  # £4.5m: a backup keeper this cheap is assumed to be bench fodder
 WC_LOYALTY = 2.5  # a Wildcard only swaps a player you own if the new one is ~2.5 pts better over 5 GWs
 QUALITY_PER_M = 0.25  # tie-break towards proven (pricier) players when projections are close
@@ -670,6 +671,11 @@ def pick_plan(opts: Dict[str, Any], ft: int) -> Dict[str, Any]:
         plans.append({"kind": "double", "transfers": 2, "hits": hits, "gain": d["gain"],
                       "net": d["gain"] - hits - HIT_MARGIN * hits / HIT_COST + (roll if ft >= 3 else 0.0), "moves": d})
     best = max(plans, key=lambda p: p["net"])
+    # Projections are uncertain: prefer the plan with fewer transfers unless the bigger one is clearly better.
+    for p in sorted(plans, key=lambda p: p["transfers"]):
+        if p["transfers"] < best["transfers"] and p["net"] >= best["net"] - PREFER_FEWER_MARGIN:
+            best = p
+            break
     return {"best": best, "plans": plans, "roll_value": roll}
 
 
@@ -987,6 +993,14 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     # ---- transfers
     # A cheap backup keeper who never plays is deliberate "fodder": don't suggest replacing him.
     fodder = {i for i in squad if pos[i] == 1 and i not in lineup["xi"] and int(_f(elements[i].get("now_cost"))) <= FODDER_GK_MAX}
+    # ...unless the first-choice keeper is a doubt: then a backup who actually plays is worth having.
+    keepers = [i for i in squad if pos[i] == 1 and i not in fodder]
+    starter_doubt = any(availability(elements[i], 0) < 0.75 or
+                        (i in brief_players and brief_players[i].get("start_chance") is not None
+                         and _f(brief_players[i]["start_chance"]) < 75) for i in keepers)
+    if fodder and starter_doubt:
+        notes.append("Your first-choice keeper is a doubt, so replacing the non-playing backup keeper is considered this week.")
+        fodder = set()
     for i in fodder:
         notes.append(f"{elements[i]['web_name']} is treated as backup-keeper fodder and won't be suggested as a transfer out.")
     opts = transfer_options(squad, elements, pos, xpts, sell, bank, pools, locked=fodder)
@@ -1245,7 +1259,6 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
                     best_gw, best_val, _ = max(earlier, key=lambda v: v[1])
         now_val = vals[0][1] if vals[0][0] == next_gw else 0.0
         if name == "wildcard":
-            problems = sum(1 for s in sell_list if s["severity"] >= 3)
             per_week = max(now_val, 0.0) / TRANSFER_HORIZON
             eff = [(g, v - (g - next_gw) * per_week) for g, v, _ in vals]  # waiting forfeits the in-between weeks
             rec_gw = max(eff, key=lambda e: e[1])[0]
@@ -1254,7 +1267,7 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             if rec_gw != next_gw and rec_val >= threshold:
                 status = "plan"
                 verdict = f"Your fixtures swing: a rebuild in GW{rec_gw} projects +{rec_val:.1f} (vs +{now_val:.1f} now), enough to justify waiting"
-            elif now_val >= threshold or problems >= 4:
+            elif now_val >= threshold:
                 status = "play"
                 swing = ("no fixture swing worth waiting for" if later_best[0] is None or later_best[1] - now_val < 5
                          else f"GW{later_best[0]} is slightly better (+{later_best[1]:.1f}) but not by enough to wait")
