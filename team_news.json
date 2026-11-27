@@ -1,30 +1,30 @@
 {
  "gameweek": 12,
- "generated_at": "2026-11-27T13:43:49+00:00",
- "news_collected_at": "2026-11-27T12:51:27.095033+00:00",
+ "generated_at": "2026-11-27T16:12:02+00:00",
+ "news_collected_at": "2026-11-27T16:10:30.396838+00:00",
  "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal host Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
  "players": [
   {
    "id": 1,
    "name": "Raya",
-   "start_chance": 45,
+   "start_chance": 70,
    "confidence": "medium",
-   "verdict": "Genuine doubt for Man City at home: a shoulder injury that isn't serious long-term (Guardian), but FPL has him at 50% and Arteta's latest update hasn't cleared him.",
+   "verdict": "Trending towards fit: back in training (Independent) and FPL now 75%, but Arteta's update was described as 'cryptic' (Football London). More likely to start than not.",
    "sources": [
     {
-     "title": "Arteta issues fresh Raya injury update ahead of Arsenal vs Man City",
+     "title": "David Raya returns to Arsenal training – will he be fit to face Man City?",
+     "source": "The Independent",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUZXM3AwRUtReFZWQVk3Ulh6ZDFmeks5azlTemN4WkJOYWg4cVpaSWszM1BlUkpEX0RFOGFVNUlhOE84TXZpMFJndUp1VXlzbWUxMkdDZjlxSnBkVkFNYmNWcXBadWQ3Uy1MUXNXdlRaUnZsQXd6THJaV3ZDYmNKRFR4anNpZ2ZKZFhVeWlIbE1Ma0JfNkVyR09GUkV1clZxWUE?oc=5"
+    },
+    {
+     "title": "Arteta reveals Raya injury hope as Arsenal face crunch Man City clash",
      "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVlMUnNla1NMRUlFTHNGeXNicllxQk4tT0xCSmhFM3d6ZzZGWkxSaG84dXVkV0NCOU0wVTkwUlYyMjc1dEctRm9uWFFDaG9jVFBvcEdlRkdLdEF1eEd2WHlHSHpjSW5zeGVtTmxpUmpuSDR3SVhxdTFabE1weEhMRUtKb1NzMmNkRDRiSG8yazhJZUNGVVh1UWF5NVBOVThwNkYw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2JnTHppSDBtQW5sMUQtQzBITUZPcWJpaTl6Z1I5Y1lkU1RvVHhBZi1Edk9CWDMzWjlGeGxrUENTcHBIQzlMdl9YVDFCTHBJQTZ5eDlIOEJCNmU2dDN2YlkweUxNNElYTTBUbDdHNnhsVldjS1ZfNEpqMXl1cWZRSUZFZ2xlSVhiZS1aakoxVzA0MFFXQ0FoT3ZJZ3A3UWk1YUk0?oc=5"
     },
     {
-     "title": "David Raya’s shoulder injury ‘not too serious’ and no surgery needed for Arsenal goalkeeper",
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTFJR1FEOFFEQWNMaGFxeEFUUnBHWGdQUUlzOThHaG9ac2pyTTBreHFpVHlvcV91Y0NHWlpGWW1PVU1PTnBNMDlVTkVGbXRjcGdnNTNLcHg4dGZLNVFDQi1uOFBHanJiSjhvLWZBZEdlYVpNX3NNSXhTWHcwdWw1ZF9UbUctQU4tU0UyMjdDcng1N1dGUm1JcGkyS0JqSEdraGlvQ3dCYw?oc=5"
-    },
-    {
-     "title": "Injury Expert Delivers David Raya Verdict Ahead of Man City Clash",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXZNeEdBUjJTVm11V191NXlTVl9rSzgxel9Pa3dMOERZVk9pd2hBZ1d4NHFIY3NibWctcGZaaGtqQnVDSHpxM2oteW5UeVZyQTl6TENCTjdCOFNPSHp0MjVrYmVQSjJlQnYwTDZOOURxVkhEdTl1MDVoZ0pkZ0lhSjcxejh4blFKZ0JOOGRjVjd4a1k?oc=5"
+     "title": "Mikel Arteta offers cryptic David Raya injury update ahead of Arsenal vs Man City",
+     "source": "Football London",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzN2Qm5RWWRHQWNnMERRbWxPVVl5dFFJakp6UW9kNlVnMGNocmZFVTNkb255V0hfQ2hTeUhVVF9nbFByVC1DZjhZc1JQd2FQcE9paVRCRVhXMWlFbzJXY2pLaDV5UVRrQ0VyWUVRUXVtaTczZHRtNzBFUElMbmIxZXFaVjlPcUtlQjVV?oc=5"
     }
    ]
   },
@@ -70,6 +70,25 @@
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOTFJMGo4VWRhZmY0anZhYlBpWDhtU2hUMVQxcUdXZ2owVHBoS3hxcXhzczc5OWJIeE80eXdVQWplSnFKanZXaHpIV0JDaU9IeUVrNmNaVHBzM2JlNFRJRTR6R0FuZThXVEdXcjRuWEwwWW5MZzdZNXpFMk1Ca3pGVmQzVm9wQVRqSjFqRjZ0eV9kSk0yZ0JuQ0RvTWpqTDhPREJ3bW1QMXplZm9pUTQ3Vmc2S1JTck9OWkc5ODFYOFlkcW42RVo5LWhGbGs2cGRqWlBrdW1XLTFzb3NjSGg3UHdoQ3J1YWstUlg5WDlB?oc=5"
     }
    ]
+  },
+  {
+   "id": 449,
+   "name": "Hall",
+   "start_chance": 75,
+   "confidence": "medium",
+   "verdict": "In line to face Brighton after a scare (FPL 75%).",
+   "sources": [
+    {
+     "title": "Lewis Hall in line to face Brighton after Newcastle scare",
+     "source": "Tu Futbolero",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkxFb1BUeGhndzh3YnFfQ0stQ1JINFBPaW1zUExvdWoxd2Z2REFUQ1JDQ2RlSE4xQ0E2dTEtdVQwMVJaLWNzMW9DTkxxRXBhRE04QjVXUjh1YlBGbkFIRllsUjBCMGNFaXB2eFpwTENyMmVkYnBvUVZFcHJyaGlNTzl5YjNiaE1PWXk0WmpMVUJfNU5KWHV3SWl1Rk5vczN0aHc?oc=5"
+    },
+    {
+     "title": "Lewis Hall injury latest ahead of Brighton vs Newcastle United",
+     "source": "Metro.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2x4NktjbUtRYWpVeXpGMEtYckVSTW93TEpCVlM4WTZrVjY3SVdJeVFfRWJOY3FKX2lyWDJQdENKSndobnhrenhlcHY3Ym4xVW12Yk45cDhDM3VPbWU4bzhXbWJGSTdqcS0tSk1VclNTNDNDMzY0blMtUmxYVXVZdDdYVTNXeE5qOGxSZWRwdUhKcWVnQ1ZKUzloT1NseVlxZmfSAacBQVVfeXFMTldyeFJPTXVuczBTc0ozcGRnQTBkWXNvR3VVa3lvM1RrX0Y5el8yeHBQdmxfeU9nWmxCdWtnSmJzQl9tc2VFTFUtN3NnSEM1Qk1IUmkwcXdBclNTYnRPTGJfejhMQ3BHVWNtb19DLU5HM0h2aHRpWHk3XzdCZUFpYVdHYTJqTUJkMWMtbmdaeVhKNUhaVXZEaDhZaFBZbVJMWWlRbUEzVEE?oc=5"
+    }
+   ]
   }
  ],
  "captain": {
@@ -80,10 +99,11 @@
  "scout_notes": [
   "Merseyside derby, Sunday 12:00: Liverpool were in Bruges on Wednesday night. Early kick-offs after Europe are classic banana skins, and derbies rarely follow form.",
   "Bournemouth have won ten in a row, but played 90 minutes with ten men in Vigo on Thursday night before a Sunday lunchtime trip to Fulham. Expect heavy legs and maybe some rotation.",
-  "Brighton also played on Thursday (4-0 v Craiova). Conference League games often bring rotation, and De Cuyper started and scored, so watch for him being rested against Newcastle.",
   "Ipswich are on course for a record-bad defensive season. Villa lost in Istanbul on Tuesday but have four days' rest: a good spot for Jackson.",
   "Chelsea have had a full week to stew on the 4-1 defeat to Leeds and face a Forest side in poor form (lost four of five). A bounce-back game tonight.",
-  "City have won one in five and go to the in-form league leaders. Haaland's chances are still coming (1.03 xG last week), but this is his hardest fixture of the run."
+  "City have won one in five and go to the in-form league leaders. Haaland's chances are still coming (1.03 xG last week), but this is his hardest fixture of the run.",
+  "Brighton are down to the bare bones: at least seven players are expected to miss Newcastle. Your Brighton starters are less likely to be rotated, but the side is weaker.",
+  "Raya is back in training and FPL has upgraded him to 75%: likely, but not certain, to face City."
  ],
  "teams": [
   {
@@ -116,8 +136,8 @@
   "633619": {
    "roles": {
     "analyst": {
-     "recommendation": "Dovin → Trafford is the best single transfer: +7.5 xPts over 5 GWs. Diop → Hill (+6.8) is a close second.",
-     "confidence": 72,
+     "recommendation": "Tie: Diop → Hill +6.8, Dovin → Trafford +6.6 over 5 GWs.",
+     "confidence": 60,
      "metrics": "Trafford 4.9 xPts next, 23.7 over 5 GWs, 100% start, 5.4 above replacement. Raya 1.8 next (50% start). Dovin 0 (not in Coventry's squad). Hill 8.3 above replacement, 24.8 over 5.",
      "risk": "If Raya is fit, Trafford adds little this week (the bench keeper only scores via autosub).",
      "alternative": "Diop → Hill (+6.8 over 5 GWs, 0.1m left in the bank).",
@@ -191,9 +211,9 @@
      "data_limits": "No recent changes in duties detected for your players."
     },
     "sentinel": {
-     "recommendation": "Raya is the only real minutes risk (50% start). Schade (74%) stays benched. Rayan and the Brighton trio carry Thursday-to-Sunday rotation risk.",
+     "recommendation": "Raya upgraded to 75% after training; there's still about a 25-30% chance he misses out. If you buy Trafford, start him over Raya, because Trafford projects higher at home to Coventry.",
      "confidence": 68,
-     "metrics": "Raya: shoulder, FPL 50%, not cleared in Arteta's latest update. Schade lost his place last game. Rayan played 90 in Vigo on Thursday; De Cuyper started and scored on Thursday.",
+     "metrics": "Raya: FPL 75%, back in training, Arteta 'cryptic'. Brighton missing at least seven players.",
      "risk": "A late Raya fitness call after the deadline can't be reacted to.",
      "alternative": "Start Trafford over Raya unless Raya is confirmed by 18:30.",
      "horizon": 1,
@@ -219,25 +239,25 @@
     }
    },
    "chair": {
-    "summary": "Your goal is the most points, so the Chair takes the highest expected-points option at each decision. Dovin → Trafford fixes the 50% Raya risk for free and is the best projected transfer. For captain, Barry projects slightly higher than Haaland, and ownership no longer matters, so the armband goes to Barry, with N.Jackson (4.78) as vice ahead of Haaland (4.65). The margin is small, though; Haaland is a perfectly good alternative.",
-    "move": "Dovin → Trafford (free transfer)",
-    "captain": "Barry (vice N.Jackson)",
-    "confidence": 62,
-    "expected_gain": "Transfer +7.5 xPts over 5 GWs (about +3 this week if Raya misses out). Captaincy about +0.5 xPts vs Haaland.",
-    "downside": "If Raya is fit, Trafford sits on the bench this week. If Haaland hauls and Barry blanks, you'd have been about 4-10 points better with Haaland.",
-    "alternative": "Diop → Hill (+6.8 over 5 GWs), keeping the goalkeeper risk",
-    "fixtures": "Trafford: COV, MCI(a), IPS, LIV(a), FUL · Haaland: ARS(a), LEE, BRE(a), CHE, HUL · Barry: LIV⚔, AVL(a), FUL, BHA(a), NFO(a)",
-    "flags": "Raya 50% (shoulder) · Schade benched · Rayan and Brighton ✈ played Thursday · Barry derby ⚔",
-    "fit": "Yes. Two playing keepers, £0.8m in the bank, all chips kept. Hill is next week's target.",
-    "conflicts": "Rank protection would have chosen Haaland; with a points goal, step 3 picks the higher projection. The Model Auditor notes the captain margin is inside the model's error.",
+    "summary": "The press conferences moved Raya from 50% to 75%, which halves the case for Trafford, and the two best transfers are now tied on expected points. The Chair still leans Dovin → Trafford because it removes the chance of a zero in goal this week and helps the Bench Boost later, then Diop → Hill next week. Both are good moves; if you prefer Hill now, that's equally sound. Captain: the top three are within half a point, and the backtest favours your judgement on close captaincy calls.",
+    "move": "Dovin → Trafford (lean) or Diop → Hill (equal)",
+    "captain": "Barry or Haaland: your call (model: Barry 5.2, Haaland 4.65)",
+    "confidence": 55,
+    "expected_gain": "About +6.6 to +6.8 xPts over 5 GWs either way",
+    "downside": "Trafford: you pass on Hill (rising, +167k) for a week. Hill: about a 25-30% chance of 0 from goal this week if Raya misses out.",
+    "alternative": "Diop → Hill now, Dovin → Trafford next week",
+    "fixtures": "Trafford: COV, MCI(a), IPS, LIV(a), FUL · Hill: FUL(a)✈, BHA, HUL, ARS(a), COV · Barry: LIV⚔, AVL(a), FUL, BHA(a), NFO(a) · Haaland: ARS(a), LEE, BRE(a), CHE, HUL",
+    "flags": "Raya 75% (back in training) · Brighton missing 7+ (less rotation for your trio) · Schade benched · Rayan ✈ · Barry derby ⚔",
+    "fit": "Both fit: Trafford leaves £0.8m, Hill leaves £0.1m. All chips kept; Bench Boost pencilled for GW16.",
+    "conflicts": "Model step 1 has Hill by 0.2 (noise). Step 2 (news) and step 3 (downside tie-break) favour Trafford this week.",
     "verdict": "act",
-    "decided_by": "Step 3 (objective: most points)"
+    "decided_by": "Step 3 tie-break on downside"
    },
    "pipeline": {
-    "model": "Dovin → Trafford is the best transfer (+7.5 xPts over 5 GWs); Diop → Hill is next (+6.8). Captain: Barry 5.2 xPts (46% return, 13% haul, penalties) edges Haaland 4.65 (47% return, 13% haul, penalties).",
-    "news": "Raya 50% (shoulder, not cleared): a real chance of 0 from goal with Dovin as backup. Schade dropped last game. Rayan and the Brighton trio played Thursday (✈). Barry's derby is ⚔: tighter game, already reflected.",
-    "objective": "Most points: take the highest expected points. Trafford gives the biggest gain for no hit. Barry is the higher-projection captain; Haaland's 76% ownership doesn't matter for a points goal.",
-    "sanity": "The transfer is well supported. The captaincy gap (0.55 xPts, about 10%) is smaller than the model's error on one player in one week, so it's a lean, not a lock. No audit history yet."
+    "model": "After the press conferences, the two best transfers are tied: Diop → Hill +6.8 and Dovin → Trafford +6.6 over 5 GWs. Captain: Barry 5.2, N.Jackson 4.8, Haaland 4.65, all within the model's error.",
+    "news": "Raya is back in training and FPL has upgraded him to 75% (Arteta 'cryptic'), so about a 25-30% chance he misses out and you score 0 in goal. Brighton are missing at least seven players (less rotation for your trio, but a weaker side). Palmer and Rogers look set to start tonight.",
+    "objective": "On expected points it's a tie, so the tie-break is downside. Trafford removes a 25-30% risk of 0 from goal this week and gives a playing backup for the GW16 Bench Boost. Hill can be next week's transfer.",
+    "sanity": "The 0.2-point gap between the two transfers is far inside the model's error. The backtest (GW3-11) shows your own transfer instincts beat the model, so your preference is a valid tie-break."
    },
    "season_plan": {
     "objective": "Most points this season (risk-neutral on expected points)",
