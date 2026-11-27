@@ -2,14 +2,14 @@
  "gameweek": 12,
  "generated_at": "2026-11-27T12:52:28+00:00",
  "news_collected_at": "2026-11-27T12:51:27.095033+00:00",
- "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal face Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
+ "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal host Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
  "players": [
   {
    "id": 1,
    "name": "Raya",
    "start_chance": 45,
    "confidence": "medium",
-   "verdict": "Genuine doubt for Man City away: a shoulder injury that isn't serious long-term (Guardian), but FPL has him at 50% and Arteta's latest update hasn't cleared him.",
+   "verdict": "Genuine doubt for Man City at home: a shoulder injury that isn't serious long-term (Guardian), but FPL has him at 50% and Arteta's latest update hasn't cleared him.",
    "sources": [
     {
      "title": "Arteta issues fresh Raya injury update ahead of Arsenal vs Man City",
