@@ -345,7 +345,10 @@ class Projector:
     def __init__(self, bootstrap: Dict[str, Any], fx: FixtureIndex, horizon: List[int],
                  recent: Optional[Dict[int, Dict[str, Any]]] = None, core: Optional[Dict[str, Any]] = None,
                  competition: Optional[Dict[int, Dict[str, Any]]] = None,
-                 briefing: Optional[Dict[int, Tuple[float, float]]] = None):
+                 briefing: Optional[Dict[int, Tuple[float, float]]] = None,
+                 scout: Optional[Dict[int, float]] = None):
+        self.scout = scout or {}  # pid -> multiplier on next GW's projection from the scout's outlook
+        self.teams = {t["id"]: t for t in bootstrap.get("teams") or []}
         self.fx = fx
         self.competition = competition or {}
         self.briefing = briefing or {}  # pid -> (start chance 0-1 from the team-news briefing, weight)
@@ -390,8 +393,23 @@ class Projector:
                 if g["opp"] not in self.tm.A:
                     continue
                 att_mult, lam_against = self.tm.fixture(team, g["opp"], g["home"])
+                if is_derby(self.teams.get(team, {}), self.teams.get(g["opp"], {})):
+                    att_mult = 1 + (att_mult - 1) * DERBY_DAMPING
+                    lam_against = lam_avg + (lam_against - lam_avg) * DERBY_DAMPING
+                rest = midweek_rest(self.core, team, g.get("kickoff")) if k == 0 else None
+                if rest is not None and rest <= MIDWEEK_REST_DAYS:
+                    r_mid = PlayerRates.__new__(PlayerRates)
+                    for slot in PlayerRates.__slots__:
+                        setattr(r_mid, slot, getattr(r, slot))
+                    if r.pos != 1:
+                        r_mid.start_rate = r.start_rate * MIDWEEK_START_MULT
+                    r_mid.form_mult = r.form_mult * MIDWEEK_FORM_MULT
+                    total += fixture_points(r_mid, self.rules, att_mult, lam_against, lam_avg, av)
+                    continue
                 total += fixture_points(r, self.rules, att_mult, lam_against, lam_avg, av)
             out.append(total)
+        if out and p["id"] in self.scout:  # the scout's gut feel, this gameweek only
+            out[0] *= self.scout[p["id"]]
         # Signal 2: transfer momentum. The crowd often reacts to team news before the flags do.
         # Capped at +/-4% so it nudges rather than drives the projection.
         net = _f(p.get("transfers_in_event")) - _f(p.get("transfers_out_event"))
@@ -407,6 +425,47 @@ class Projector:
             calib = 1 + w * (scale - 1)
             out = [x * calib for x in out]
         return out
+
+
+# --------------------------------------------------------------------------- scout factors
+
+RIVALS = {frozenset(x) for x in [
+    ("EVE", "LIV"), ("MCI", "MUN"), ("LIV", "MUN"), ("ARS", "TOT"), ("ARS", "CHE"), ("CHE", "TOT"),
+    ("NEW", "SUN"), ("CRY", "BHA"), ("LEE", "MUN"), ("CHE", "FUL"), ("BRE", "FUL"), ("CHE", "BRE"),
+    ("WHU", "TOT"), ("WHU", "CHE"), ("WHU", "MIL"), ("AVL", "BIR"), ("AVL", "WOL"), ("NFO", "DER"),
+    ("HUL", "LEE"), ("COV", "AVL"), ("LIV", "MCI"), ("ARS", "MUN"), ("BOU", "SOU"), ("LEI", "NFO"),
+]}
+DERBY_DAMPING = 0.75   # derbies are tighter: the favourite's edge is cut by a quarter
+MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
+MIDWEEK_START_MULT = 0.9
+MIDWEEK_FORM_MULT = 0.97
+SCOUT_STEP = 0.06      # each step of the scout's outlook (-2..+2) moves this week's projection by 6%
+
+
+def is_derby(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
+    return frozenset((a.get("short_name"), b.get("short_name"))) in RIVALS
+
+
+def midweek_rest(core: Optional[Dict[str, Any]], team: int, kickoff: Optional[str]) -> Optional[float]:
+    """Days between the team's last midweek (European or cup) game and this league kick-off."""
+    if not core or not kickoff:
+        return None
+    try:
+        ko = datetime.fromisoformat(str(kickoff).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    best = None
+    for t in (core.get("euro") or {}).get(team, []):
+        try:
+            d = datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        gap = (ko - d).total_seconds() / 86400
+        if 0 < gap <= 6 and (best is None or gap < best):
+            best = gap
+    return best
 
 
 # --------------------------------------------------------------------------- player lookup
@@ -840,7 +899,18 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             continue
         weight = BRIEFING_WEIGHT.get(str(b.get("confidence", "medium")).lower(), 0.6)
         brief_adj[pid_b] = (_clip(_f(b["start_chance"]) / 100.0, 0.0, 1.0), weight)
-    proj = Projector(bootstrap, fx, horizon, recent, core, competition, brief_adj)
+    scout_mult: Dict[int, float] = {}
+    for t in (brief or {}).get("teams") or []:
+        tid_s = next((tid for tid, tt in teams.items() if tt.get("short_name") == t.get("team")), None)
+        if tid_s is None or t.get("outlook") is None:
+            continue
+        for pid_t, el in elements.items():
+            if el["team"] == tid_s:
+                scout_mult[pid_t] = 1 + SCOUT_STEP * _clip(_f(t["outlook"]), -2, 2)
+    for pid_b, b in brief_players.items():
+        if b.get("outlook") is not None:
+            scout_mult[pid_b] = scout_mult.get(pid_b, 1.0) * (1 + SCOUT_STEP * _clip(_f(b["outlook"]), -2, 2))
+    proj = Projector(bootstrap, fx, horizon, recent, core, competition, brief_adj, scout_mult)
     xpts = proj.xpts
     total_players = int(_f(bootstrap.get("total_players"), 10_000_000))
 
@@ -914,7 +984,14 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             cell = []
             for f in fx.get(team, g):
                 o = teams.get(f["opp"], {})
-                cell.append({"opp": o.get("short_name", "?"), "home": f["home"], "fdr": f["fdr"]})
+                c = {"opp": o.get("short_name", "?"), "home": f["home"], "fdr": f["fdr"]}
+                if is_derby(teams.get(team, {}), o):
+                    c["derby"] = True
+                if g == next_gw:
+                    rest = midweek_rest(core, team, f.get("kickoff"))
+                    if rest is not None and rest <= MIDWEEK_REST_DAYS:
+                        c["midweek_rest"] = round(rest, 1)
+                cell.append(c)
             out.append(cell)
         return out
 
@@ -1108,7 +1185,7 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     # Chips are judged over their whole window (up to 9 weeks ahead), so project further than usual.
     CHIP_LOOK = 9
     chip_h = list(range(next_gw, min(last_gw, next_gw + CHIP_LOOK - 1 + TRANSFER_HORIZON - 1) + 1))
-    lp = Projector(bootstrap, fx, chip_h, recent, core, competition, brief_adj).xpts
+    lp = Projector(bootstrap, fx, chip_h, recent, core, competition, brief_adj, scout_mult).xpts
     chip_weeks = chip_h[:CHIP_LOOK]
     mv_best = plan["best"]["moves"]
     after = list(squad)
@@ -1512,6 +1589,9 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
         "briefing": ({
             "generated_at": brief.get("generated_at"), "news_collected_at": brief.get("news_collected_at"),
             "summary": brief.get("summary", ""),
+            "captain": brief.get("captain"), "scout_notes": brief.get("scout_notes") or [],
+            "panel": (brief.get("panel") or {}).get(str(entry.get("id"))),
+            "teams": brief.get("teams") or [],
             "players": sorted([{**b, "id": pid_b, "team": teams[elements[pid_b]["team"]]["short_name"],
                                 "pos": POS[pos[pid_b]], "mine": pid_b in squad,
                                 "xpts_next": _r(xpts[pid_b][0]) if xpts[pid_b] else None}

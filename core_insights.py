@@ -23,6 +23,15 @@ UA = "FPL-Coach/1.2 (personal use)"
 TTL = 3600.0
 RECENT_MATCHES = 6
 _cache: Dict[str, Any] = {}
+EURO_SLUGS = {  # how clubs appear in FPL-Core-Insights match ids
+    "ARS": ["arsenal"], "AVL": ["aston-villa"], "BOU": ["afc-bournemouth", "bournemouth"], "BRE": ["brentford"],
+    "BHA": ["brighton-hove-albion", "brighton-and-hove-albion", "brighton"], "BUR": ["burnley"], "CHE": ["chelsea"],
+    "CRY": ["crystal-palace"], "EVE": ["everton"], "FUL": ["fulham"], "LEE": ["leeds-united"], "LIV": ["liverpool"],
+    "MCI": ["manchester-city"], "MUN": ["manchester-united"], "NEW": ["newcastle-united"], "NFO": ["nottingham-forest"],
+    "SUN": ["sunderland"], "TOT": ["tottenham-hotspur", "tottenham"], "WHU": ["west-ham-united", "west-ham"],
+    "WOL": ["wolverhampton-wanderers", "wolves"], "COV": ["coventry-city"], "HUL": ["hull-city"], "IPS": ["ipswich-town"],
+    "LEI": ["leicester-city"], "SOU": ["southampton"],
+}
 _lock = threading.Lock()
 
 
@@ -63,6 +72,7 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
 
     events = bootstrap.get("events") or []
     gws = [e["id"] for e in events if e.get("finished") or e.get("is_current")]
+    next_gw = next((e["id"] for e in events if e.get("is_next")), None)
     season = season_folder(bootstrap)
     code_to_id = {t.get("code"): t["id"] for t in bootstrap.get("teams") or []}
     elements = {p["id"]: p for p in bootstrap.get("elements") or []}
@@ -73,6 +83,7 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         results = list(pool.map(one, gws))
+        nxt_matches = _get_csv(f"{season}/By Gameweek/GW{next_gw}/matches.csv") if next_gw else None
 
     team_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
     player_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
@@ -116,9 +127,29 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
                 "box_touches": _f(r.get("touches_opposition_box")),
                 "defcon": cbit if pos == 2 else cbirt,
             })
+    # European games (team codes are blank for these, so read the clubs from the match id).
+    slug_to_id = {}
+    for t in bootstrap.get("teams") or []:
+        for sl in EURO_SLUGS.get(t.get("short_name"), []):
+            slug_to_id[sl] = t["id"]
+    euro: Dict[int, List[str]] = defaultdict(list)
+    for _, matches, _ in results + [(None, nxt_matches, None)]:
+        for m in matches or []:
+            tour = m.get("tournament") or ""
+            if tour == "prem" or not tour:
+                continue
+            mid = (m.get("match_id") or "")
+            rest = mid.split(f"-{tour}-", 1)[-1]
+            home, _, away = rest.partition("-vs-")
+            for side in (home, away):
+                for sl, tid in slug_to_id.items():
+                    if side == sl or side.startswith(sl + "-"):
+                        euro[tid].append(m.get("kickoff_time") or "")
+                        break
     for lst in list(team_matches.values()) + list(player_matches.values()):
         lst.sort(key=lambda x: (x["gw"], x["kickoff"]))
     return {"team_matches": dict(team_matches), "player_matches": dict(player_matches),
+            "euro": {k: sorted(set(v)) for k, v in euro.items()},
             "gameweeks_loaded": loaded, "gameweeks_expected": len(gws), "season": season}
 
 

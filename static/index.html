@@ -176,6 +176,10 @@ details.mv[open]{border-color:var(--accent)}
 .mvx{font:700 13px "Space Grotesk",Inter,sans-serif;margin-top:3px}
 .mvn{min-width:150px}
 tr.mvdiff td{border-top:2px solid var(--line)}
+.persona{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.ph{display:flex;gap:10px;align-items:center}
+.pic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:var(--panel);border:1px solid var(--line)}
+.verdict{margin-top:12px;border-radius:14px;padding:12px;border:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--panel))}
 .hide{display:none!important}
 @media (max-width:560px){.stat .spark{display:none}.pc{width:74px;padding:6px 3px}.pc .n{font-size:11px}.pc .o{font-size:10px}.stat .v{font-size:22px}header{padding:12px 16px}nav{padding:8px 12px}.card{padding:14px}}
 </style>
@@ -229,8 +233,9 @@ async function load(refresh){
 }
 $("#f").onsubmit=e=>{e.preventDefault();load(false)};
 
-function fx(cells){return cells.map(c=>c.length?c.map(f=>`<span class="fdr fdr${f.fdr||3}">${esc(f.opp)}${f.home?"":" (a)"}</span>`).join(""):`<span class="fdr blank">–</span>`).join("")}
-function fxNext(p){const c=p.fixtures[0]||[];return c.length?c.map(f=>`${f.opp}${f.home?" (H)":" (A)"}`).join(", "):"No game"}
+function fxTags(f){return `${f.derby?' <span title="Derby: expect a tight, unpredictable game">⚔</span>':""}${f.midweek_rest?` <span title="Played midweek, only ${f.midweek_rest} days' rest: tired legs and rotation risk">✈</span>`:""}`}
+function fx(cells){return cells.map(c=>c.length?c.map(f=>`<span class="fdr fdr${f.fdr||3}">${esc(f.opp)}${f.home?"":" (a)"}${fxTags(f)}</span>`).join(""):`<span class="fdr blank">–</span>`).join("")}
+function fxNext(p){const c=p.fixtures[0]||[];return c.length?c.map(f=>`${f.opp}${f.home?" (H)":" (A)"}${f.derby?" ⚔":""}${f.midweek_rest?" ✈":""}`).join(", "):"No game"}
 function flag(p){if(p.status==="a")return"";const bad=["i","s","u","n"].includes(p.status)||(p.chance!=null&&p.chance<=25);return `<span class="flag ${bad?"bad":""}" title="${esc(p.news)}">${bad?"!":"?"}</span>`}
 function byId(id){return D.squad.find(p=>p.id===id)}
 
@@ -271,7 +276,7 @@ function actItem(a){
 function overview(){
   const caps=D.captaincy.map((p,i)=>`<tr><td>${i+1}. <b>${esc(p.name)}</b> <span class="muted small">${esc(p.team)}</span></td><td class="small">${esc(fxNext(p))}</td><td class="num"><b>${fmt(p.xpts_next)}</b></td><td class="num">${fmt(p.selected)}%</td><td class="small muted">${esc(p.eo_note)}</td></tr>`).join("");
   const chips=D.chips.filter(c=>!["used","expired"].includes(c.status)).map(c=>`<div class="sig"><span class="pill ${c.status}">${esc(c.label)}</span>${c.rec_label?` <b class="small">Best: ${esc(c.rec_label)}</b>`:""} <span class="small">${esc(c.verdict)}</span></div>`).join("");
-  return head()+briefCard(false)+`<div class="grid g2">
+  return head()+panelCard()+briefCard(false)+`<div class="grid g2">
   <div class="card"><h2>Your GW${D.meta.next_gw} game plan</h2><ul class="acts">${D.actions.map(actItem).join("")}</ul>
    <div class="note">${D.meta.notes.map(esc).join("<br>")}</div></div>
   <div class="card"><h2>Captaincy shortlist</h2><div class="scroll"><table><tr><th>Player</th><th>Fixture</th><th class="num">xPts</th><th class="num">Owned</th><th></th></tr>${caps}</table></div>
@@ -482,12 +487,28 @@ function briefCard(full){
   }
   const when=B.generated_at?new Date(B.generated_at).toLocaleString("en-GB",{weekday:"short",hour:"2-digit",minute:"2-digit"}):"";
   const pl=(B.players||[]).filter(p=>full||p.mine);
+  const arrow=o=>o==null||o==0?"":o>0?`<span class="pill good" title="Scout's outlook">${"▲".repeat(Math.min(2,o))}</span>`:`<span class="pill bad" title="Scout's outlook">${"▼".repeat(Math.min(2,-o))}</span>`;
   const rows=pl.map(p=>{const c=p.start_chance;const cls=c==null?"":c<=40?"bad":c<=70?"warn":"good";
-    return `<div class="sig"><span class="pill ${cls}">${c==null?"–":c+"%"}</span> <b class="${p.mine?"mine":""}">${esc(p.name)}</b> <span class="muted small">${esc(p.team)} · ${p.pos} · ${esc(p.confidence||"")} confidence</span>${p.mine?'<span class="tag">yours</span>':""}
+    return `<div class="sig">${c==null?"":`<span class="pill ${cls}" title="Chance of starting">${c}%</span>`} ${arrow(p.outlook)} <b class="${p.mine?"mine":""}">${esc(p.name)}</b> <span class="muted small">${esc(p.team)} · ${p.pos} · ${esc(p.confidence||"")} confidence</span>${p.mine?'<span class="tag">yours</span>':""}
      <div class="small">${esc(p.verdict||"")}</div>${(p.sources||[]).length?`<div class="small muted">${p.sources.slice(0,3).map(s=>s.link?`<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.source||s.title||"source")}</a>`:esc(s.source||s.title||"")).join(" · ")}</div>`:""}</div>`}).join("");
   return `<div class="card" style="margin-bottom:14px"><h2>Claude's team-news briefing <span class="small muted">${esc(when)}</span></h2>
-   <p class="small">${esc(B.summary||"")}</p>${rows||'<p class="small muted">Nothing affecting your players.</p>'}
-   <div class="note">Written by Claude from the latest press-conference reports, club and fan-site news. Start chances feed into this gameweek's projections, weighted by confidence.</div></div>`;
+   <p class="small">${esc(B.summary||"")}</p>
+   ${B.captain&&B.captain.pick?`<div class="sig"><span class="pill play">Scout's captain</span> <b>${esc(B.captain.pick)}</b>${B.captain.alternative?` <span class="small muted">· differential: ${esc(B.captain.alternative)}</span>`:""}<div class="small">${esc(B.captain.reason||"")}</div></div>`:""}
+   ${(B.teams||[]).length?`<div class="sig small">${B.teams.map(t=>`${arrow(t.outlook)} <b>${esc(t.team)}</b> ${esc(t.note||"")}`).join("<br>")}</div>`:""}
+   ${(B.scout_notes||[]).length&&full?`<ul class="small" style="margin:6px 0 0;padding-left:18px">${B.scout_notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}
+   ${rows||'<p class="small muted">Nothing affecting your players.</p>'}
+   <div class="note">Written by Claude as a scout: press conferences, club and fan-site news, derbies, midweek games, form and gut feel. Start chances and outlooks (▲▼) feed into this gameweek's projections. ⚔ = derby, ✈ = played midweek.</div></div>`;
+}
+function panelCard(){
+  const P=(D.briefing||{}).panel;
+  if(!P)return "";
+  const roles=[["analyst","📊","The Analyst","Pure stats"],["scout","🔭","The Scout","Watches every game"],["terrace","🏟️","The Terrace","Gut feel & rivalries"],["owner","💼","The Owner","Speaks for you"]];
+  const V=P.verdict||{};
+  const vrows=[["Transfers",V.transfers],["Captain",V.captain],["Lineup",V.lineup],["Chip",V.chip]].filter(r=>r[1]);
+  return `<div class="card" style="margin-bottom:14px"><h2>The dugout: GW${D.meta.next_gw} panel</h2>
+   <div class="grid g2" style="gap:10px">${roles.map(([k,ic,name,sub])=>P[k]?`<div class="persona"><div class="ph"><span class="pic">${ic}</span><div><b>${name}</b><div class="small muted">${sub}</div></div></div><p class="small" style="margin:8px 0 0">${esc(P[k])}</p></div>`:"").join("")}</div>
+   ${vrows.length||V.summary?`<div class="verdict"><div class="ph"><span class="pic">✅</span><b>The Verdict</b></div>${V.summary?`<p class="small" style="margin:6px 0">${esc(V.summary)}</p>`:""}
+    <table>${vrows.map(r=>`<tr><td class="small muted" style="width:90px">${r[0]}</td><td class="small"><b>${esc(r[1])}</b></td></tr>`).join("")}</table></div>`:""}</div>`;
 }
 function compCard(){
   const C=D.competition||[];

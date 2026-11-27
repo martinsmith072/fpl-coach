@@ -35,11 +35,34 @@ def main(path: str) -> int:
             problems.append(f"{where}: start_chance must be 0-100 or null")
         if p.get("confidence") not in ("high", "medium", "low"):
             problems.append(f"{where}: confidence must be high, medium or low")
+        o = p.get("outlook")
+        if o is not None and not (isinstance(o, (int, float)) and -2 <= o <= 2):
+            problems.append(f"{where}: outlook must be -2 to 2")
         if not p.get("verdict"):
             problems.append(f"{where}: missing verdict")
         for s in p.get("sources") or []:
             if s.get("link") and not str(s["link"]).startswith("http"):
                 problems.append(f"{where}: bad source link {s['link']}")
+    shorts = {t["short_name"] for t in bootstrap["teams"]}
+    for i, t in enumerate(data.get("teams") or []):
+        if t.get("team") not in shorts:
+            problems.append(f"teams[{i}]: unknown club '{t.get('team')}' (use FPL short names like LIV)")
+        o = t.get("outlook")
+        if o is not None and not (isinstance(o, (int, float)) and -2 <= o <= 2):
+            problems.append(f"teams[{i}]: outlook must be -2 to 2")
+    for tid, panel in (data.get("panel") or {}).items():
+        if not str(tid).isdigit():
+            problems.append(f"panel: keys must be FPL team IDs, got '{tid}'")
+            continue
+        for role in ("analyst", "scout", "terrace", "owner", "verdict"):
+            if not panel.get(role):
+                problems.append(f"panel[{tid}]: missing '{role}'")
+        v = panel.get("verdict") or {}
+        if v and not isinstance(v, dict):
+            problems.append(f"panel[{tid}].verdict must be an object (transfers, captain, lineup, chip, summary)")
+    cap = data.get("captain")
+    if cap is not None and not (isinstance(cap, dict) and cap.get("pick")):
+        problems.append("captain must be an object with a 'pick'")
     if problems:
         print("Problems:\n- " + "\n- ".join(problems))
         return 1

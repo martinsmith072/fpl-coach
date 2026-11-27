@@ -1,6 +1,6 @@
 {
  "gameweek": 12,
- "generated_at": "2026-11-27T12:52:28+00:00",
+ "generated_at": "2026-11-27T13:23:42+00:00",
  "news_collected_at": "2026-11-27T12:51:27.095033+00:00",
  "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal host Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
  "players": [
@@ -71,5 +71,73 @@
     }
    ]
   }
- ]
+ ],
+ "captain": {
+  "pick": "Haaland",
+  "alternative": "N.Jackson",
+  "reason": "Coin-flip on the numbers. Arsenal might be without Raya, so City could face a back-up keeper, and three-quarters of managers will captain Haaland. Jackson at Ipswich is the brave differential."
+ },
+ "scout_notes": [
+  "Merseyside derby, Sunday 12:00: Liverpool were in Bruges on Wednesday night. Early kick-offs after Europe are classic banana skins, and derbies rarely follow form.",
+  "Bournemouth have won ten in a row, but played 90 minutes with ten men in Vigo on Thursday night before a Sunday lunchtime trip to Fulham. Expect heavy legs and maybe some rotation.",
+  "Brighton also played on Thursday (4-0 v Craiova). Conference League games often bring rotation, and De Cuyper started and scored, so watch for him being rested against Newcastle.",
+  "Ipswich are on course for a record-bad defensive season. Villa lost in Istanbul on Tuesday but have four days' rest: a good spot for Jackson.",
+  "Chelsea have had a full week to stew on the 4-1 defeat to Leeds and face a Forest side in poor form (lost four of five). A bounce-back game tonight.",
+  "City have won one in five and go to the in-form league leaders. Haaland's chances are still coming (1.03 xG last week), but this is his hardest fixture of the run."
+ ],
+ "teams": [
+  {
+   "team": "LIV",
+   "outlook": -1,
+   "note": "Bruges on Wednesday, then a 12:00 derby away: tired legs and a hostile derby crowd."
+  },
+  {
+   "team": "BOU",
+   "outlook": -1,
+   "note": "Thursday night in Spain with ten men, then Sunday lunchtime at Fulham."
+  },
+  {
+   "team": "MCI",
+   "outlook": -1,
+   "note": "One win in five and away at the league leaders."
+  },
+  {
+   "team": "AVL",
+   "outlook": 1,
+   "note": "Ipswich have one of the worst defences in the league."
+  },
+  {
+   "team": "CHE",
+   "outlook": 1,
+   "note": "Full week's rest after losing 4-1 to Leeds; Forest are struggling."
+  }
+ ],
+ "panel": {
+  "633619": {
+   "analyst": "Projected 51 points with the current XI. Raya is the problem: 1.8 xPts at 45% to start, with a non-playing backup. Dovin → Trafford is the best single move (+7.5 over 5 GWs), level with Diop → Hill. Captaincy is a statistical tie: Barry 5.2, Haaland 4.95. No chip clears its bar this week; the Wildcard is worth about +10.",
+   "scout": "Arteta's latest update on Raya stopped short of clearing him, and FPL still has him at 50%. I wouldn't trust him. Schade lost his place to Wilson and Brentford won 4-0, so he stays on the bench. Rayan and the Brighton trio played on Thursday, so there's some rotation risk, but all of them are regular starters. Palmer and Rogers have had a full week off, which is the best rest in your team.",
+   "terrace": "Arsenal v City is a title six-pointer, and City in a slump sometimes means a wounded animal. If Raya doesn't make it, Haaland against a back-up keeper is exactly when he wakes up. Everton at home in the derby against a tired Liverpool at lunchtime: Barry won't lack motivation. And never write off Chelsea after a hiding.",
+   "owner": "No Wildcard. These are permanent moves and most of this squad is good. Raya will be back, so I'm not selling him over a shoulder knock. I want cover in goal without spending the chip, and I'm not taking a hit after last week. I need to start climbing back up, but sensibly.",
+   "verdict": {
+    "summary": "Everyone agrees on protecting the goal without overreacting. The captaincy is a tie on paper, so the Terrace's Raya point and the rank-protection argument tip it to Haaland.",
+    "transfers": "Dovin → Trafford (free). Diop → Hill next week.",
+    "captain": "Haaland, vice Barry.",
+    "lineup": "Start Trafford unless Raya is confirmed fit. Bench Schade; keep Groß in.",
+    "chip": "None. Keep the Wildcard and Free Hit."
+   }
+  },
+  "258412": {
+   "analyst": "Thiago is still suspended, and Thiago → Barry is the best single move (+6.8). Tzolakis (Hull, the busiest keeper in the league) starts ahead of the injured Raya. Haaland 4.95 and Jackson 4.5 are close for the armband. Bench Boost is best held until a double gameweek.",
+   "scout": "Dewsbury-Hall and Jacquet are on opposite sides of the derby, so one of them is likely to have a bad afternoon. Manzambi is back in the Villa side and fit. Barnes goes to a Brighton side that played on Thursday. Hall is still a doubt with an unspecified injury, so leave him on the bench.",
+   "terrace": "Str8 outta Brentford are captaining Haaland. To catch them in the mini-league, you can't just copy them. Jackson against the leakiest defence in the league is the shout. Tzolakis has made more saves than anyone, and Palace have lost five in a row, so he could be busy again.",
+   "owner": "I'm 6.3 million and chasing, and I want to finish above Str8 outta Brentford in our mini-league. Make the obvious transfer, but I'll take a calculated risk on the armband.",
+   "verdict": {
+    "summary": "The Analyst calls the captaincy close, so the Owner's need to catch up decides it: a differential captain. The transfer is a no-brainer.",
+    "transfers": "Thiago → Barry (free).",
+    "captain": "N.Jackson, vice Haaland. A differential to gain ground in the mini-league.",
+    "lineup": "Tzolakis in goal, Raya and Hall on the bench.",
+    "chip": "None."
+   }
+  }
+ }
 }
