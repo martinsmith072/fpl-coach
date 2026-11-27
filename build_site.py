@@ -119,7 +119,9 @@ def main() -> int:
     bootstrap = server.fpl_get("/bootstrap-static/")
     nxt = next((e for e in bootstrap["events"] if e.get("is_next")), None)
     if nxt and projections:
-        audit.record(log, nxt["id"], nxt["deadline_time"], projections)
+        brief = server.load_briefing() or {}
+        calls = brief.get("gut_calls") or [] if brief.get("gameweek") == nxt["id"] else []
+        audit.record(log, nxt["id"], nxt["deadline_time"], projections, calls)
     report = audit.score(log, bootstrap, lambda gw: server.fpl_get(f"/event/{gw}/live/", ttl=3600), squads)
     with open(os.path.join(data_dir, "projection_log.json"), "w", encoding="utf-8") as fh:
         json.dump(log, fh)

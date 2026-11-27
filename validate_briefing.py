@@ -56,21 +56,37 @@ def main(path: str) -> int:
         if not str(tid).isdigit():
             problems.append(f"panel: keys must be FPL team IDs, got '{tid}'")
             continue
-        roles = panel.get("roles") or {}
-        for role in roles_needed:
-            r = roles.get(role)
-            if not isinstance(r, dict) or not r.get("recommendation"):
-                problems.append(f"panel[{tid}].roles.{role}: missing or has no recommendation")
-                continue
-            c = r.get("confidence")
-            if not (isinstance(c, (int, float)) and 0 <= c <= 100):
-                problems.append(f"panel[{tid}].roles.{role}: confidence must be 0-100")
+        if "roles" in panel:  # full decision engine
+            for role in roles_needed:
+                r = (panel.get("roles") or {}).get(role)
+                if not isinstance(r, dict) or not r.get("recommendation"):
+                    problems.append(f"panel[{tid}].roles.{role}: missing or has no recommendation")
+                    continue
+                c = r.get("confidence")
+                if not (isinstance(c, (int, float)) and 0 <= c <= 100):
+                    problems.append(f"panel[{tid}].roles.{role}: confidence must be 0-100")
+            pipe = panel.get("pipeline") or {}
+            for step in ("model", "news", "objective", "sanity"):
+                if not pipe.get(step):
+                    problems.append(f"panel[{tid}].pipeline: missing '{step}'")
         chair = panel.get("chair") or {}
         for key in ("summary", "verdict", "confidence"):
             if chair.get(key) in (None, ""):
                 problems.append(f"panel[{tid}].chair: missing '{key}'")
         if chair.get("verdict") not in (None, "act", "wait", "avoid"):
             problems.append(f"panel[{tid}].chair.verdict must be act, wait or avoid")
+        plan = panel.get("season_plan")
+        if plan is not None:
+            for w in plan.get("watchlist") or []:
+                if w.get("id") not in ids:
+                    problems.append(f"panel[{tid}].season_plan.watchlist: unknown FPL id {w.get('id')}")
+    for i, c in enumerate(data.get("gut_calls") or []):
+        if c.get("id") not in ids:
+            problems.append(f"gut_calls[{i}]: unknown FPL id {c.get('id')}")
+        if c.get("call") not in ("over", "under"):
+            problems.append(f"gut_calls[{i}]: call must be 'over' or 'under'")
+        if not isinstance(c.get("model_xpts"), (int, float)):
+            problems.append(f"gut_calls[{i}]: model_xpts must be a number")
     cap = data.get("captain")
     if cap is not None and not (isinstance(cap, dict) and cap.get("pick")):
         problems.append("captain must be an object with a 'pick'")

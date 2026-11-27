@@ -39,13 +39,20 @@ result, a stadium, a manager's habit) must come from the news file or the FPL an
 haven't seen it reported, don't state it. This repository is public: never write names, family
 details or other personal information about the team owners.
 
-## The panel (one per team in teams.json)
-Follow **`DECISION_ENGINE.md`** exactly: its weighted roles, advisory modules, process roles, decision
-rules and the Chair's output. Ground every number in the app's data: run
-`python3 -c "import server, json; d=server.load_team(<ID>); print(json.dumps({k: d[k] for k in ('meta','actions','lineup','captaincy','transfers','chips')}, default=str)[:20000])"`
+## The panel (per team in teams.json)
+Check each team's profile in `OWNERS.md`:
+- **Full decision engine** (633619): follow **`DECISION_ENGINE.md`**: the four-step `pipeline`,
+  the role briefs, the Chair, a `season_plan` (objective, chip calendar, watchlist) and a `review`
+  of the gameweek just played. Log any gut-feel view that disagrees with the model in `gut_calls`.
+- **Short briefing** (everyone else): only `chair` (summary, move, captain, confidence, verdict).
+
+Ground every number in the app's data:
+`python3 -c "import server, json; d=server.load_team(<ID>); print(json.dumps({k: d[k] for k in ('meta','actions','lineup','captaincy','transfers','chips','history')}, default=str)[:24000])"`
 and read squad entries for `xpts`, `start_prob`, `vorp`, `ppm`, `set_pieces`, `recent`, `fixtures`
 (⚔ derby, ✈ midweek) and the captaincy list's `p_return`, `p_haul`, `floor` and `ceiling`.
-Read the owner's profile in `OWNERS.md` for rank target and risk appetite.
+For the review, use the last gameweek in `history` and, once it exists, the published audit
+(`https://martinsmith072.github.io/fpl-coach/data/audit.json`, or rebuild with `build_site.py`).
+Model settings are frozen (see `MODEL_CHANGELOG.md`): never change code in a briefing run.
 
 ## What to write
 Players where the news says something about **whether they will start or play** this gameweek, or where
@@ -60,29 +67,26 @@ selection. Skip transfer gossip, opinion pieces without new information, and mat
               "reason": "One or two sentences: why, including the gut-feel part."},
   "scout_notes": ["3-6 short opinions on this gameweek: derbies, tired teams, banana skins, form."],
   "teams": [{"team": "LIV", "outlook": -1, "note": "Played in Bruges on Wednesday; derby away at 12:00."}],
+  "gut_calls": [{"id": 249, "name": "Barry", "call": "over", "model_xpts": 5.2,
+                 "reason": "Home derby against a Liverpool side that played on Wednesday."}],
   "panel": {
     "633619": {
-      "roles": {
-        "analyst":            {"recommendation": "…", "confidence": 70, "metrics": "…", "risk": "…", "alternative": "…", "horizon": 3, "data_limits": "…"},
-        "fixture_planner":    {"…": "same fields"},
-        "risk_manager":       {"…": "same fields"},
-        "captain_specialist": {"…": "same fields, plus", "safest": "Haaland", "upside": "Barry", "vice": "Barry"},
-        "template_watcher":   {"…": "same fields"},
-        "chaos_agent":        {"…": "same fields (say 'not needed' when the team isn't too template or chasing)"},
-        "scout":              {"…": "same fields"},
-        "set_piece_expert":   {"…": "same fields"},
-        "sentinel":           {"…": "same fields"},
-        "architect":          {"…": "same fields"},
-        "model_auditor":      {"…": "same fields"}
-      },
-      "chair": {
-        "summary": "One paragraph.", "move": "Dovin → Trafford", "captain": "Haaland (vice Barry)",
-        "confidence": 70, "expected_gain": "+7.5 xPts over 5 GWs", "downside": "…",
-        "alternative": "…", "fixtures": "TRAFFORD: COV, …", "flags": "…", "fit": "…",
-        "conflicts": "Who disagreed, who won and why.", "verdict": "act"
-      }
-    }
+      "pipeline": {"model": "…", "news": "…", "objective": "…", "sanity": "…"},
+      "roles": {"analyst": {"recommendation": "…", "confidence": 70, "metrics": "…", "risk": "…",
+                            "alternative": "…", "horizon": 3, "data_limits": "…"},
+                "…": "fixture_planner, risk_manager, captain_specialist, template_watcher, chaos_agent,
+                      scout, set_piece_expert, sentinel, architect, model_auditor"},
+      "chair": {"summary": "…", "move": "…", "captain": "…", "confidence": 65, "expected_gain": "…",
+                "downside": "…", "alternative": "…", "fixtures": "…", "flags": "…", "fit": "…",
+                "conflicts": "…", "decided_by": "Step 3 (objective)", "verdict": "act"},
+      "season_plan": {"objective": "Most points this season",
+                      "chip_calendar": [{"chip": "Bench Boost", "gw": 16, "why": "…"}],
+                      "watchlist": [{"id": 60, "name": "Hill", "target_gw": 13, "why": "…"}]},
+      "review": {"gw": 11, "recommended": "…", "happened": "…", "process": "sound", "lesson": "…"}
+    },
+    "258412": {"chair": {"summary": "…", "move": "…", "captain": "…", "confidence": 60, "verdict": "act"}}
   },
+
 
   "generated_at": "2026-11-20T15:04:00Z",
   "news_collected_at": "<collected_at from the news file>",

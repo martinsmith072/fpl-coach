@@ -1,6 +1,6 @@
 {
  "gameweek": 12,
- "generated_at": "2026-11-27T13:35:12+00:00",
+ "generated_at": "2026-11-27T13:43:49+00:00",
  "news_collected_at": "2026-11-27T12:51:27.095033+00:00",
  "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal host Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
  "players": [
@@ -73,9 +73,9 @@
   }
  ],
  "captain": {
-  "pick": "Haaland",
-  "alternative": "Barry",
-  "reason": "A statistical tie (Barry 5.2 vs Haaland 4.65, each about a 46-47% chance of a return and 13% of a haul). With 75.6% ownership, Haaland protects rank."
+  "pick": "Barry",
+  "alternative": "Haaland",
+  "reason": "For a points goal, the highest projection wins: Barry 5.2 vs Haaland 4.65, with equal chances of a return. A small margin."
  },
  "scout_notes": [
   "Merseyside derby, Sunday 12:00: Liverpool were in Bruges on Wednesday night. Early kick-offs after Europe are classic banana skins, and derbies rarely follow form.",
@@ -134,39 +134,39 @@
      "data_limits": "No blank or double gameweeks are known before GW19; cup reschedules could change that."
     },
     "risk_manager": {
-     "recommendation": "Make the free transfer, take no hit, and keep Haaland as captain.",
+     "recommendation": "Make the free transfer and take no hit. With a points goal, ownership doesn't change the captain call.",
      "confidence": 75,
-     "metrics": "Rank about 1.33M. Haaland is owned by 75.6% of managers; missing his haul as captain costs roughly 0.75× his points in rank terms. No −4 clears the 2-3 GW bar this week (best double is about +1 over the single).",
-     "risk": "Raya keeps falling in price (−437k net transfers); holding him risks a 0.1m drop.",
-     "alternative": "If Raya is ruled out before 18:30, the transfer is even more valuable; if he's confirmed, it's still the right medium-term move.",
+     "metrics": "No −4 clears the bar this week (the best double is about +1 over the single). Raya's price is falling (−437k net).",
+     "risk": "Raya fitness news after the deadline can't be reacted to.",
+     "alternative": "Diop → Hill, accepting the goalkeeper risk.",
      "horizon": 3,
      "data_limits": "Effective ownership is approximated by ownership."
     },
     "captain_specialist": {
-     "recommendation": "Captain Haaland, vice Barry.",
-     "confidence": 58,
+     "recommendation": "Captain Barry, vice N.Jackson.",
+     "confidence": 55,
      "metrics": "Barry 5.2 xPts, 46% return, 13% haul, pens, 11% owned. Haaland 4.65 xPts (City in a slump, Arsenal's defence is the league's best), 47% return, 13% haul, pens, 75.6% owned. Jackson 4.8, 37% return, 8% haul, pens 3rd. Groß 4.2, 41% return, all Brighton set pieces.",
-     "risk": "Haaland at Arsenal has the lowest ceiling of his run; if Barry hauls, the differential is lost.",
-     "alternative": "Barry as captain if you're willing to take a rank risk for a small expected gain.",
+     "risk": "A one-week margin of about 10%; Haaland's ceiling is just as high.",
+     "alternative": "Haaland (equal chance of a return, slightly lower projection).",
      "horizon": 1,
      "data_limits": "Captaincy share this week isn't published until the deadline.",
      "safest": "Haaland",
      "upside": "Barry",
-     "vice": "Barry"
+     "vice": "N.Jackson"
     },
     "template_watcher": {
-     "recommendation": "Follow the template on Haaland; break it on goalkeeper by moving early on Trafford.",
+     "recommendation": "Use the field's moves as information only. Trafford is rising (+210k), so moving now saves 0.1m; Raya is falling.",
      "confidence": 62,
-     "metrics": "The field is selling Raya (−437k) and Haaland (−263k), and buying Van Hecke (+266k), Trafford (+210k), Hill (+167k) and N.Jackson (+138k). Haaland is still at 75.6%.",
+     "metrics": "Most bought: Van Hecke +266k, Isak +229k, Trafford +210k, Hill +167k. Most sold: Raya −437k, Haaland −263k.",
      "risk": "Trafford is rising; waiting could cost 0.1m.",
      "alternative": "Hold Raya and Dovin and accept the goalkeeper risk.",
      "horizon": 3,
      "data_limits": "Price-change timing is estimated from net transfers."
     },
     "chaos_agent": {
-     "recommendation": "Not needed this week. The squad isn't template-heavy (Rayan 2.4%, Vuskovic 12%, Barry 11%) and the owner wants a steady climb.",
+     "recommendation": "Barry as captain is the only 'bold' call, and it's backed by the numbers, not chaos.",
      "confidence": 70,
-     "metrics": "If chasing: captain Barry (11% owned, penalties, derby at home against a Liverpool side that played on Wednesday).",
+     "metrics": "Barry 11% owned, highest projection in the squad, penalty taker, home derby against a Liverpool side that played on Wednesday.",
      "risk": "A Barry captaincy that blanks while Haaland hauls costs about 8-10 points of rank equivalent.",
      "alternative": "Barry captain.",
      "horizon": 1,
@@ -219,125 +219,80 @@
     }
    },
    "chair": {
-    "summary": "The squad's biggest weakness is goalkeeper minutes: Raya is 50% and Dovin doesn't play. The Analyst, Risk Manager and Architect agree that Dovin → Trafford fixes it for free without selling a good player, and it's also the best projected transfer. The captaincy is a statistical tie, so the Risk Manager (20%) and Captain Specialist (15%) side with rank protection: Haaland, with Barry as vice. No chip clears its bar.",
+    "summary": "Your goal is the most points, so the Chair takes the highest expected-points option at each decision. Dovin → Trafford fixes the 50% Raya risk for free and is the best projected transfer. For captain, Barry projects slightly higher than Haaland, and ownership no longer matters, so the armband goes to Barry, with N.Jackson (4.78) as vice ahead of Haaland (4.65). The margin is small, though; Haaland is a perfectly good alternative.",
     "move": "Dovin → Trafford (free transfer)",
-    "captain": "Haaland (vice Barry)",
-    "confidence": 68,
-    "expected_gain": "+7.5 xPts over 5 GWs; about +3 this week if Raya misses out",
-    "downside": "If Raya is fit, Trafford sits on the bench this week. You spend £1.1m of the bank.",
+    "captain": "Barry (vice N.Jackson)",
+    "confidence": 62,
+    "expected_gain": "Transfer +7.5 xPts over 5 GWs (about +3 this week if Raya misses out). Captaincy about +0.5 xPts vs Haaland.",
+    "downside": "If Raya is fit, Trafford sits on the bench this week. If Haaland hauls and Barry blanks, you'd have been about 4-10 points better with Haaland.",
     "alternative": "Diop → Hill (+6.8 over 5 GWs), keeping the goalkeeper risk",
     "fixtures": "Trafford: COV, MCI(a), IPS, LIV(a), FUL · Haaland: ARS(a), LEE, BRE(a), CHE, HUL · Barry: LIV⚔, AVL(a), FUL, BHA(a), NFO(a)",
     "flags": "Raya 50% (shoulder) · Schade benched · Rayan and Brighton ✈ played Thursday · Barry derby ⚔",
     "fit": "Yes. Two playing keepers, £0.8m in the bank, all chips kept. Hill is next week's target.",
-    "conflicts": "The Analyst slightly prefers Barry as captain (5.2 vs 4.65); the Risk Manager overrules on ownership (75.6% vs 11%) because the gap is inside the model's error.",
-    "verdict": "act"
+    "conflicts": "Rank protection would have chosen Haaland; with a points goal, step 3 picks the higher projection. The Model Auditor notes the captain margin is inside the model's error.",
+    "verdict": "act",
+    "decided_by": "Step 3 (objective: most points)"
+   },
+   "pipeline": {
+    "model": "Dovin → Trafford is the best transfer (+7.5 xPts over 5 GWs); Diop → Hill is next (+6.8). Captain: Barry 5.2 xPts (46% return, 13% haul, penalties) edges Haaland 4.65 (47% return, 13% haul, penalties).",
+    "news": "Raya 50% (shoulder, not cleared): a real chance of 0 from goal with Dovin as backup. Schade dropped last game. Rayan and the Brighton trio played Thursday (✈). Barry's derby is ⚔: tighter game, already reflected.",
+    "objective": "Most points: take the highest expected points. Trafford gives the biggest gain for no hit. Barry is the higher-projection captain; Haaland's 76% ownership doesn't matter for a points goal.",
+    "sanity": "The transfer is well supported. The captaincy gap (0.55 xPts, about 10%) is smaller than the model's error on one player in one week, so it's a lean, not a lock. No audit history yet."
+   },
+   "season_plan": {
+    "objective": "Most points this season (risk-neutral on expected points)",
+    "chip_calendar": [
+     {
+      "chip": "Bench Boost",
+      "gw": 16,
+      "why": "Worth about +12-13 from GW13 to GW18 with no standout week; pencilled for GW16 unless a double gameweek is announced. Needs two playing keepers (Trafford helps)."
+     },
+     {
+      "chip": "Wildcard",
+      "when": "Hold; reassess at GW15",
+      "why": "Peaks around +14 in GW14, below the +20 bar. Must be used by GW19 or it's lost."
+     },
+     {
+      "chip": "Free Hit",
+      "when": "Emergency cover until GW19",
+      "why": "No blank gameweeks known. Keep it for an injury or suspension crisis."
+     },
+     {
+      "chip": "Triple Captain",
+      "when": "Second half (from GW20)",
+      "why": "This half's is used. Save it for a double gameweek."
+     }
+    ],
+    "watchlist": [
+     {
+      "id": 60,
+      "name": "Hill",
+      "target_gw": 13,
+      "why": "Diop → Hill next week: 8.3 above replacement, 100% start, 5.3% owned, and rising in price (+167k)."
+     },
+     {
+      "id": 542,
+      "name": "E.Le Fée",
+      "target_gw": 14,
+      "why": "Scout pick: 3.1% owned, takes Sunderland's penalties, free kicks and corners, 7.1 above replacement. A replacement for Schade."
+     },
+     {
+      "id": 112,
+      "name": "Van Hecke",
+      "target_gw": 13,
+      "why": "Cheaper alternative to Hill (5.2m), the most bought defender (+266k)."
+     }
+    ]
+   },
+   "review": {
+    "gw": 11,
+    "recommended": "Thiago + Diop → Barry + Hill, captain Haaland, start Groß over Schade.",
+    "happened": "25 points (average 35). Konsa → Vuskovic was made instead of Diop → Hill: Vuskovic 0, Hill 14. Haaland (C) 2 points from 1.03 xG. Raya 1 point, injured during the game. The defence conceded across the board.",
+    "process": "Mostly sound, but unlucky",
+    "lesson": "One week proves nothing about Vuskovic vs Hill. When you overrule the model, log it as a gut call so the audit can learn which works better over time."
    }
   },
   "258412": {
-   "roles": {
-    "analyst": {
-     "recommendation": "Thiago → Barry: +6.9 xPts over 5 GWs.",
-     "confidence": 74,
-     "metrics": "Thiago suspended until 5 Dec (0 next). Barry 5.2 next, 25.2 over 5, 100% start, pens. Hall → Hill +6.5.",
-     "risk": "Barry plays in a derby, which adds variance.",
-     "alternative": "Thiago → Evanilson (+6.2).",
-     "horizon": 5,
-     "data_limits": "As for the other team."
-    },
-    "fixture_planner": {
-     "recommendation": "Barry's run is good after the derby: AVL(a), FUL, BHA(a), NFO(a).",
-     "confidence": 62,
-     "metrics": "Everton: LIV⚔, AVL(a), FUL, BHA(a), NFO(a). Villa (Jackson, Manzambi): IPS(a), EVE, CRY, COV(a)⚔, CHE(a).",
-     "risk": "Everton's form is mixed (L-L-W-W-L).",
-     "alternative": "Evanilson (BOU: HUL and COV in the next 5).",
-     "horizon": 6,
-     "data_limits": "No doubles known."
-    },
-    "risk_manager": {
-     "recommendation": "The free transfer is safe. A differential captain is acceptable at 6.3M because the downside in rank terms is small.",
-     "confidence": 60,
-     "metrics": "Rank about 6.3M; Haaland is 75.6% owned. At this rank, gaining places needs differentials.",
-     "risk": "If Jackson blanks and Haaland hauls, you lose about 5-8 points relative.",
-     "alternative": "Haaland captain to protect.",
-     "horizon": 1,
-     "data_limits": "EO approximated by ownership."
-    },
-    "captain_specialist": {
-     "recommendation": "Captain N.Jackson, vice Haaland.",
-     "confidence": 52,
-     "metrics": "Jackson 4.8 xPts at IPS (one of the leakiest defences), 37% return, 8% haul, 37% owned. Haaland 4.65, 47% return, 13% haul, 75.6% owned.",
-     "risk": "Jackson is third on Villa's penalties and played in Istanbul on Tuesday.",
-     "alternative": "Haaland (safer, higher haul chance).",
-     "horizon": 1,
-     "data_limits": "As above.",
-     "safest": "Haaland",
-     "upside": "N.Jackson",
-     "vice": "Haaland"
-    },
-    "template_watcher": {
-     "recommendation": "Break the template on the captaincy; follow it with Barry.",
-     "confidence": 55,
-     "metrics": "Most-bought: Van Hecke, Trafford, Isak, Hill. Barry's ownership is 11% and falling slightly.",
-     "risk": "",
-     "alternative": "Captain Haaland with the template.",
-     "horizon": 1,
-     "data_limits": "As above."
-    },
-    "chaos_agent": {
-     "recommendation": "Yes: chasing rank, so captain Jackson against Ipswich.",
-     "confidence": 58,
-     "metrics": "Ipswich have one of the leakiest defences this season; Jackson has 2.9 xG in his last 6.",
-     "risk": "A blank costs relative points.",
-     "alternative": "Barry captain (bigger differential, derby).",
-     "horizon": 1,
-     "data_limits": "Gut feel is part of this call."
-    },
-    "scout": {
-     "recommendation": "Le Fée (3.1%) and Hill (5.3%) are the best value targets for next week.",
-     "confidence": 58,
-     "metrics": "As for the other team.",
-     "risk": "",
-     "alternative": "Silva (BOU).",
-     "horizon": 3,
-     "data_limits": "As above."
-    },
-    "set_piece_expert": {
-     "recommendation": "Thiago → Barry keeps a penalty taker in that slot (both are first-choice).",
-     "confidence": 70,
-     "metrics": "Barry pens 1; Groß all set pieces; Barnes corners 4; Hall FK 1 and corners 1 (but injured).",
-     "risk": "",
-     "alternative": "",
-     "horizon": 6,
-     "data_limits": ""
-    },
-    "sentinel": {
-     "recommendation": "Raya (50%) on the bench; Hall (75%, unspecified) stays benched; Manzambi is back (82% start).",
-     "confidence": 66,
-     "metrics": "Tzolakis is the safe keeper (100%). Brighton trio played Thursday (✈).",
-     "risk": "Raya can't be relied on.",
-     "alternative": "",
-     "horizon": 1,
-     "data_limits": "Headlines only."
-    },
-    "architect": {
-     "recommendation": "The transfer fits; keep Bench Boost for GW13-16 (+14 vs +10 now).",
-     "confidence": 66,
-     "metrics": "Bench Boost peaks around GW13-14. The Triple Captain is best held for a double.",
-     "risk": "",
-     "alternative": "",
-     "horizon": 6,
-     "data_limits": ""
-    },
-    "model_auditor": {
-     "recommendation": "Evidence for the transfer is solid; the captaincy is a coin flip.",
-     "confidence": 55,
-     "metrics": "The captain gap is 0.13 xPts.",
-     "risk": "",
-     "alternative": "",
-     "horizon": 1,
-     "data_limits": "Projection log starts this week; first calibration after GW12. Ownership is used as a proxy for effective ownership (captaincy share for this week isn't published until the deadline)."
-    }
-   },
    "chair": {
     "summary": "Thiago is suspended, so Thiago → Barry is the clear move: like-for-like penalty taker, best projection. At 6.3M the Chaos Agent's case for a differential captain is valid, and the Risk Manager agrees the downside is small at this rank, so the Chair backs Jackson against Ipswich.",
     "move": "Thiago → Barry (free transfer)",
@@ -353,5 +308,28 @@
     "verdict": "act"
    }
   }
- }
+ },
+ "gut_calls": [
+  {
+   "id": 411,
+   "name": "Haaland",
+   "call": "over",
+   "model_xpts": 4.65,
+   "reason": "If Raya misses out, City face Arsenal's back-up keeper; Haaland's chances are still coming (1.03 xG last week)."
+  },
+  {
+   "id": 154,
+   "name": "Palmer",
+   "call": "over",
+   "model_xpts": 3.84,
+   "reason": "A full week's rest after the 4-1 defeat to Leeds, against a Forest side that has lost four of five."
+  },
+  {
+   "id": 67,
+   "name": "Rayan",
+   "call": "under",
+   "model_xpts": 3.22,
+   "reason": "Played 89 minutes in Vigo on Thursday night with ten men, then a Sunday lunchtime away game."
+  }
+ ]
 }
