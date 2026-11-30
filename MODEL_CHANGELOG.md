@@ -25,4 +25,11 @@ evidence.
 | Recent form blend | 40% last 6 matches | Underlying form vs season |
 
 ## Changes
-_None since the freeze._
+### After GW12: scout outlooks no longer move projections
+- **Setting:** `SCOUT_STEP` 6% → 0%.
+- **Evidence:** the GW12 team outlooks were right 1 time in 5 (LIV −1 ✓; BOU −1, MCI −1, AVL +1 and CHE +1 ✗).
+  The core model beat FPL's own forecast again in GW12 (error 1.55 vs 1.63), so unproven gut
+  adjustments shouldn't be layered on top of it.
+- **What happens now:** outlooks are still written in the briefing, but as **gut calls** that the audit
+  scores. If gut calls beat the model over at least 20 calls, a weight comes back.
+- Core model settings are unchanged.

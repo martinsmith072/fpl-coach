@@ -439,7 +439,7 @@ DERBY_DAMPING = 0.75   # derbies are tighter: the favourite's edge is cut by a q
 MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
 MIDWEEK_START_MULT = 0.9
 MIDWEEK_FORM_MULT = 0.97
-SCOUT_STEP = 0.06      # each step of the scout's outlook (-2..+2) moves this week's projection by 6%
+SCOUT_STEP = 0.0       # scout outlooks are logged as gut calls, not applied (GW12: 1 of 5 team outlooks right; see MODEL_CHANGELOG)
 
 
 def is_derby(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
