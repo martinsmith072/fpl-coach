@@ -17,8 +17,9 @@ uses each player's start chance in this gameweek's projections, so be accurate a
    or the `fpl_status`, `fpl_chance` and `fpl_news` fields already in the news file.
 
 ## When to stop without writing anything
-- The news file's `gameweek` is not the next FPL gameweek, or `collected_at` is more than 6 hours old
-  even after you tried a fresh collection (see Inputs).
+- The news file's `gameweek` is not the next FPL gameweek, or `collected_at` is more than 10 hours old.
+  (The collector runs every 3 hours near a deadline. If starting a fresh collection isn't allowed in
+  your session, skip that step and use the file as long as it's within 10 hours.)
 - The deadline is more than 36 hours away, or has passed.
 - `team_news.json` already exists for this gameweek and nothing material has changed since.
 

@@ -1,362 +1,63 @@
 {
- "gameweek": 12,
- "generated_at": "2026-11-27T16:12:02+00:00",
- "news_collected_at": "2026-11-27T16:10:30.396838+00:00",
- "summary": "Friday-night deadline (18:30), with Forest v Chelsea tonight. The big one for you is Raya: FPL has him at 50% with a shoulder problem. The Guardian says it's not serious and needs no surgery, but Arsenal host Man City and Arteta's update today keeps him a doubt. Schade was dropped by Brentford last time out, and Calafiori was rested in midweek. Rayan scored Bournemouth's winner on Wednesday.",
+ "gameweek": 13,
+ "generated_at": "2026-12-01T16:20:22+00:00",
+ "news_collected_at": "2026-12-01T16:18:56.773305+00:00",
+ "summary": "Midweek round, deadline Tuesday 18:30. Vuskovic is a real doubt (ankle): Hurzeler said 'it doesn't look good', though today's reports are 'hopeful'. Brentford have a striker crisis (Wilson forced off, Thiago suspended), so Schade is more likely to start. Bournemouth report only 'knocks and illness, no concerns'. Despite a Sun headline, there is no Bournemouth double gameweek: every team plays once.",
  "players": [
   {
-   "id": 1,
-   "name": "Raya",
-   "start_chance": 70,
+   "id": 504,
+   "name": "Vuskovic",
+   "start_chance": 45,
    "confidence": "medium",
-   "verdict": "Trending towards fit: back in training (Independent) and FPL now 75%, but Arteta's update was described as 'cryptic' (Football London). More likely to start than not.",
+   "verdict": "Doubtful: Hurzeler said 'it doesn't look good' after he went off against Newcastle; today's reports only say a return is 'hopeful'.",
    "sources": [
     {
-     "title": "David Raya returns to Arsenal training – will he be fit to face Man City?",
-     "source": "The Independent",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUZXM3AwRUtReFZWQVk3Ulh6ZDFmeks5azlTemN4WkJOYWg4cVpaSWszM1BlUkpEX0RFOGFVNUlhOE84TXZpMFJndUp1VXlzbWUxMkdDZjlxSnBkVkFNYmNWcXBadWQ3Uy1MUXNXdlRaUnZsQXd6THJaV3ZDYmNKRFR4anNpZ2ZKZFhVeWlIbE1Ma0JfNkVyR09GUkV1clZxWUE?oc=5"
+     "title": "'It doesn't look good!' - Fabian Hurzeler delivers worrying injury update on £46m Brighton record signing Luka Vuskovic after Newcastle defeat",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1VuXzk5YUZwcEVWV1F5SkRvUzU5czRJMVF0Y3o5eU1UdHhGV2tFYVFoSHZmM2lmSVpVdlFRTktJeEZjYXJjcmhwaTlkaWdIQzE5bDlpM0ZhSDdXTTg2eVRxOVo1X1FMN0tsWnF1cC13cmE0ZVBBRHR2ZktnejZsUzhhNzk1VnIxLU1teDFFN3FnSUNrZVV5Rnd3YUZVdU1GYnpyclJwd0ZvTlZSR1lOUld1ME1CQ1hER2c?oc=5"
     },
     {
-     "title": "Arteta reveals Raya injury hope as Arsenal face crunch Man City clash",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2JnTHppSDBtQW5sMUQtQzBITUZPcWJpaTl6Z1I5Y1lkU1RvVHhBZi1Edk9CWDMzWjlGeGxrUENTcHBIQzlMdl9YVDFCTHBJQTZ5eDlIOEJCNmU2dDN2YlkweUxNNElYTTBUbDdHNnhsVldjS1ZfNEpqMXl1cWZRSUZFZ2xlSVhiZS1aakoxVzA0MFFXQ0FoT3ZJZ3A3UWk1YUk0?oc=5"
+     "title": "Brighton's Team News Confirmed: Vuskovic Return 'Hopeful'",
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcklKeU9qdE9kV2JBR2dRN1BmdndUMjJUejl3NXM1alpPbjd5TnA3UFdrSlB1MDRHQWF0eUFrWTJMSmRaZU1uUVk4YW0yN29LNGswRkFYZEpDZThXZUt5ZEwwMU1mX1FUVjZUSG4xR3F1dk4yX1dTM1FnSHJ1RExXVmRyRmlxVzFWbFQ3d1pwOA?oc=5"
     },
     {
-     "title": "Mikel Arteta offers cryptic David Raya injury update ahead of Arsenal vs Man City",
-     "source": "Football London",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzN2Qm5RWWRHQWNnMERRbWxPVVl5dFFJakp6UW9kNlVnMGNocmZFVTNkb255V0hfQ2hTeUhVVF9nbFByVC1DZjhZc1JQd2FQcE9paVRCRVhXMWlFbzJXY2pLaDV5UVRrQ0VyWUVRUXVtaTczZHRtNzBFUElMbmIxZXFaVjlPcUtlQjVV?oc=5"
+     "title": "Dunk out with injury but hope for Vuskovic and Wieffer: Bournemouth v Brighton team news",
+     "source": "WeAreBrighton.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0VmZnJ5aWlNVl9XdmxyWlIySTBNUDdwQVFkNm9oTFZYOGZNS1hhX012T01tM25KemI4TDdaOGt1aUU2eDdGTktfZS1Sd3ZVVHNsbWZBQWdTY2lFdEVhMVUxaXBWTFFTQi1UZUlXUE5aSGFqaExVMG5JUmVkOEJSbHltNDFBcWJ6aDlGNDhiajlycnNFa2szd2FzaFY5YVNJZ1lNRDFuWmg1ZzVGZHZaVU1qUW5KZ2tzX2JteTVNNkRNOHhHS0E?oc=5"
     }
    ]
   },
   {
    "id": 94,
    "name": "Schade",
-   "start_chance": 45,
+   "start_chance": 80,
    "confidence": "medium",
-   "verdict": "Lost his place last time: Wilson started ahead of him against Everton, and Brentford won 4-0, so he may stay on the bench.",
+   "verdict": "Likely to start: Brentford are short of strikers (Wilson forced off, Thiago suspended), and he scored off the bench on Saturday.",
    "sources": [
     {
-     "title": "Brentford Team News v Everton: Wilson starts as Schade drops out",
-     "source": "Hounslow Herald",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVU5STNTMmVYeHVkRkdEZG5aa251emNTV0pBMnJpdnBhcDBrYUx1NUUyaXNlUU1OcHVkMy1RcVhMNlF3OWpFR2wta0Y2T3BScURRUWNlNGFxeHlnWlJhYzQ5aHdEZEVtSHdRS0FGTHdEYTJhZ2VaOXc3NVhFUERHQmRQWjZYWWdEUFBhc2E2VUtOTTNpQTRVUmNCTkhRSHdiZHl4U2lZRlI?oc=5"
+     "title": "Schade dinks Brentford 4-0 up over Man United",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWZSYjI3NENUajZ5cUQ5SF8xXzdZODU5bnc5WjFYYmpYTDFhQmc0a1Z3TFhhbEN0T2M3OFN6YWhBZHRiSkVYR3JubElwZVNGSlY0b0h6MlVMdUV6MkxtRWdKSjByaE9Ybkt5UWZxZllSSkF3dDZ6UkNhOXpmOVJZVDBqWnE3NXpJbkxyRlN4RlRKMzNmVVN3enFR?oc=5"
     },
     {
-     "title": "Confirmed Brentford v Everton team news: Wilson makes first Bees Premier League start",
-     "source": "Brentford FC",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYTdoYk5YRmVyM0RNbG5NRzhqS3dwRGJvUFU4X25XdzkwTUFHVEdvQUxZSW9tRl9DMDNxYkZ1aTVORkZiR0hYaXQ5OE5Zd0JhVHo5bWI4RkpYVDdaYmRPd1JIVXJmaVpteXpQa0JCVnItYjVZZDR0VnVvUXBkVnFzS2d3WW5qTmlVbWJKaXBaa0ZmeUNRQXVoaGFEVXVVd0l2ZmI0TGxIbVBuMDU1RmdFbUFyMUliQkFFVGJfZnlRTkFYblh1?oc=5"
-    },
-    {
-     "title": "Brentford v Everton team news: Schade, Grealish + Sangare subs",
-     "source": "Fantasy Football Scout",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUlZEeDEzM1FoVktsLU5zaWZCU1N4WGNyWndSbjk0UVpoR28yUE40RnBQR2puTWhJb0xLZ19EQmkyV09pb3UyMkN3dXUtblBXeElFXzVXWS0zOFN2RkZyOUh6MndyeGFIenczdXdDZ29UbDAxR3hiQ0FDeURfRnVBTzZQaVJaYnlNNkY4QVZjclYxR00wbURWelZuYzA3SDcyaGFmRkZzbDdRYjdXbFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": 8,
-   "name": "Calafiori",
-   "start_chance": 70,
-   "confidence": "low",
-   "verdict": "Started on the bench in the Champions League in midweek. That's probably rest before Man City, but there's some rotation risk.",
-   "sources": [
-    {
-     "title": "Calafiori starts on the bench for Arsenal against Dortmund",
-     "source": "Tu Futbolero",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlBIZGZiSTJJM1lIcGc1ZUhIMGpWQ0YzUjUwZ2paZFlRX2FfSVpkRXdEMzVmSlRXRTdIdUJZVnRRei1VV01jWHFkSzFOSm9tdi1FY19pb1ctR1ltMjBHVmdCQWk1OUkwcFpuQWRVcjRFQlBicE9pOFFZUlF0bVVVWVc5eGVnUE1zMm56NmxxNWpSZ1ExN2s5QVdPckxnTXhfUnhv?oc=5"
-    },
-    {
-     "title": "Arsenal XI vs Man City: Confirmed team news and predicted lineup",
+     "title": "Brentford facing striker crisis before Arsenal clash as Wilson forced off",
      "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOTFJMGo4VWRhZmY0anZhYlBpWDhtU2hUMVQxcUdXZ2owVHBoS3hxcXhzczc5OWJIeE80eXdVQWplSnFKanZXaHpIV0JDaU9IeUVrNmNaVHBzM2JlNFRJRTR6R0FuZThXVEdXcjRuWEwwWW5MZzdZNXpFMk1Ca3pGVmQzVm9wQVRqSjFqRjZ0eV9kSk0yZ0JuQ0RvTWpqTDhPREJ3bW1QMXplZm9pUTQ3Vmc2S1JTck9OWkc5ODFYOFlkcW42RVo5LWhGbGs2cGRqWlBrdW1XLTFzb3NjSGg3UHdoQ3J1YWstUlg5WDlB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": 449,
-   "name": "Hall",
-   "start_chance": 75,
-   "confidence": "medium",
-   "verdict": "In line to face Brighton after a scare (FPL 75%).",
-   "sources": [
-    {
-     "title": "Lewis Hall in line to face Brighton after Newcastle scare",
-     "source": "Tu Futbolero",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkxFb1BUeGhndzh3YnFfQ0stQ1JINFBPaW1zUExvdWoxd2Z2REFUQ1JDQ2RlSE4xQ0E2dTEtdVQwMVJaLWNzMW9DTkxxRXBhRE04QjVXUjh1YlBGbkFIRllsUjBCMGNFaXB2eFpwTENyMmVkYnBvUVZFcHJyaGlNTzl5YjNiaE1PWXk0WmpMVUJfNU5KWHV3SWl1Rk5vczN0aHc?oc=5"
-    },
-    {
-     "title": "Lewis Hall injury latest ahead of Brighton vs Newcastle United",
-     "source": "Metro.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2x4NktjbUtRYWpVeXpGMEtYckVSTW93TEpCVlM4WTZrVjY3SVdJeVFfRWJOY3FKX2lyWDJQdENKSndobnhrenhlcHY3Ym4xVW12Yk45cDhDM3VPbWU4bzhXbWJGSTdqcS0tSk1VclNTNDNDMzY0blMtUmxYVXVZdDdYVTNXeE5qOGxSZWRwdUhKcWVnQ1ZKUzloT1NseVlxZmfSAacBQVVfeXFMTldyeFJPTXVuczBTc0ozcGRnQTBkWXNvR3VVa3lvM1RrX0Y5el8yeHBQdmxfeU9nWmxCdWtnSmJzQl9tc2VFTFUtN3NnSEM1Qk1IUmkwcXdBclNTYnRPTGJfejhMQ3BHVWNtb19DLU5HM0h2aHRpWHk3XzdCZUFpYVdHYTJqTUJkMWMtbmdaeVhKNUhaVXZEaDhZaFBZbVJMWWlRbUEzVEE?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2lIdkU5dTBYLVhzS3hWRGtTS05aWGc0M3VQR0dqWFdzTTdiU2h6SHJGejRKM2pfeGtka3Z1dnVmU3k0TFQyNEZMMDMyY1hMb25uNlRPeUNNSTFhc0ZEbTFRcmQyV2t0cXphWEt0QUtEZEVYdkVzSXpoSGIxaUJKMldxZ09xSkFidTRObVozM0ZIdTRLdFdlSw?oc=5"
     }
    ]
   }
  ],
  "captain": {
-  "pick": "Barry",
-  "alternative": "Haaland",
-  "reason": "For a points goal, the highest projection wins: Barry 5.2 vs Haaland 4.65, with equal chances of a return. A small margin."
+  "pick": "Haaland",
+  "alternative": "Barry",
+  "reason": "Clear leader: 5.8 xPts at home to Leeds, 54% chance of a return and 18% of a haul, a penalty taker. Leeds' defence is strong this season, which is already in the numbers."
  },
  "scout_notes": [
-  "Merseyside derby, Sunday 12:00: Liverpool were in Bruges on Wednesday night. Early kick-offs after Europe are classic banana skins, and derbies rarely follow form.",
-  "Bournemouth have won ten in a row, but played 90 minutes with ten men in Vigo on Thursday night before a Sunday lunchtime trip to Fulham. Expect heavy legs and maybe some rotation.",
-  "Ipswich are on course for a record-bad defensive season. Villa lost in Istanbul on Tuesday but have four days' rest: a good spot for Jackson.",
-  "Chelsea have had a full week to stew on the 4-1 defeat to Leeds and face a Forest side in poor form (lost four of five). A bounce-back game tonight.",
-  "City have won one in five and go to the in-form league leaders. Haaland's chances are still coming (1.03 xG last week), but this is his hardest fixture of the run.",
-  "Brighton are down to the bare bones: at least seven players are expected to miss Newcastle. Your Brighton starters are less likely to be rotated, but the side is weaker.",
-  "Raya is back in training and FPL has upgraded him to 75%: likely, but not certain, to face City."
+  "No double gameweek: Bournemouth's 'double header' is two home games in a row (BHA in GW13, HUL in GW14).",
+  "Leeds arrive at City with one of the best defences in Europe this season; Haaland is still the clear captain on the numbers.",
+  "Brentford v Arsenal: Brentford's attack is depleted, which helps Arsenal's defence (Calafiori, Raya) a little."
  ],
- "teams": [
-  {
-   "team": "LIV",
-   "outlook": -1,
-   "note": "Bruges on Wednesday, then a 12:00 derby away: tired legs and a hostile derby crowd."
-  },
-  {
-   "team": "BOU",
-   "outlook": -1,
-   "note": "Thursday night in Spain with ten men, then Sunday lunchtime at Fulham."
-  },
-  {
-   "team": "MCI",
-   "outlook": -1,
-   "note": "One win in five and away at the league leaders."
-  },
-  {
-   "team": "AVL",
-   "outlook": 1,
-   "note": "Ipswich have one of the worst defences in the league."
-  },
-  {
-   "team": "CHE",
-   "outlook": 1,
-   "note": "Full week's rest after losing 4-1 to Leeds; Forest are struggling."
-  }
- ],
- "panel": {
-  "633619": {
-   "roles": {
-    "analyst": {
-     "recommendation": "Tie: Diop → Hill +6.8, Dovin → Trafford +6.6 over 5 GWs.",
-     "confidence": 60,
-     "metrics": "Trafford 4.9 xPts next, 23.7 over 5 GWs, 100% start, 5.4 above replacement. Raya 1.8 next (50% start). Dovin 0 (not in Coventry's squad). Hill 8.3 above replacement, 24.8 over 5.",
-     "risk": "If Raya is fit, Trafford adds little this week (the bench keeper only scores via autosub).",
-     "alternative": "Diop → Hill (+6.8 over 5 GWs, 0.1m left in the bank).",
-     "horizon": 5,
-     "data_limits": "Projections come from season and last-6 xG/xA, team xG and FPL flags; GW11 shows they can miss badly on a single week."
-    },
-    "fixture_planner": {
-     "recommendation": "Back Brighton and Bournemouth defenders; don't buy into Arsenal or Chelsea defence right now.",
-     "confidence": 65,
-     "metrics": "Brighton after Bournemouth: NFO(a), EVE, IPS (FDR 2-3). Bournemouth: HUL, COV in the next 5. Arsenal: MCI, BRE(a), TOT(a)⚔, BOU, MUN⚔. Chelsea: LIV, MCI(a) from GW14. Leeds (Trafford): COV, MCI(a), IPS, LIV(a), FUL: mixed.",
-     "risk": "Fixture runs shift with form; Brighton and Bournemouth both have European congestion (✈).",
-     "alternative": "Van Hecke (Spurs: SUN(a), FUL, ARS⚔, HUL(a), LIV(a)) if Hill rises out of reach.",
-     "horizon": 6,
-     "data_limits": "No blank or double gameweeks are known before GW19; cup reschedules could change that."
-    },
-    "risk_manager": {
-     "recommendation": "Make the free transfer and take no hit. With a points goal, ownership doesn't change the captain call.",
-     "confidence": 75,
-     "metrics": "No −4 clears the bar this week (the best double is about +1 over the single). Raya's price is falling (−437k net).",
-     "risk": "Raya fitness news after the deadline can't be reacted to.",
-     "alternative": "Diop → Hill, accepting the goalkeeper risk.",
-     "horizon": 3,
-     "data_limits": "Effective ownership is approximated by ownership."
-    },
-    "captain_specialist": {
-     "recommendation": "Captain Barry, vice N.Jackson.",
-     "confidence": 55,
-     "metrics": "Barry 5.2 xPts, 46% return, 13% haul, pens, 11% owned. Haaland 4.65 xPts (City in a slump, Arsenal's defence is the league's best), 47% return, 13% haul, pens, 75.6% owned. Jackson 4.8, 37% return, 8% haul, pens 3rd. Groß 4.2, 41% return, all Brighton set pieces.",
-     "risk": "A one-week margin of about 10%; Haaland's ceiling is just as high.",
-     "alternative": "Haaland (equal chance of a return, slightly lower projection).",
-     "horizon": 1,
-     "data_limits": "Captaincy share this week isn't published until the deadline.",
-     "safest": "Haaland",
-     "upside": "Barry",
-     "vice": "N.Jackson"
-    },
-    "template_watcher": {
-     "recommendation": "Use the field's moves as information only. Trafford is rising (+210k), so moving now saves 0.1m; Raya is falling.",
-     "confidence": 62,
-     "metrics": "Most bought: Van Hecke +266k, Isak +229k, Trafford +210k, Hill +167k. Most sold: Raya −437k, Haaland −263k.",
-     "risk": "Trafford is rising; waiting could cost 0.1m.",
-     "alternative": "Hold Raya and Dovin and accept the goalkeeper risk.",
-     "horizon": 3,
-     "data_limits": "Price-change timing is estimated from net transfers."
-    },
-    "chaos_agent": {
-     "recommendation": "Barry as captain is the only 'bold' call, and it's backed by the numbers, not chaos.",
-     "confidence": 70,
-     "metrics": "Barry 11% owned, highest projection in the squad, penalty taker, home derby against a Liverpool side that played on Wednesday.",
-     "risk": "A Barry captaincy that blanks while Haaland hauls costs about 8-10 points of rank equivalent.",
-     "alternative": "Barry captain.",
-     "horizon": 1,
-     "data_limits": "Gut feel only; the numbers call Barry vs Haaland a tie."
-    },
-    "scout": {
-     "recommendation": "Le Fée (SUN, 5.7m, 3.1% owned) and Hill (BOU, 5.7m, 5.3%) are the best under-owned picks for next week's transfer.",
-     "confidence": 60,
-     "metrics": "Le Fée: 100% start, 7.1 above replacement, takes pens, free kicks and corners, 1.9 xG + 0.6 xA in his last 6. Hill: 100% start, 8.3 above replacement, defensive contributions.",
-     "risk": "Both clubs played on Thursday (✈); Sunderland face LIV(a) and NEW(a)⚔ next.",
-     "alternative": "Silva (BOU, 5.1m, 4.3% owned) as a cheaper Bournemouth defender.",
-     "horizon": 3,
-     "data_limits": "Key passes aren't in the dataset; xA stands in."
-    },
-    "set_piece_expert": {
-     "recommendation": "Your set-piece coverage is strong: Haaland, Barry, Palmer and Groß all take penalties. Schade is 2nd on pens but benched.",
-     "confidence": 70,
-     "metrics": "Groß: pens 1, FK 1, corners 1. Palmer: pens 1, FK 3. Rogers: FK 4. De Cuyper: corners 2. Trafford and Hill have no set pieces.",
-     "risk": "Set-piece orders change without notice; FPL's order is the club's last-known taker list.",
-     "alternative": "Le Fée (all three duties at Sunderland) if you want more set-piece upside.",
-     "horizon": 6,
-     "data_limits": "No recent changes in duties detected for your players."
-    },
-    "sentinel": {
-     "recommendation": "Raya upgraded to 75% after training; there's still about a 25-30% chance he misses out. If you buy Trafford, start him over Raya, because Trafford projects higher at home to Coventry.",
-     "confidence": 68,
-     "metrics": "Raya: FPL 75%, back in training, Arteta 'cryptic'. Brighton missing at least seven players.",
-     "risk": "A late Raya fitness call after the deadline can't be reacted to.",
-     "alternative": "Start Trafford over Raya unless Raya is confirmed by 18:30.",
-     "horizon": 1,
-     "data_limits": "No predicted lineups in the dataset; headlines only."
-    },
-    "architect": {
-     "recommendation": "Dovin → Trafford fits: two playing keepers, £0.8m left, no structural damage. Keep the Wildcard and Free Hit; plan Bench Boost for GW13-16.",
-     "confidence": 70,
-     "metrics": "Bench Boost is worth about +12 from GW13 (vs +9.9 now). The Wildcard peaks around GW14 (+13.7) but stays below its +20 bar. Free Hit has no good week (no blanks).",
-     "risk": "A playing backup keeper uses £1.1m that could have gone on Hill.",
-     "alternative": "Diop → Hill now, keeper fix next week.",
-     "horizon": 6,
-     "data_limits": "Chip values assume no doubles are announced."
-    },
-    "model_auditor": {
-     "recommendation": "Evidence is moderate. Trust the transfer more than the captaincy call.",
-     "confidence": 55,
-     "metrics": "GW11: your squad scored 25 against a projection of about 50. The captaincy gap this week (0.5 xPts) is well inside the model's error.",
-     "risk": "Single-week projections have wide error bars; avoid decisions that depend on fine margins.",
-     "alternative": "",
-     "horizon": 1,
-     "data_limits": "Projection log starts this week; first calibration after GW12. Ownership is used as a proxy for effective ownership (captaincy share for this week isn't published until the deadline)."
-    }
-   },
-   "chair": {
-    "summary": "The press conferences moved Raya from 50% to 75%, which halves the case for Trafford, and the two best transfers are now tied on expected points. The Chair still leans Dovin → Trafford because it removes the chance of a zero in goal this week and helps the Bench Boost later, then Diop → Hill next week. Both are good moves; if you prefer Hill now, that's equally sound. Captain: the top three are within half a point, and the backtest favours your judgement on close captaincy calls.",
-    "move": "Dovin → Trafford (lean) or Diop → Hill (equal)",
-    "captain": "Barry or Haaland: your call (model: Barry 5.2, Haaland 4.65)",
-    "confidence": 55,
-    "expected_gain": "About +6.6 to +6.8 xPts over 5 GWs either way",
-    "downside": "Trafford: you pass on Hill (rising, +167k) for a week. Hill: about a 25-30% chance of 0 from goal this week if Raya misses out.",
-    "alternative": "Diop → Hill now, Dovin → Trafford next week",
-    "fixtures": "Trafford: COV, MCI(a), IPS, LIV(a), FUL · Hill: FUL(a)✈, BHA, HUL, ARS(a), COV · Barry: LIV⚔, AVL(a), FUL, BHA(a), NFO(a) · Haaland: ARS(a), LEE, BRE(a), CHE, HUL",
-    "flags": "Raya 75% (back in training) · Brighton missing 7+ (less rotation for your trio) · Schade benched · Rayan ✈ · Barry derby ⚔",
-    "fit": "Both fit: Trafford leaves £0.8m, Hill leaves £0.1m. All chips kept; Bench Boost pencilled for GW16.",
-    "conflicts": "Model step 1 has Hill by 0.2 (noise). Step 2 (news) and step 3 (downside tie-break) favour Trafford this week.",
-    "verdict": "act",
-    "decided_by": "Step 3 tie-break on downside"
-   },
-   "pipeline": {
-    "model": "After the press conferences, the two best transfers are tied: Diop → Hill +6.8 and Dovin → Trafford +6.6 over 5 GWs. Captain: Barry 5.2, N.Jackson 4.8, Haaland 4.65, all within the model's error.",
-    "news": "Raya is back in training and FPL has upgraded him to 75% (Arteta 'cryptic'), so about a 25-30% chance he misses out and you score 0 in goal. Brighton are missing at least seven players (less rotation for your trio, but a weaker side). Palmer and Rogers look set to start tonight.",
-    "objective": "On expected points it's a tie, so the tie-break is downside. Trafford removes a 25-30% risk of 0 from goal this week and gives a playing backup for the GW16 Bench Boost. Hill can be next week's transfer.",
-    "sanity": "The 0.2-point gap between the two transfers is far inside the model's error. The backtest (GW3-11) shows your own transfer instincts beat the model, so your preference is a valid tie-break."
-   },
-   "season_plan": {
-    "objective": "Most points this season (risk-neutral on expected points)",
-    "chip_calendar": [
-     {
-      "chip": "Bench Boost",
-      "gw": 16,
-      "why": "Worth about +12-13 from GW13 to GW18 with no standout week; pencilled for GW16 unless a double gameweek is announced. Needs two playing keepers (Trafford helps)."
-     },
-     {
-      "chip": "Wildcard",
-      "when": "Hold; reassess at GW15",
-      "why": "Peaks around +14 in GW14, below the +20 bar. Must be used by GW19 or it's lost."
-     },
-     {
-      "chip": "Free Hit",
-      "when": "Emergency cover until GW19",
-      "why": "No blank gameweeks known. Keep it for an injury or suspension crisis."
-     },
-     {
-      "chip": "Triple Captain",
-      "when": "Second half (from GW20)",
-      "why": "This half's is used. Save it for a double gameweek."
-     }
-    ],
-    "watchlist": [
-     {
-      "id": 60,
-      "name": "Hill",
-      "target_gw": 13,
-      "why": "Diop → Hill next week: 8.3 above replacement, 100% start, 5.3% owned, and rising in price (+167k)."
-     },
-     {
-      "id": 542,
-      "name": "E.Le Fée",
-      "target_gw": 14,
-      "why": "Scout pick: 3.1% owned, takes Sunderland's penalties, free kicks and corners, 7.1 above replacement. A replacement for Schade."
-     },
-     {
-      "id": 112,
-      "name": "Van Hecke",
-      "target_gw": 13,
-      "why": "Cheaper alternative to Hill (5.2m), the most bought defender (+266k)."
-     }
-    ]
-   },
-   "review": {
-    "gw": 11,
-    "recommended": "Thiago + Diop → Barry + Hill, captain Haaland, start Groß over Schade.",
-    "happened": "25 points (average 35). Konsa → Vuskovic was made instead of Diop → Hill: Vuskovic 0, Hill 14. Haaland (C) 2 points from 1.03 xG. Raya 1 point, injured during the game. The defence conceded across the board.",
-    "process": "Mostly sound, but unlucky",
-    "lesson": "One week proves nothing about Vuskovic vs Hill. When you overrule the model, log it as a gut call so the audit can learn which works better over time."
-   }
-  },
-  "258412": {
-   "chair": {
-    "summary": "Thiago is suspended, so Thiago → Barry is the clear move: like-for-like penalty taker, best projection. At 6.3M the Chaos Agent's case for a differential captain is valid, and the Risk Manager agrees the downside is small at this rank, so the Chair backs Jackson against Ipswich.",
-    "move": "Thiago → Barry (free transfer)",
-    "captain": "N.Jackson (vice Haaland)",
-    "confidence": 60,
-    "expected_gain": "+6.9 xPts over 5 GWs; the captaincy is roughly neutral in expectation but gains rank if Jackson outscores Haaland",
-    "downside": "If Haaland hauls and Jackson blanks, about 5-8 points lost relative to most managers",
-    "alternative": "Captain Haaland to protect",
-    "fixtures": "Barry: LIV⚔, AVL(a), FUL, BHA(a), NFO(a) · Jackson: IPS(a), EVE, CRY, COV(a)⚔, CHE(a)",
-    "flags": "Raya 50% and Hall 75% benched · Brighton trio ✈",
-    "fit": "Yes. £1.3m stays in the bank; Bench Boost held for GW13-16.",
-    "conflicts": "The Risk Manager would normally prefer Haaland; overruled because the rank target is to climb, not protect.",
-    "verdict": "act"
-   }
-  }
- },
- "gut_calls": [
-  {
-   "id": 411,
-   "name": "Haaland",
-   "call": "over",
-   "model_xpts": 4.65,
-   "reason": "If Raya misses out, City face Arsenal's back-up keeper; Haaland's chances are still coming (1.03 xG last week)."
-  },
-  {
-   "id": 154,
-   "name": "Palmer",
-   "call": "over",
-   "model_xpts": 3.84,
-   "reason": "A full week's rest after the 4-1 defeat to Leeds, against a Forest side that has lost four of five."
-  },
-  {
-   "id": 67,
-   "name": "Rayan",
-   "call": "under",
-   "model_xpts": 3.22,
-   "reason": "Played 89 minutes in Vigo on Thursday night with ten men, then a Sunday lunchtime away game."
-  },
-  {
-   "id": 124,
-   "name": "Groß",
-   "call": "over",
-   "model_xpts": 4.17,
-   "reason": "Owner's captain pick: takes all Brighton set pieces, at home, near-certain to play the full game with seven teammates missing."
-  }
- ]
+ "teams": [],
+ "gut_calls": []
 }
