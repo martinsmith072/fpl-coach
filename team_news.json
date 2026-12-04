@@ -1,63 +1,342 @@
 {
- "gameweek": 13,
- "generated_at": "2026-12-01T16:20:22+00:00",
- "news_collected_at": "2026-12-01T16:18:56.773305+00:00",
- "summary": "Midweek round, deadline Tuesday 18:30. Vuskovic is a real doubt (ankle): Hurzeler said 'it doesn't look good', though today's reports are 'hopeful'. Brentford have a striker crisis (Wilson forced off, Thiago suspended), so Schade is more likely to start. Bournemouth report only 'knocks and illness, no concerns'. Despite a Sun headline, there is no Bournemouth double gameweek: every team plays once.",
+ "gameweek": 14,
+ "generated_at": "2026-12-04T15:51:03+00:00",
+ "news_collected_at": "2026-12-04T15:47:17.206990+00:00",
+ "summary": "No injury changes the plan. Vuskovic is back after playing through stitches and FPL has him at 100%. Palmer is fit but has blanked four games running and is reported to be frustrated, while Gibbs-White is fit and nailed on. Haaland starts, but a report says City may rest him more now that a second striker is back.",
+ "captain": {
+  "pick": "Haaland",
+  "alternative": "Gibbs-White",
+  "reason": "Haaland's projection (5.7) is level with Hill's (5.9), but his chance of a return is 51% against Hill's 11%, and his chance of a haul is 16%. When the projections are this close, the rule is to take the more reliable return. Gibbs-White, at home to Brighton, is the differential vice."
+ },
+ "scout_notes": [
+  "Forest v Brighton: Gibbs-White against our three Brighton starters. A Forest goal hurts their clean sheet, so the two partly hedge each other.",
+  "Everyone played a league round in midweek, so all clubs have short legs this weekend; there's no clear rotation story for our players.",
+  "Bournemouth's 11-game winning run ended with a draw against Brighton. Hill and Rayan at home to Hull is still the best-looking fixture we have.",
+  "Chelsea v Liverpool is a game to be out of: Palmer and Rogers have Liverpool then City, and Palmer's form has gone."
+ ],
+ "teams": [
+  {
+   "team": "CHE",
+   "outlook": -1,
+   "note": "Home to Liverpool and then away at City; the attack has been flat without Joao Pedro."
+  }
+ ],
+ "gut_calls": [
+  {
+   "id": 154,
+   "name": "Palmer",
+   "call": "under",
+   "model_xpts": 3.62,
+   "reason": "Four blanks, a reported fall-out with the system, and Estevao pushing for a start."
+  }
+ ],
  "players": [
   {
    "id": 504,
    "name": "Vuskovic",
-   "start_chance": 45,
+   "start_chance": 85,
+   "outlook": 0,
    "confidence": "medium",
-   "verdict": "Doubtful: Hurzeler said 'it doesn't look good' after he went off against Newcastle; today's reports only say a return is 'hopeful'.",
+   "verdict": "Back in contention: reports say he is playing through stitches in his foot and FPL now shows him at 100%. Dunk is still injured, so he should start at Forest.",
    "sources": [
     {
-     "title": "'It doesn't look good!' - Fabian Hurzeler delivers worrying injury update on £46m Brighton record signing Luka Vuskovic after Newcastle defeat",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1VuXzk5YUZwcEVWV1F5SkRvUzU5czRJMVF0Y3o5eU1UdHhGV2tFYVFoSHZmM2lmSVpVdlFRTktJeEZjYXJjcmhwaTlkaWdIQzE5bDlpM0ZhSDdXTTg2eVRxOVo1X1FMN0tsWnF1cC13cmE0ZVBBRHR2ZktnejZsUzhhNzk1VnIxLU1teDFFN3FnSUNrZVV5Rnd3YUZVdU1GYnpyclJwd0ZvTlZSR1lOUld1ME1CQ1hER2c?oc=5"
-    },
-    {
-     "title": "Brighton's Team News Confirmed: Vuskovic Return 'Hopeful'",
-     "source": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcklKeU9qdE9kV2JBR2dRN1BmdndUMjJUejl3NXM1alpPbjd5TnA3UFdrSlB1MDRHQWF0eUFrWTJMSmRaZU1uUVk4YW0yN29LNGswRkFYZEpDZThXZUt5ZEwwMU1mX1FUVjZUSG4xR3F1dk4yX1dTM1FnSHJ1RExXVmRyRmlxVzFWbFQ3d1pwOA?oc=5"
-    },
-    {
-     "title": "Dunk out with injury but hope for Vuskovic and Wieffer: Bournemouth v Brighton team news",
+     "title": "Vuskovic playing with stitches but Dunk still injured: Forest v Brighton team new",
      "source": "WeAreBrighton.com",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0VmZnJ5aWlNVl9XdmxyWlIySTBNUDdwQVFkNm9oTFZYOGZNS1hhX012T01tM25KemI4TDdaOGt1aUU2eDdGTktfZS1Sd3ZVVHNsbWZBQWdTY2lFdEVhMVUxaXBWTFFTQi1UZUlXUE5aSGFqaExVMG5JUmVkOEJSbHltNDFBcWJ6aDlGNDhiajlycnNFa2szd2FzaFY5YVNJZ1lNRDFuWmg1ZzVGZHZaVU1qUW5KZ2tzX2JteTVNNkRNOHhHS0E?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlFpTHc2V1FuSzhyWkZEWGF1c1ZNV194dDM3cm1LZUtxdHZoYUIxSUhiQXpxdlNfcnNBbUVVTElsR2hHcTNncUV1ZnhPa21mWWN0VXJnOHNmZ2w5UWtsajFramlYVlJKbzl0ZkhUZWpjVTg2YUZXVld5YTRSbndKcnZWbTgtTXNQQVY0cFZ1bVByQVI4R3RFbkZWRUptMnZIMnZOYUVmTHZSMWcxS1pjYVZORGN5M2JjWUJhRw?oc=5"
+    },
+    {
+     "title": "Luka Vuskovic’s zest for defending cannot be stopped – not even by stitches in his foot",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGtwTlhUMklRZ2VLVW9keWxYYnV0VndyNkhPX1lCcDZIQ2xfcGZCQVJNYlBtYnpFV1lkdXFYbE1FSXIzYXRfVmQ4b3BxLTdOak9JdkVVcjk3Mk1JSHdpTWRPdWU4YS02OU9hdkN6ckFLTnVEZmpYQWdjVU9GZDgwZE5ha2ZuMHlyekVPaXI4cXFTWmpFUFNzWjhuQ2JoYmM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 411,
+   "name": "Haaland",
+   "start_chance": 90,
+   "outlook": 0,
+   "confidence": "medium",
+   "verdict": "Starts at Brentford, but note the Standard's report that City could speed up a rest plan now that a second striker is back. That is a risk for later weeks more than this one.",
+   "sources": [
+    {
+     "title": "Man City can accelerate Haaland rest plan as second striker returns",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHlNcnpkV2VYeXM5bzVCSE9RUERHNzE0N3NmYTVPUGZ5Nzg1OHhaOFZ0YlNxTVBKVjZieHlYODhxMlpQYW10SFd2QjhhTDRwdTI3bFVsZ29PM3lHUUVIakFVVnF5cmFLR1V5NWxwUVJvSkVHWFVzS3ZvcnFGQ0NXZlRiRVJWUVAtTjRmOHpsQnFvMmJudlE0eQ?oc=5"
+    },
+    {
+     "title": "Haaland hits 100 Etihad goals as Man City beat Leeds 2-0",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaDBzTmRJUU5XWEN3T1lOTzU3anR3WGhwcVZEdFY0WWhoc0QxWDE3eHp6NGQzcXMxU05IeG5uTUljbFphcElZb3FYaUdKa2c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Palmer",
+   "start_chance": 95,
+   "outlook": -1,
+   "confidence": "medium",
+   "verdict": "Fit, but four games without a goal or assist. Reports say he is 'annoyed and frustrated' with the system, and Estevao is pushing to start against Liverpool. Sell.",
+   "sources": [
+    {
+     "title": "Cole Palmer struggling without Joao Pedro as Estevao makes case to start against Liverpool - The Radar",
+     "source": "Sky Sports",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNXhRQUFrbXNyRmVmNmdZRHY4M1RkeVZpTFVvYS1QUjBVLTk2TmJHeHlGYmptWjRxcnZyYnZkV1pOeHhtZ1k1Y2hmUEZKa2NlN1BxRmROdVNPWFZoMmQtMzUyN1p5UjNjSVh6ZHlOc1VPVVE2ODRrSmlmTzhnZ0U0ZkNKd3B1eWVHMVFuM0tZdHN4MjIzbmkyLXo3dHFnN1B6Nm5yMHloZ2VlTTRDTjJXdGF5eGFac3pvYmUzU0lBWUIzWnNFS2M0T3N3TEpmNEI5bFZuUG84XzRYNmxnMkxIMlRGUQ?oc=5"
+    },
+    {
+     "title": "Palmer ‘annoyed and frustrated’ at Chelsea as Alonso tactics criticised",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTlTZzlDR3JHakZxNUtWOHloNW1kTFAyODZlaXZvQVlqX0kxMTlMVkJLUmZ1SWtwS2w1LWoydE1kdzlSUlRGSmQwSVhCcW1UcF9HMF9JU05vb2loWW1OWlVTb2ZwU1luQzNCRnRkTVJtbTNObDl3MW53REhJbTlLM2YxdEZFY0tpYTBBazBfOVJQQQ?oc=5"
+    },
+    {
+     "title": "Cole Palmer's four-game blank continues as Chelsea beat Crystal Palace 2-1",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82VjVtLTREWWJDcVNqTlF2aWw4UEg2cG9GNHplN2NZdnBpN1Vidnd4RGpreVVBRFNLeWNCaVl3SWluUzRGaUUtUUV0bFVvYVk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 480,
+   "name": "Gibbs-White",
+   "start_chance": 95,
+   "outlook": 0,
+   "confidence": "medium",
+   "verdict": "Fit and nailed: the Hull manager singled him out as Forest's key threat. He has played 90 minutes in each of the last six games.",
+   "sources": [
+    {
+     "title": "Hull boss singles out Forest’s 'key player' ahead of clash",
+     "source": "Flashscore.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQl9teVJ4SUdMWFFDWmxNOVh4WUJCX0MxVXhuOVNWcDVUS3Jfd3lRWVJ4ZTFhN0ljbUVrTWN2RlVnU3QxMlNMNG5mMk9QZXdXZmx4RGJsYWwtazJhaGVvM1hCa1RXd0FEY29lTDhPNmtBdkdKMU1zSFRPQzJOQlEwN1h1dVk4bGExYzl1UG5MeG10QmdlaVZ3dmtiX1ZwakI4Tl94Nko5OWR1RldyTm9ZdzZYZ1l2NkprRm1nelpYUUR3MFE?oc=5"
+    },
+    {
+     "title": "Jakirovic: Gibbs-White is Nottingham Forest's key threat for Hull City clash",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UN3lxWnhOUzBvMDZSeW9DU0dDcDk4YkZRQmJhdWdXNWtnY1IwcWNTM1B3Ui1vNHhfSDAxcGNHTHJsMmpfaWdmbjJUT3A4bDQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "start_chance": 90,
+   "outlook": 0,
+   "confidence": "low",
+   "verdict": "Starts, but he is close to a suspension (Fantasy Football Scout). A ban later in December would cost him a game; it doesn't change this week.",
+   "sources": [
+    {
+     "title": "FPL notes: De Cuyper nears ban + why Tavernier was benched",
+     "source": "Fantasy Football Scout",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3RJQTk3WTJWUGJRR3hPSXhRdFZxVFdWNXNZSmp6QVlaWVk3Vk5EUWtOX180OU55b25QR21PS29NMUgzcnhWejVlTW5UTnVZUUpMTUNUaFRHX0pFSUdFLXFTTzFKNjNjMmRLSERPLWJTeXZzTUJueUNYQWhoNFg0cjVUZ2dDZGQydElJN0xtX0VwQ3R2eWZaOWlGT3cyaVRiTlJLSGJrRjlJQQ?oc=5"
     }
    ]
   },
   {
    "id": 94,
    "name": "Schade",
-   "start_chance": 80,
+   "start_chance": 75,
+   "outlook": 0,
    "confidence": "medium",
-   "verdict": "Likely to start: Brentford are short of strikers (Wilson forced off, Thiago suspended), and he scored off the bench on Saturday.",
+   "verdict": "Led the line in midweek with Wilson injured, so he is likely to start against City. Still a bench player for us.",
    "sources": [
     {
-     "title": "Schade dinks Brentford 4-0 up over Man United",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWZSYjI3NENUajZ5cUQ5SF8xXzdZODU5bnc5WjFYYmpYTDFhQmc0a1Z3TFhhbEN0T2M3OFN6YWhBZHRiSkVYR3JubElwZVNGSlY0b0h6MlVMdUV6MkxtRWdKSjByaE9Ybkt5UWZxZllSSkF3dDZ6UkNhOXpmOVJZVDBqWnE3NXpJbkxyRlN4RlRKMzNmVVN3enFR?oc=5"
+     "title": "Confirmed Brentford v Arsenal team news: Schade replaces injured Wilson for Bees",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjBGQUkyTUJuVDlLbk8xWld2Uzh3TU9rWS1hZXRCaTZWN3dZc0JINjN5cjdBNll0U2pDNlQwbkJmbGpZTjlLMnBUaGJ4eFF4dnh1dnk2Y1ktbllPWVpDRXVoX0RLZzg2cTdiZk1IWGRYWFNaQzh5SUpKRDR2eWYxZDI0OGwycF9uSG9LVmk0ZzhyMEhVSVBHck9MYmttZXJjUjJnOExBTDEtb19aOFVoUzFB?oc=5"
     },
     {
-     "title": "Brentford facing striker crisis before Arsenal clash as Wilson forced off",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2lIdkU5dTBYLVhzS3hWRGtTS05aWGc0M3VQR0dqWFdzTTdiU2h6SHJGejRKM2pfeGtka3Z1dnVmU3k0TFQyNEZMMDMyY1hMb25uNlRPeUNNSTFhc0ZEbTFRcmQyV2t0cXphWEt0QUtEZEVYdkVzSXpoSGIxaUJKMldxZ09xSkFidTRObVozM0ZIdTRLdFdlSw?oc=5"
+     "title": "Brentford v Arsenal line-ups: Schade leads Bees attack",
+     "source": "West London Sport",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM01hYzgzdlR0RU11RFl6Uk9BWm5VbFRrRFlfQmZBWnI5YVhHTjduU0Q3aFc1M19PQjFsS3NFNzI2MWJDZHRTODRZM2RsZ2pEVEdiNDZtSUFHQ2xXc2tTNDBWcUlZbGZKNEdwRU5jTmJCdXhwa1RmVzNKUkw1bXNMQVRmSzJPMWJxVEVRSmphZ3FKaXk0ZXdFOG5LMA?oc=5"
     }
    ]
   }
  ],
- "captain": {
-  "pick": "Haaland",
-  "alternative": "Barry",
-  "reason": "Clear leader: 5.8 xPts at home to Leeds, 54% chance of a return and 18% of a haul, a penalty taker. Leeds' defence is strong this season, which is already in the numbers."
- },
- "scout_notes": [
-  "No double gameweek: Bournemouth's 'double header' is two home games in a row (BHA in GW13, HUL in GW14).",
-  "Leeds arrive at City with one of the best defences in Europe this season; Haaland is still the clear captain on the numbers.",
-  "Brentford v Arsenal: Brentford's attack is depleted, which helps Arsenal's defence (Calafiori, Raya) a little."
- ],
- "teams": [],
- "gut_calls": []
+ "panel": {
+  "633619": {
+   "pipeline": {
+    "model": "Palmer → Gibbs-White is the best single transfer: +7.6 xPts over 5 GWs, with £2.4m left in the bank. Next best: Rogers → Gibbs-White (+7.3) and Schade → Barnes (+6.8). Tavernier is no longer near the top.",
+    "news": "Nothing new against the move. Gibbs-White is fit and has played 90 minutes six games running. Palmer is fit but out of form and possibly losing his place. Vuskovic is back (100%).",
+    "objective": "One free transfer, no hit. Of the transfer options, this one has the highest expected gain and keeps £2.4m in the bank for the GW15 Wildcard.",
+    "sanity": "The gain (7.6) is well above the model's typical error over 5 GWs. On the captaincy, Hill vs Haaland (0.13) is inside the error, so reliability decides it."
+   },
+   "roles": {
+    "analyst": {
+     "recommendation": "Palmer → Gibbs-White",
+     "confidence": 75,
+     "metrics": "Over the last 6: Gibbs-White 0.62 xGI/90, Palmer 0.35. 5-GW xPts 27.2 vs 18.3.",
+     "risk": "Forest's attack is less potent than Chelsea's.",
+     "alternative": "Rogers → Gibbs-White (+7.3)",
+     "horizon": 6,
+     "data_limits": "xG covers league games only."
+    },
+    "fixture_planner": {
+     "recommendation": "Sell Chelsea players before LIV (h) and MCI (a)",
+     "confidence": 70,
+     "metrics": "Gibbs-White: BHA(h), SUN(a), EVE(h), MUN(a), NEW(a)",
+     "risk": "None of Gibbs-White's next five are easy.",
+     "alternative": "Hold Palmer for COV/IPS in GW17-18",
+     "horizon": 6,
+     "data_limits": "Difficulty is a model estimate."
+    },
+    "risk_manager": {
+     "recommendation": "Make the move: it costs no points",
+     "confidence": 70,
+     "metrics": "Downside: Palmer hauls against Liverpool (low chance on recent form).",
+     "risk": "Palmer is a 'bounce-back' type; selling at a falling price.",
+     "alternative": "Roll the transfer (worth 1.5) — worse by about 6",
+     "horizon": 3,
+     "data_limits": "Bounce-back risk isn't modelled."
+    },
+    "captain_specialist": {
+     "recommendation": "Captain Haaland, vice Gibbs-White",
+     "confidence": 65,
+     "metrics": "Haaland 5.7, return 51%, haul 16%; Hill 5.9, return 11%",
+     "risk": "Away at Brentford; mention of a rest plan.",
+     "alternative": "Hill (highest projection)",
+     "horizon": 1,
+     "data_limits": "Defender return chance excludes clean sheets."
+    },
+    "template_watcher": {
+     "recommendation": "Field is selling Palmer and Rogers (price falls)",
+     "confidence": 60,
+     "metrics": "Palmer and Rogers fell in price this week.",
+     "risk": "Palmer's selling price will keep dropping.",
+     "alternative": "n/a",
+     "horizon": 1,
+     "data_limits": "Price changes from headlines only."
+    },
+    "chaos_agent": {
+     "recommendation": "Barnes instead (scored twice midweek)",
+     "confidence": 40,
+     "metrics": "Palmer → Barnes +6.7 and leaves £4.1m in the bank",
+     "risk": "Lower projection than Gibbs-White.",
+     "alternative": "Gibbs-White",
+     "horizon": 3,
+     "data_limits": "One-game form."
+    },
+    "scout": {
+     "recommendation": "Gibbs-White: the opposing manager calls him Forest's key player",
+     "confidence": 65,
+     "metrics": "Plays 90 every week; takes penalties",
+     "risk": "Transfer speculation around him.",
+     "alternative": "Barnes",
+     "horizon": 6,
+     "data_limits": "Opinion pieces."
+    },
+    "set_piece_expert": {
+     "recommendation": "Gibbs-White takes penalties and free kicks",
+     "confidence": 65,
+     "metrics": "Penalty order 1, free kicks 1",
+     "risk": "Penalty share isn't guaranteed.",
+     "alternative": "n/a",
+     "horizon": 6,
+     "data_limits": "FPL's set-piece orders."
+    },
+    "sentinel": {
+     "recommendation": "Start Vuskovic; rotation risk is small",
+     "confidence": 70,
+     "metrics": "Vuskovic 100% (stitches); Dunk out",
+     "risk": "No confirmed line-ups before the deadline; Brighton could rotate after the midweek round.",
+     "alternative": "Kayode (MCI away)",
+     "horizon": 1,
+     "data_limits": "No confirmed line-ups before the deadline."
+    },
+    "architect": {
+     "recommendation": "Bank £2.4m for the GW15 Wildcard; Bench Boost in GW16",
+     "confidence": 70,
+     "metrics": "Bank 0.7 → 2.4",
+     "risk": "Three Brighton starters at Forest.",
+     "alternative": "Keep the transfer for GW15 — not needed, the Wildcard is free",
+     "horizon": 6,
+     "data_limits": "n/a"
+    },
+    "model_auditor": {
+     "recommendation": "Trust the gap on transfers; not on the captaincy",
+     "confidence": 65,
+     "metrics": "GW12 error 1.55 vs FPL 1.63; GW13 audit pending in the published audit",
+     "risk": "Model is a bit conservative on hauls.",
+     "alternative": "n/a",
+     "horizon": 3,
+     "data_limits": "Few audited gameweeks."
+    }
+   },
+   "chair": {
+    "summary": "Confirmed: sell Palmer, buy Gibbs-White. Today's news changes nothing against the move and supports it. Palmer is fit but has blanked four times, is reported to be frustrated, and faces Liverpool and then City. Gibbs-White is fit, plays every minute and is on penalties. Captain Haaland. Start Vuskovic, who is back at 100%.",
+    "move": "Palmer → Gibbs-White (free transfer, £2.4m left in the bank)",
+    "captain": "Haaland (vice Gibbs-White)",
+    "confidence": 70,
+    "expected_gain": "+7.6 xPts over 5 GWs; about +1.8 this week",
+    "downside": "Palmer hauls against Liverpool; Forest blank against Brighton.",
+    "alternative": "Rogers → Gibbs-White (+7.3), or Palmer → Barnes (+6.7, £4.1m left in the bank)",
+    "fixtures": "Gibbs-White: BHA(h), SUN(a), EVE(h), MUN(a), NEW(a). Palmer: LIV(h), MCI(a), AVL(h), COV(a), IPS(a).",
+    "flags": "Three Brighton starters at Forest; Haaland rest-plan report; De Cuyper near a ban.",
+    "fit": "Adds £1.7m to the bank before the GW15 Wildcard; no chip this week.",
+    "conflicts": "Hill has the top captain projection, but Haaland wins because the gap is inside the model's error and he is far likelier to return.",
+    "decided_by": "Step 1 (model), confirmed by step 2 (news)",
+    "verdict": "act"
+   },
+   "season_plan": {
+    "objective": "Most points this season",
+    "chip_calendar": [
+     {
+      "chip": "Wildcard",
+      "gw": 15,
+      "why": "Fix the Chelsea double-up and the bench before the Bench Boost; reassess after GW14."
+     },
+     {
+      "chip": "Bench Boost",
+      "gw": 16,
+      "why": "Straight after the Wildcard, when all 15 players can be chosen to play."
+     },
+     {
+      "chip": "Free Hit",
+      "gw": 19,
+      "why": "Emergency cover only; use it before the half-season deadline if needed."
+     },
+     {
+      "chip": "Triple Captain",
+      "gw": 20,
+      "why": "Second half: save it for Haaland in a double gameweek or a home banker."
+     }
+    ],
+    "watchlist": [
+     {
+      "id": 453,
+      "name": "Barnes",
+      "target_gw": 15,
+      "why": "Two goals midweek; good value Wildcard midfielder."
+     },
+     {
+      "id": 366,
+      "name": "Wirtz",
+      "target_gw": 15,
+      "why": "In form; a premium option to replace Rogers."
+     },
+     {
+      "id": 480,
+      "name": "Gibbs-White",
+      "target_gw": 14,
+      "why": "This week's transfer."
+     }
+    ]
+   },
+   "review": {
+    "gw": 13,
+    "recommended": "Calafiori → Hill; captain Haaland.",
+    "happened": "49 points against an average of 39. Hill scored 8; Haaland returned 8 (16 as captain). Vuskovic scored 5 on the bench after being benched as a doubt.",
+    "process": "sound",
+    "lesson": "Benching Vuskovic at 45% was right on the information we had. His 5 against Kayode's 2 is one week's noise, not a reason to change the rule."
+   }
+  },
+  "258412": {
+   "chair": {
+    "summary": "Kayode → Hill is the best move: Bournemouth host Hull, and Hill scored 8 last week. Captain Haaland. Vuskovic is back to 100%, so you have options at the back.",
+    "move": "Kayode → Hill (+8.5 xPts over 5 GWs)",
+    "captain": "Haaland (vice Barnes)",
+    "confidence": 65,
+    "verdict": "act"
+   }
+  }
+ }
 }
