@@ -40,6 +40,9 @@ roles explain it. **Weights are not arithmetic**; don't pretend to average recom
   flipped from Haaland to Barry to "your call" without new information; Haaland scored 9, Barry 2.)
 - **When options are within the model's error, prefer the more reliable one**: higher chance of a
   return and of a haul, a penalty taker, a secure 90 minutes. Don't chase a 0.5-point projection edge.
+- **Discount projected transfer gains.** Over GW3–14 the top suggested transfers projected about +117 points and
+  delivered about +6. Treat a projected gain as roughly a third of its face value; prefer moves that also have
+  a clear football reason (minutes, fixtures, form) and don't take hits on projections alone.
 - **Watch stacking.** Flag three or more starters from one club (or two attackers plus a defender) when
   that club has a doubtful fixture, team news against it or a midweek game. Their bad weeks arrive
   together. (GW12 lesson: three Brighton players in a depleted side that lost 0-1 at home.)

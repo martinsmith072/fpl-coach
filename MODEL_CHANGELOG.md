@@ -17,6 +17,7 @@ evidence.
 | `FODDER_GK_MAX` | £4.5m | A backup keeper this cheap is fodder (unless the starter is a doubt) |
 | `DISPLACED_START_MULT` | 0.65 | Start chance kept by a stand-in when a regular returns |
 | `DERBY_DAMPING` | 0.75 | Derbies soften the favourite's edge |
+| `CAPTAIN_MARGIN` | 1.0 pt | Within this of the top projection, captain the likeliest to return |
 | `MIDWEEK_REST_DAYS` / multipliers | 3.5 days / 0.9 starts, 0.97 form | Midweek fatigue |
 | `SCOUT_STEP` | 6% per step | Scout outlook (−2..+2) on this gameweek's projection |
 | `BRIEFING_WEIGHT` | high 0.9 / medium 0.6 / low 0.3 | How much a team-news start chance overrides the model |
@@ -33,3 +34,16 @@ evidence.
 - **What happens now:** outlooks are still written in the briefing, but as **gut calls** that the audit
   scores. If gut calls beat the model over at least 20 calls, a weight comes back.
 - Core model settings are unchanged.
+
+### After GW14: captain by reliability when it's close; treat transfer gains as optimistic
+- **Setting:** new `CAPTAIN_MARGIN` = 1.0. Among starters within 1 point of the top projection, the captain is
+  the one most likely to return (goal or assist), not the raw top projection.
+- **Evidence (backtest GW3–14):** the raw top projection scored 122 captain points against 146 for the manager's
+  own picks. It lost when it chose defenders or low-return options: GW12 Barry (4) and GW14 Hill (2), both over
+  Haaland, who scored 9 and 12 as captain.
+- **Finding, no setting changed yet:** the model's top suggested transfer each week projected a combined +117 points
+  over the following 3 GWs (GW3–14) but delivered about +6; the manager's own transfers did better. Player-level
+  projections are still more accurate than FPL's own (error 1.53 vs 1.65 over GW12–14), so the problem is
+  picking the single biggest projected gain each week, which over-rewards noise. Until a fix is tested, a
+  projected transfer gain is treated as roughly a third of its face value, and a move needs a clear football
+  reason as well as the number.

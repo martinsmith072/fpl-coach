@@ -436,6 +436,7 @@ RIVALS = {frozenset(x) for x in [
     ("HUL", "LEE"), ("COV", "AVL"), ("LIV", "MCI"), ("ARS", "MUN"), ("BOU", "SOU"), ("LEI", "NFO"),
 ]}
 DERBY_DAMPING = 0.75   # derbies are tighter: the favourite's edge is cut by a quarter
+CAPTAIN_MARGIN = 1.0   # captain: within this of the top projection, prefer the likelier return (audit GW3-14)
 MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
 MIDWEEK_START_MULT = 0.9
 MIDWEEK_FORM_MULT = 0.97
@@ -1078,6 +1079,18 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     # ---- lineup for next GW
     next_pts = {i: xpts[i][0] if xpts[i] else 0.0 for i in squad}
     lineup = best_xi(squad, pos, next_pts)
+    # Captain: among XI players within CAPTAIN_MARGIN of the top projection, take the one most likely to
+    # return (goal or assist). Audit GW3-14: the raw top projection scored 122 as captain vs 146 for the
+    # manager's picks; it lost on defenders and low-return options (GW12 Barry, GW14 Hill vs Haaland).
+    if lineup["captain"]:
+        top = next_pts[lineup["captain"]]
+        close = [i for i in lineup["xi"] if next_pts[i] >= top - CAPTAIN_MARGIN]
+        ranked = sorted(close, key=lambda i: (captain_stats(i)["p_return"], next_pts[i]), reverse=True)
+        if ranked[0] != lineup["captain"]:
+            cap = ranked[0]
+            vice = ranked[1] if len(ranked) > 1 else max((i for i in lineup["xi"] if i != cap), key=lambda i: next_pts[i])
+            lineup["with_captain"] += next_pts[cap] - next_pts[lineup["captain"]]
+            lineup["captain"], lineup["vice"] = cap, vice
     changes = []
     if current_xi:
         bring_in = [i for i in lineup["xi"] if i not in current_xi]
