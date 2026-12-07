@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 import core_insights
+import history as history_mod
 
 POS = {1: "GKP", 2: "DEF", 3: "MID", 4: "FWD"}
 SQUAD_COUNT = {1: 2, 2: 5, 3: 5, 4: 3}
@@ -435,7 +436,7 @@ RIVALS = {frozenset(x) for x in [
     ("WHU", "TOT"), ("WHU", "CHE"), ("WHU", "MIL"), ("AVL", "BIR"), ("AVL", "WOL"), ("NFO", "DER"),
     ("HUL", "LEE"), ("COV", "AVL"), ("LIV", "MCI"), ("ARS", "MUN"), ("BOU", "SOU"), ("LEI", "NFO"),
 ]}
-DERBY_DAMPING = 0.75   # derbies are tighter: the favourite's edge is cut by a quarter
+DERBY_DAMPING = 0.67   # derbies are tighter: the favourite's edge is cut by a third (PL 2008-26, see changelog)
 CAPTAIN_MARGIN = 1.0   # captain: within this of the top projection, prefer the likelier return (audit GW3-14)
 MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
 MIDWEEK_START_MULT = 0.9
@@ -858,7 +859,8 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
                  recent: Optional[Dict[int, Dict[str, Any]]] = None,
                  core: Optional[Dict[str, Any]] = None,
                  briefing: Optional[Dict[str, Any]] = None,
-                 pending: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+                 pending: Optional[Dict[str, Any]] = None,
+                 results: Optional[List[Any]] = None) -> Dict[str, Any]:
     notes = list(notes or [])
     events = bootstrap.get("events") or []
     ev_by_id = {e["id"]: e for e in events}
@@ -979,6 +981,8 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
             notes.insert(0, f"Pending transfer skipped: {prob}. Check pending_transfers.json.")
     squad_sell_value = sum(sell.values())
 
+    h2h_cache: Dict[Tuple[int, int], Optional[str]] = {}
+
     def fixtures_for(team: int, gws: Sequence[int]) -> List[List[Dict[str, Any]]]:
         out = []
         for g in gws:
@@ -988,6 +992,13 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
                 c = {"opp": o.get("short_name", "?"), "home": f["home"], "fdr": f["fdr"]}
                 if is_derby(teams.get(team, {}), o):
                     c["derby"] = True
+                if results:
+                    key = (team, f["opp"])
+                    if key not in h2h_cache:
+                        rec = history_mod.head_to_head(results, teams.get(team, {}).get("name", ""), o.get("name", ""))
+                        h2h_cache[key] = rec["text"] if rec else None
+                    if h2h_cache[key]:
+                        c["h2h"] = h2h_cache[key]  # context only: past meetings don't predict beyond team strength
                 if g == next_gw:
                     rest = midweek_rest(core, team, f.get("kickoff"))
                     if rest is not None and rest <= MIDWEEK_REST_DAYS:

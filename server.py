@@ -21,6 +21,7 @@ from urllib.parse import parse_qs, urlparse
 from fpl_engine import build_advice
 from signals import build_signals
 import core_insights
+import history as history_mod
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(ROOT, "static")
@@ -179,9 +180,13 @@ def load_team(team_id: int) -> Dict[str, Any]:
         core = None
     # Per-player match history from FPL is only needed when the match dataset is unavailable.
     recent = {} if core else recent_form(bootstrap, squad)
+    try:
+        results = history_mod.load(bootstrap, fixtures)  # past PL meetings, shown as head-to-head context
+    except Exception:
+        results = None
     advice = build_advice(bootstrap, fixtures, entry, history, picks, transfers=transfers, notes=notes,
                           recent=recent, core=core, briefing=load_briefing(),
-                          pending=load_pending(team_id))
+                          pending=load_pending(team_id), results=results)
     return advice
 
 

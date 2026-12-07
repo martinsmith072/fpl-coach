@@ -16,7 +16,7 @@ evidence.
 | `QUALITY_PER_M` | 0.25 | Tie-break towards proven players in Wildcard/Free Hit squads |
 | `FODDER_GK_MAX` | £4.5m | A backup keeper this cheap is fodder (unless the starter is a doubt) |
 | `DISPLACED_START_MULT` | 0.65 | Start chance kept by a stand-in when a regular returns |
-| `DERBY_DAMPING` | 0.75 | Derbies soften the favourite's edge |
+| `DERBY_DAMPING` | 0.67 | Derbies soften the favourite's edge |
 | `CAPTAIN_MARGIN` | 1.0 pt | Within this of the top projection, captain the likeliest to return |
 | `MIDWEEK_REST_DAYS` / multipliers | 3.5 days / 0.9 starts, 0.97 form | Midweek fatigue |
 | `SCOUT_STEP` | 6% per step | Scout outlook (−2..+2) on this gameweek's projection |
@@ -47,3 +47,14 @@ evidence.
   picking the single biggest projected gain each week, which over-rewards noise. Until a fix is tested, a
   projected transfer gain is treated as roughly a third of its face value, and a move needs a clear football
   reason as well as the number.
+
+### After GW14: head-to-head history added as context; derbies damped a little more
+- **New data:** Premier League results since 2000/01 (about 10,000 matches, from the football-datasets mirror of
+  football-data.co.uk on GitHub) plus this season's FPL results. Each fixture now shows the last 6 meetings and
+  any long run (e.g. Newcastle v Sunderland: no Newcastle win in 12 league meetings).
+- **Test:** for 5,633 PL matches since 2008 with at least 4 earlier meetings, how a team did in past meetings
+  *beyond what team strength (Elo) explained* had a correlation of **0.01** with how it did beyond team strength
+  in the next meeting. For 350 derbies it was 0.07, too small and noisy to use. So head-to-head records are shown,
+  and briefings can cite them, but they don't move projections.
+- **Setting:** `DERBY_DAMPING` 0.75 → **0.67**. In 374 derbies since 2008 the result delivered 0.67 of the margin
+  team strength predicted, against 1.03 in other matches.

@@ -29,7 +29,9 @@ Don't just restate the numbers. Form a view, the way an experienced scout would,
 - **Midweek games** (European or cup, ✈ in the app): tired legs, travel, and rotation on short rest,
   especially Thursday-to-Sunday turnarounds.
 - **Form and momentum**: winning runs, slumps, a manager under pressure, a new manager bounce.
-- **Head-to-head and history**: what the news says about past meetings and how this opponent sets up.
+- **Head-to-head and history**: each fixture in the app carries `h2h` (last 6 PL meetings and any long run).
+  Cite it as context. Tested over 5,600 matches, past meetings don't predict results beyond team strength, so
+  use it to explain a gut call, not as the reason for a move. Derbies are tighter, and that is already modelled.
 - **Motivation and context**: title races, relegation fights, a player against his old club, a big game.
 - **Gut feel**: when the numbers say one thing but the football says another, say so and explain why.
   Last gameweek's results are a reminder that pure numbers miss things.

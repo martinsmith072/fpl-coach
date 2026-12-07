@@ -235,7 +235,7 @@ async function load(refresh){
 }
 $("#f").onsubmit=e=>{e.preventDefault();load(false)};
 
-function fxTags(f){return `${f.derby?' <span title="Derby: expect a tight, unpredictable game">⚔</span>':""}${f.midweek_rest?` <span title="Played midweek, only ${f.midweek_rest} days' rest: tired legs and rotation risk">✈</span>`:""}`}
+function fxTags(f){return `${f.derby?' <span title="Derby: expect a tight, unpredictable game">⚔</span>':""}${f.h2h?` <span title="${f.h2h}" style="cursor:help">📜</span>`:""}${f.midweek_rest?` <span title="Played midweek, only ${f.midweek_rest} days' rest: tired legs and rotation risk">✈</span>`:""}`}
 function fx(cells){return cells.map(c=>c.length?c.map(f=>`<span class="fdr fdr${f.fdr||3}">${esc(f.opp)}${f.home?"":" (a)"}${fxTags(f)}</span>`).join(""):`<span class="fdr blank">–</span>`).join("")}
 function fxNext(p){const c=p.fixtures[0]||[];return c.length?c.map(f=>`${f.opp}${f.home?" (H)":" (A)"}${f.derby?" ⚔":""}${f.midweek_rest?" ✈":""}`).join(", "):"No game"}
 function flag(p){if(p.status==="a")return"";const bad=["i","s","u","n"].includes(p.status)||(p.chance!=null&&p.chance<=25);return `<span class="flag ${bad?"bad":""}" title="${esc(p.news)}">${bad?"!":"?"}</span>`}
