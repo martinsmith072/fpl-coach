@@ -17,6 +17,7 @@ evidence.
 | `FODDER_GK_MAX` | £4.5m | A backup keeper this cheap is fodder (unless the starter is a doubt) |
 | `DISPLACED_START_MULT` | 0.65 | Start chance kept by a stand-in when a regular returns |
 | `DERBY_DAMPING` | 0.67 | Derbies soften the favourite's edge |
+| `MARKET_WEIGHT` | 0.5 | Bookmaker-implied team strength (and next-round odds) blended with the model |
 | `CAPTAIN_MARGIN` | 1.0 pt | Within this of the top projection, captain the likeliest to return |
 | `MIDWEEK_REST_DAYS` / multipliers | 3.5 days / 0.9 starts, 0.97 form | Midweek fatigue |
 | `SCOUT_STEP` | 6% per step | Scout outlook (−2..+2) on this gameweek's projection |
@@ -58,3 +59,14 @@ evidence.
   and briefings can cite them, but they don't move projections.
 - **Setting:** `DERBY_DAMPING` 0.75 → **0.67**. In 374 derbies since 2008 the result delivered 0.67 of the margin
   team strength predicted, against 1.03 in other matches.
+
+### After GW14: bookmaker odds as a second opinion on team strength
+- **New data:** football-data.co.uk odds (pre-match and closing, 1X2 and over/under 2.5) for every 2026/27 match,
+  plus next-round odds once published. Each match's odds are turned into the goals the market expects for each
+  side, and team attack/defence ratings are fitted from those (recent matches weighted more).
+- **Test 1 (GW4–13, 100 matches):** bookmakers' closing odds forecast results slightly better than the model
+  (Brier 0.620 vs 0.626); a 50/50 blend beat both (0.616). The model rated the strongest sides too low and the
+  weakest too high (win probability vs the bookmakers: Arsenal −18, Man City −15, Hull +17, Coventry +10 points).
+- **Test 2 (GW6–13, 80 matches, market ratings fitted only on earlier matches):** Brier by market weight
+  0 → 0.613, 0.3 → 0.608, **0.5 → 0.608**, 0.7 → 0.610, 1.0 → 0.617; closing odds 0.602.
+- **Setting:** new `MARKET_WEIGHT` = 0.5 (team ratings, and published odds for upcoming fixtures).

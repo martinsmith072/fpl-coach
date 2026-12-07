@@ -137,7 +137,8 @@ class FixtureIndex:
         self.games_played: Counter = Counter()
         self.goals_for: Counter = Counter()
         self.goals_against: Counter = Counter()
-        for f in fixtures:
+        self.fixtures: List[Dict[str, Any]] = list(fixtures)
+        for f in self.fixtures:
             h, a = f.get("team_h"), f.get("team_a")
             done = bool(f.get("finished") or f.get("finished_provisional"))
             if done and f.get("team_h_score") is not None and f.get("team_a_score") is not None:
@@ -192,6 +193,7 @@ class TeamModel:
         k = 4.0  # light shrinkage towards average: real differences between teams are large
         self.A: Dict[int, Dict[str, float]] = {}
         self.D: Dict[int, Dict[str, float]] = {}
+        self.odds: Dict[Tuple[int, int], Tuple[float, float]] = {}  # (home, away) -> goals, from bookmaker odds
         for t in teams:
             tid = t["id"]
             gp = fx.games_played[tid]
@@ -226,6 +228,28 @@ class TeamModel:
                 self.A[tid][venue] = w_res * att_res * hf + (1 - w_res) * s_att
                 self.D[tid][venue] = w_res * dw_res * (2 - hf) + (1 - w_res) * s_def
 
+    def blend_market(self, mkt: Optional[Dict[str, Any]], weight: float) -> None:
+        """Pull each team's attack and defence ratings towards bookmaker-implied ratings (market.ratings),
+        keeping the model's home/away split. weight 0 = model only, 1 = market level only."""
+        if not mkt or weight <= 0:
+            return
+        for tid in self.A:
+            if tid in mkt["att"] and self.a_avg(tid) > 0 and self.d_avg(tid) > 0:
+                fa = (mkt["att"][tid] / self.a_avg(tid)) ** weight
+                fd = (mkt["def"][tid] / self.d_avg(tid)) ** weight
+                for v in ("home", "away"):
+                    self.A[tid][v] *= fa
+                    self.D[tid][v] *= fd
+
+    def set_odds(self, home: int, away: int, lh: float, la: float, weight: float) -> None:
+        """Use bookmaker-implied goals for one fixture, blended (geometrically) with the model's own."""
+        mh, ma = self._lams(home, away)
+        self.odds[(home, away)] = (mh ** (1 - weight) * lh ** weight, ma ** (1 - weight) * la ** weight)
+
+    def _lams(self, home: int, away: int) -> Tuple[float, float]:
+        return (self.mu * self.A[home]["home"] * self.D[away]["away"],
+                self.mu * self.A[away]["away"] * self.D[home]["home"])
+
     def a_avg(self, tid: int) -> float:
         return (self.A[tid]["home"] + self.A[tid]["away"]) / 2
 
@@ -235,6 +259,11 @@ class TeamModel:
     def fixture(self, team: int, opp: int, home: bool) -> Tuple[float, float]:
         """Return (attack multiplier vs average, expected goals against)."""
         v, ov = ("home", "away") if home else ("away", "home")
+        pair = (team, opp) if home else (opp, team)
+        if pair in self.odds:
+            lh, la = self.odds[pair]
+            lam_for, lam_against = (lh, la) if home else (la, lh)
+            return lam_for / max(self.mu * self.a_avg(team), 1e-6), lam_against
         att_mult = (self.A[team][v] * self.D[opp][ov]) / max(self.a_avg(team), 1e-6)
         lam_against = self.mu * self.A[opp][ov] * self.D[team][v]
         return att_mult, lam_against
@@ -347,7 +376,8 @@ class Projector:
                  recent: Optional[Dict[int, Dict[str, Any]]] = None, core: Optional[Dict[str, Any]] = None,
                  competition: Optional[Dict[int, Dict[str, Any]]] = None,
                  briefing: Optional[Dict[int, Tuple[float, float]]] = None,
-                 scout: Optional[Dict[int, float]] = None):
+                 scout: Optional[Dict[int, float]] = None,
+                 market: Optional[Dict[str, Any]] = None):
         self.scout = scout or {}  # pid -> multiplier on next GW's projection from the scout's outlook
         self.teams = {t["id"]: t for t in bootstrap.get("teams") or []}
         self.fx = fx
@@ -357,6 +387,14 @@ class Projector:
         self.total_players = max(_f(bootstrap.get("total_players"), 10_000_000), 1.0)
         self.core = core
         self.tm = TeamModel(bootstrap.get("teams") or [], fx, bootstrap.get("elements") or [], core)
+        if market:
+            self.tm.blend_market(market.get("ratings"), MARKET_WEIGHT)
+            # Odds already published for a fixture in the horizon: blend those goals in directly.
+            in_horizon = {(f["team_h"], f["team_a"]) for f in fx.fixtures
+                          if f.get("event") in horizon and not f.get("finished")}
+            for pair, (lh, la) in (market.get("upcoming") or {}).items():
+                if pair in in_horizon:
+                    self.tm.set_odds(pair[0], pair[1], lh, la, MARKET_WEIGHT)
         self.rules = scoring_rules(bootstrap)
         self.horizon = horizon
         self.xpts: Dict[int, List[float]] = {}
@@ -437,6 +475,7 @@ RIVALS = {frozenset(x) for x in [
     ("HUL", "LEE"), ("COV", "AVL"), ("LIV", "MCI"), ("ARS", "MUN"), ("BOU", "SOU"), ("LEI", "NFO"),
 ]}
 DERBY_DAMPING = 0.67   # derbies are tighter: the favourite's edge is cut by a third (PL 2008-26, see changelog)
+MARKET_WEIGHT = 0.5   # bookmaker-implied team strength and odds, blended with the model (backtest GW6-13)
 CAPTAIN_MARGIN = 1.0   # captain: within this of the top projection, prefer the likelier return (audit GW3-14)
 MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
 MIDWEEK_START_MULT = 0.9
@@ -860,7 +899,8 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
                  core: Optional[Dict[str, Any]] = None,
                  briefing: Optional[Dict[str, Any]] = None,
                  pending: Optional[Dict[str, Any]] = None,
-                 results: Optional[List[Any]] = None) -> Dict[str, Any]:
+                 results: Optional[List[Any]] = None,
+                 market: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     notes = list(notes or [])
     events = bootstrap.get("events") or []
     ev_by_id = {e["id"]: e for e in events}
@@ -913,7 +953,7 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     for pid_b, b in brief_players.items():
         if b.get("outlook") is not None:
             scout_mult[pid_b] = scout_mult.get(pid_b, 1.0) * (1 + SCOUT_STEP * _clip(_f(b["outlook"]), -2, 2))
-    proj = Projector(bootstrap, fx, horizon, recent, core, competition, brief_adj, scout_mult)
+    proj = Projector(bootstrap, fx, horizon, recent, core, competition, brief_adj, scout_mult, market)
     xpts = proj.xpts
     total_players = int(_f(bootstrap.get("total_players"), 10_000_000))
 
@@ -1248,7 +1288,7 @@ def build_advice(bootstrap: Dict[str, Any], fixtures: List[Dict[str, Any]], entr
     # Chips are judged over their whole window (up to 9 weeks ahead), so project further than usual.
     CHIP_LOOK = 9
     chip_h = list(range(next_gw, min(last_gw, next_gw + CHIP_LOOK - 1 + TRANSFER_HORIZON - 1) + 1))
-    lp = Projector(bootstrap, fx, chip_h, recent, core, competition, brief_adj, scout_mult).xpts
+    lp = Projector(bootstrap, fx, chip_h, recent, core, competition, brief_adj, scout_mult, market).xpts
     chip_weeks = chip_h[:CHIP_LOOK]
     mv_best = plan["best"]["moves"]
     after = list(squad)

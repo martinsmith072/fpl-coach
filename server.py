@@ -22,6 +22,7 @@ from fpl_engine import build_advice
 from signals import build_signals
 import core_insights
 import history as history_mod
+import market as market_mod
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(ROOT, "static")
@@ -184,9 +185,14 @@ def load_team(team_id: int) -> Dict[str, Any]:
         results = history_mod.load(bootstrap, fixtures)  # past PL meetings, shown as head-to-head context
     except Exception:
         results = None
+    try:
+        mkt = market_mod.load(bootstrap)  # bookmaker odds: a second opinion on team strength
+        mkt["ratings"] = market_mod.ratings(mkt)
+    except Exception:
+        mkt = None
     advice = build_advice(bootstrap, fixtures, entry, history, picks, transfers=transfers, notes=notes,
                           recent=recent, core=core, briefing=load_briefing(),
-                          pending=load_pending(team_id), results=results)
+                          pending=load_pending(team_id), results=results, market=mkt)
     return advice
 
 
