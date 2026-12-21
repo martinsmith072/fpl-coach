@@ -1,5 +1,5 @@
 {
- "_help": "Real choices, scored by `python3 coach.py --log`. by: coach (my advice, followed), owner (their own call against my advice), odds. weeks: how many gameweeks to judge it over.",
+ "_help": "Real choices, scored by `python3 coach.py --log`. by: coach (my advice, followed), owner (their own call against my advice), odds, or a panel member (bookie, scout, analyst, planner, contrarian). weeks: how many gameweeks to judge it over.",
  "decisions": [
   {"gw": 14, "type": "transfer", "by": "coach", "chose": "Gibbs-White", "over": "Palmer", "weeks": 5, "why": "chances created"},
   {"gw": 14, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Hill", "why": "likelier return"},

@@ -5,16 +5,17 @@ decide and what must stay private.
 
 ## Stop without writing if
 - the next deadline is more than 36 hours away or has passed, or
-- a briefing for this gameweek exists and nothing important has changed since.
+- a briefing for this gameweek exists and nothing important has changed since. An early view (marked as one) never counts as the final briefing.
 
 ## Steps
 1. `python3 coach.py --news`, and `python3 coach.py 258412`.
 2. WebSearch (mode "extended") each doubtful player, the captain, the transfer target, and managers' press conferences.
    Ignore anything from earlier seasons.
-3. Write `team_news.json`, run `python3 validate_briefing.py team_news.json`, fix any errors.
-4. Commit only `team_news.json` to `main` as `Team-news briefing for GW<n>` and push.
-5. Reply in under 120 words, because it arrives as a phone notification: **transfer, captain and vice, start or bench
-   changes, chip, and what could still change before the deadline (UK time)**, for 633619, then one line for 258412.
+3. Run the panel in `PANEL.md` for 633619 (all five members, same fields each).
+4. Write `team_news.json`, run `python3 validate_briefing.py team_news.json`, fix any errors.
+5. Commit only `team_news.json` to `main` as `Team-news briefing for GW<n>` and push.
+6. Reply in under 120 words, because it arrives as a phone notification: **transfer, captain and vice, start or bench
+   changes, chip, and what could still change before the deadline (UK time)**, for 633619, plus the panel's sharpest disagreement, then one line for 258412.
 
 ## Format
 ```json
@@ -28,6 +29,8 @@ decide and what must stay private.
   "panel": {
     "633619": {"chair": {"summary": "…", "move": "…", "captain": "…", "confidence": 65, "expected_gain": "…", "downside": "…",
                          "alternative": "…", "verdict": "act"},
+               "roles": {"bookie": {"opinion": "…", "transfer": "…", "captain": "…", "confidence": 70, "change_my_mind": "…"},
+                         "scout": {}, "analyst": {}, "planner": {}, "contrarian": {}},
                "review": {"gw": 16, "recommended": "…", "happened": "…", "process": "sound", "lesson": "…"}},
     "258412": {"chair": {"summary": "…", "move": "…", "captain": "…", "confidence": 60, "verdict": "act"}}
   }

@@ -30,6 +30,10 @@ Public repo: never write names, employers, family details, emails or league name
 - After a gameweek: add the real choices to `decision_log.json` (including the ones that look bad) and run
   `python3 coach.py --log`. Judge advice on that record, not on one result.
 
+## The panel
+For a transfer, captain or chip decision on 633619, run the five members in `PANEL.md` (in one pass, no agents needed) and
+report each opinion in a line, then the chair's decision. Skip it for quick factual questions and for 258412.
+
 ## Teams
 - **633619**: full advice. Likes football sense as well as numbers, keeps quality players through short knocks, wants
   honest pushback. Bench Boost and Triple Captain used in the first half.

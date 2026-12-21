@@ -1,209 +1,71 @@
 {
- "gameweek": 15,
- "generated_at": "2026-12-11T15:16:42+00:00",
- "news_collected_at": "2026-12-11T15:14:41.796253+00:00",
- "summary": "The main news is Chelsea: Palmer and Rogers were removed from a London hotel by police at 5am, and Alonso has held talks with them. It isn't reported whether either will be dropped for City away. Brighton and Bournemouth both played in Europe on Thursday (Brighton 2-2 Monaco, Bournemouth lost 3-2 in Plzeň), so they have under three days' rest. Man City's guilty verdict is under appeal and doesn't affect Haaland playing. Bookmaker odds for GW15 are now in the projections.",
+ "gameweek": 17,
+ "generated_at": "2026-12-21T22:32:54Z",
+ "summary": "Early view, before the press conferences and this round's odds. Rayan lost his place at Bournemouth on Saturday, so he is the one to sell. A final check follows on 25 December.",
  "captain": {
   "pick": "Haaland",
-  "alternative": "Barnes",
-  "reason": "Haaland is a clear leader: 6.7 projected at home to Chelsea, with a 58% chance of a return. Chelsea's build-up has been disrupted by the hotel incident."
+  "alternative": "Wirtz",
+  "reason": "Highest projection by a clear margin, on penalties, and he scored twice on Saturday."
  },
- "scout_notes": [
-  "Brighton host Everton three days after a draining 2-2 with Monaco. Our three Brighton players carry rotation and fatigue risk.",
-  "Bournemouth go to Arsenal after losing in Plzeň on Thursday: a hard week for Hill and Rayan.",
-  "Fulham v Brentford is a derby. Fulham have lost King and Sessegnon for weeks, but Brentford haven't beaten Fulham in five league meetings."
- ],
- "teams": [
-  {
-   "team": "BHA",
-   "outlook": -1,
-   "note": "Played Monaco on Thursday; host Everton."
-  },
-  {
-   "team": "BOU",
-   "outlook": -1,
-   "note": "Lost in Plzeň on Thursday; away at Arsenal."
-  },
-  {
-   "team": "CHE",
-   "outlook": -1,
-   "note": "Hotel incident involving Palmer and Rogers; away at City."
-  }
- ],
- "gut_calls": [
-  {
-   "id": 40,
-   "name": "Rogers",
-   "call": "under",
-   "model_xpts": 3.38,
-   "reason": "Discipline issue before a trip to City."
-  }
- ],
- "players": [
-  {
-   "id": 40,
-   "name": "Rogers",
-   "start_chance": 75,
-   "outlook": 0,
-   "confidence": "medium",
-   "verdict": "Doubt over discipline: police removed him and Palmer from a London hotel at 5am, and Alonso has held talks with both. It isn't reported whether he'll be dropped for City away.",
-   "sources": [
-    {
-     "title": "Chelsea duo Cole Palmer and Morgan Rogers kicked out of London hotel by police at 5am",
-     "source": "Metro.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDBkQWFmc3oyNkRpNmFIa1hHWXJrVkFEX1FRUXBoN0syZ2F6bGtiOXBHRGpfb2dGSk96U2V0dU5pYU9mSUtobVVoUklyUkZuRy0zemY2VnhsYVR4Q0k3Wm9lR2YzY2Vsa1B2Zlo3NlpENVNweFYtUW9xanpMaGdnNXFkaEMwTExvb21ZNWFkTU5jbFVTOEl6NVpBNnBfbUdwVWtlb1NnRmxBWld4MlHSAbMBQVVfeXFMTWljTlZSVE5Yc2JwUzdZU2FxbzBXTHBVR2VPTmZaaGRDYzZXQmVzZUZRMUhoWTNPWUNaOHFYMHA5Z3hsODFlQkFSaENYMmpaWmcycTNGdG5DWG1SaGFSaURLZnJoWUlGSTU4dllFMXJwcV9SNFo2ZU85R0d1b0REZzVNRVM5RFVDTnJqblI5MkdJakdOYnNmTmpjNzJCTWtsWVpGQ3BJenFtdG5VOE9QX2x3cVk?oc=5"
-    },
-    {
-     "title": "Xabi Alonso holds talks with Cole Palmer, Morgan Rogers after hotel incident",
-     "source": "The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnpHZHl2V3R2MTlWbXZObWJpWW1zbnNpT1Q1WjBZS0R2dEpOaWE0UjYtSUNQQU1wWDRWQ3FONklBR1VfY25rTHNCTVBLdUJlRXZsdmRNcEVqdEFFbFhQaFE4Yk8wRHRnNGlfXzR6WkN6RFhpWE5nWkUyeUFtc3h4WW5fZGxESldCVEFVOWlSSmZiVGh1Uktv?oc=5"
-    },
-    {
-     "title": "Chelsea bosses make decision on Cole Palmer and Morgan Rogers punishment after late-night hotel drama: report",
-     "source": "FourFourTwo",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOGxmZ0FPWGc2UDBjNld3Q3gxX1hGMFlPSkxuMUl1a3NiYkxRb1Nmb1VIREFtYkRSMjVLSWtnc0gtWnNzU3Y1Q2cwVG84VUh3SkZYNWgzcThXN2plLTlxQkNiczZpbWpCb0xxLVgwRWhDWlc5UHJzUTUtYUxTOTNjQzBLUlNCbGc5RWJmdjM2UnZTXzNaVEpiVUJsQkxlVFR5bHRpOUoxcTFZb2tyejAwaXpkaXVteWdqdDdOWmpfVUlnWW45a2s3TTVkdXFNV3BncE4tVGJuMEtGNUpuT1RoTUZUcWk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": 411,
-   "name": "Haaland",
-   "start_chance": 95,
-   "outlook": 0,
-   "confidence": "medium",
-   "verdict": "City were found guilty, but sanctions are under appeal and nothing stops him playing Chelsea at home. Reports of a future move don't affect this week.",
-   "sources": [
-    {
-     "title": "Man City verdict explained: sanctions, appeal and what it means for Haaland's deal",
-     "source": "Around Prague",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEN5Rk9IQVlISE1VMjRiRGZSbmFoS1RONkhSY0xKVVlpZmdyNl9veUlObjFzMHU0ci1MNDBrQVE4Tlh2YnIzWmVhTl90bDVMRGRGRnhwblVJa1hPYnNEdDAtbE1xSmMtZjFlRU5sWk5Ld2RKeEZ5MmR5MGlEbjFEdjBJTG1qeng2YXRSTnZkVVpoZXVnTWxuVDMzQmYzOUVLVWNpUFhBY3JlbTFMRVFKdFZxSW5aRmhJdFE?oc=5"
-    },
-    {
-     "title": "Erling Haaland agrees deal with his next club in the wake of Manchester City guilty verdict: report",
-     "source": "FourFourTwo",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWlUNWU0S1g0by1rVkRUZU1jTm1FLW4tazFld1BYajR0UGR5Rm5lTHJ6TkFkRkxXMms4NHBXMkpIaXluME1XUjNITjYwdEd3d0h4NGRKdWRqMnBJRVRJQ0d6dkJ5NUhkdzNoT01UTGpwWXV0dXA5dm1UNlV1TS1UMlV6amRlMlNzSXVIa3NjaVQ1cEtKWmI5NWVpUjJqQVliRF9ZNHZRdDNNbk9zQTNtVHJpNGdXZzluSC12YWFlM0lFd0NBS3FMeXNqMUpUS2Y4?oc=5"
-    }
-   ]
-  },
-  {
-   "id": 453,
-   "name": "Barnes",
-   "start_chance": 95,
-   "outlook": 0,
-   "confidence": "medium",
-   "verdict": "Expected to start at Ipswich: local previews of the game feature him as Newcastle's main threat.",
-   "sources": [
-    {
-     "title": "Ipswich v Newcastle: Ouattara faces Barnes, Miley set for right-back duty",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Kc2lma0NHdmZxV0xmWFY2MUFRZ1p5SDdDRjk5TTZCcHYtbGJhTjVPdl9BZGJOTHRaOVNpRFpBSUxxR0xDbWJYR3FkX2FDMVU?oc=5"
-    },
-    {
-     "title": "Stop Barnes and you stop Newcastle? Town v Toon - Five key battles",
-     "source": "Ipswich Star",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWJPLWIyS2RBWW1PZzlGRHFyRERxeHFXaTJTZGdVWGdITnduN0laRVNNYkNiLXJmak1VRVYtLTNHZENYcktZSnBXWVJmRk5oOUlyQXZBZ05QRWFta0x6TUJ6WEt1OUk4aFlDbUk2b0NrNFpvRmVIek9qN01RRDZkYjVDeF9POG1kdk15dHZUX2RPRVF6QXc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": 346,
-   "name": "Calvert-Lewin",
-   "start_chance": 95,
-   "outlook": 0,
-   "confidence": "medium",
-   "verdict": "In form: scored a 91st-minute winner against Ipswich. Leeds go to Liverpool this week. A Wildcard target.",
-   "sources": [
-    {
-     "title": "Calvert-Lewin compared to Raphinha after 91st-minute winner in Leeds 2-1 Ipswich",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VV2lMMXNoMGpwVUJJRFdCTnR3eTdmNmFGbjh4al9mdWVEWmV1Yy1HSjZLWXdOVW5TcVNLSWdaWVhKUzQwY1V2ZWU3Z0JJbGs?oc=5"
-    },
-    {
-     "title": "The story of Dominic Calvert-Lewin’s Leeds revival: Home chef, staying with team-mates and training-ground investment",
-     "source": "The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0tyb25OR084YXUtOHBBbWxSakpUNm8zV0MyNVR3MEpzZnJCREVYTE9pUHRtR2NySUdsLS04S0xsTDFReFdVUGFUTWFEcnM1bUtCQ2hkUV8yeWpQRXpiOWV5ck85X29ESjJzVlRjalNqM2EycUU1R0xhMVRYSkNxQTRaX3FQRjNibEtkTTk4NEtyNnZadm9SbVl2Q2I2STJIOW5NQlhn?oc=5"
-    }
-   ]
-  }
- ],
+ "players": [],
+ "gut_calls": [],
  "panel": {
   "633619": {
-   "pipeline": {
-    "model": "With bookmaker odds blended in, Barnes is the best buy. Schade → Barnes and Rogers → Barnes give the same XI total this week (56.2 vs 56.1).",
-    "news": "Rogers is a new doubt (discipline). Brighton and Bournemouth played on Thursday. No injuries in the squad.",
-    "objective": "Both moves are level on expected points. Selling Rogers removes the doubt, and he's a Wildcard sale next week anyway; it also adds £1.9m to the bank.",
-    "sanity": "The difference is far inside the model's error, so it's decided by the new risk and by money, not by the projection."
-   },
    "chair": {
-    "summary": "Buy Barnes. If you haven't made the transfer yet, sell Rogers rather than Schade: the hotel incident makes him a doubt for City away, his price is falling, and he was going at the Wildcard anyway. If you've already sold Schade, that's fine too, because the two are level on points. Captain Haaland. Start Raya ahead of Trafford (Arsenal at home to a tired Bournemouth).",
-    "move": "Rogers → Barnes (or Schade → Barnes if already done)",
-    "captain": "Haaland (vice Barnes)",
-    "confidence": 60,
-    "expected_gain": "About +2 points over the next few weeks; level this week.",
-    "downside": "Rogers starts and scores at City.",
-    "alternative": "Schade → Barnes",
-    "fixtures": "Barnes: IPS(a), BRE(a), MCI(h), NFO(h), CHE(a).",
-    "flags": "Brighton and Bournemouth on short rest after Europe; Rogers discipline; Jackson's price is falling.",
-    "fit": "Adds money for the GW16 Wildcard; Bench Boost in GW17, Free Hit in GW18.",
-    "conflicts": "Rogers or Schade: level on projection; Rogers chosen for the new risk.",
-    "decided_by": "Step 2 (news)",
-    "verdict": "act"
+    "summary": "Wirtz wins. The Contrarian is right that Calvert-Lewin is the better long-term buy, but Rayan has lost his place and Wirtz adds more this week. The Planner's route gets both within two weeks. The Bookie wins the vice-captaincy.",
+    "move": "Rayan → Wirtz",
+    "captain": "Haaland, vice Wirtz",
+    "confidence": 65,
+    "expected_gain": "+6.3 projected over 5 gameweeks; expect about 2",
+    "downside": "Leaves £0.4m, so Barry → Calvert-Lewin is off the table next week",
+    "alternative": "Barry → Calvert-Lewin",
+    "verdict": "wait"
    },
-   "season_plan": {
-    "objective": "Most points this season",
-    "chip_calendar": [
-     {
-      "chip": "Wildcard",
-      "gw": 16,
-      "why": "Rebuild before Christmas; all three first-half chips must be used by GW19."
-     },
-     {
-      "chip": "Bench Boost",
-      "gw": 17,
-      "why": "Boxing Day, straight after the Wildcard, with a bench of starters."
-     },
-     {
-      "chip": "Free Hit",
-      "gw": 18,
-      "why": "Worth about the same in any week; GW19 is spare."
-     }
-    ],
-    "watchlist": [
-     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "target_gw": 16,
-      "why": "Replaces Jackson at the Wildcard."
-     },
-     {
-      "id": 366,
-      "name": "Wirtz",
-      "target_gw": 16,
-      "why": "Player of the Month; Wildcard target."
-     },
-     {
-      "id": 566,
-      "name": "Silva",
-      "target_gw": 16,
-      "why": "Cheap Bournemouth defender."
-     }
-    ]
-   },
-   "review": {
-    "gw": 14,
-    "recommended": "Palmer → Gibbs-White; captain Haaland; start Vuskovic.",
-    "happened": "50 points (average 48). Captain Haaland 12 against Hill's 1, Vuskovic 9; Palmer outscored Gibbs-White 5 to 3.",
-    "process": "sound",
-    "lesson": "The scout calls (Bournemouth's easy fixture, Chelsea flat) went 0 for 3; the model-led calls gained about 12."
+   "roles": {
+    "bookie": {
+     "opinion": "Liverpool at Hull is the game of the round: about 2.4 goals expected, the most of anyone, and we own nobody in it. Forest are expected to score only 1.1 at Old Trafford, so Gibbs-White shouldn't be vice.",
+     "transfer": "Rayan → Wirtz",
+     "captain": "Haaland (vice Wirtz)",
+     "confidence": 75,
+     "change_my_mind": "Liverpool priced below 2 goals when this round's odds come out"
+    },
+    "scout": {
+     "opinion": "Rayan has lost his place: benched on Saturday, 25 minutes. Schade is in the same position. I'd rather own someone who never comes off, and Wirtz has played at least 83 minutes six times running.",
+     "transfer": "Rayan → Wirtz",
+     "captain": "Haaland",
+     "confidence": 75,
+     "change_my_mind": "Any fitness doubt over Wirtz, or Bournemouth's manager saying Rayan was only rested"
+    },
+    "analyst": {
+     "opinion": "Wirtz is the biggest upgrade available at +6.3. Calvert-Lewin is the player we're underrating, though: 1.07 expected goals and assists per 90, the best of anyone I compared, and on penalties.",
+     "transfer": "Rayan → Wirtz",
+     "captain": "Haaland",
+     "confidence": 65,
+     "change_my_mind": "Calvert-Lewin's projected gain overtaking Wirtz's once the odds are in"
+    },
+    "planner": {
+     "opinion": "Buy Wirtz only with the next step in mind. It leaves £0.4m, which rules out Barry → Calvert-Lewin, so next week's move has to be N.Jackson → Calvert-Lewin. That would make three Leeds players, my limit.",
+     "transfer": "Rayan → Wirtz, then N.Jackson → Calvert-Lewin",
+     "captain": "Haaland",
+     "confidence": 60,
+     "change_my_mind": "Calvert-Lewin's price rising enough to break the two-step plan"
+    },
+    "contrarian": {
+     "opinion": "Everyone is fixing the bench. Barry starts every week and creates little: 0.39 per 90 against Calvert-Lewin's 1.07. Upgrade a starter, keep £1.4m, and sell Rayan next week instead.",
+     "transfer": "Barry → Calvert-Lewin",
+     "captain": "Wirtz if we buy him, otherwise Haaland",
+     "confidence": 50,
+     "change_my_mind": "Rayan's price about to fall, or Everton rated for 2 goals against Sunderland"
+    }
    }
   },
   "258412": {
    "chair": {
-    "summary": "Manzambi → Gibbs-White is the clear move. With the second free transfer, Lindelöf → Hill is fine, but Bournemouth go to Arsenal on short rest, so banking it is also reasonable. Keep Rogers on the bench (hotel incident). Captain Haaland.",
-    "move": "Manzambi → Gibbs-White (+ Lindelöf → Hill optional)",
-    "captain": "Haaland (vice Barnes)",
+    "summary": "Kelleher is suspended, so Raya starts. Evanilson is the weakest of the three forwards.",
+    "move": "Evanilson → Calvert-Lewin",
+    "captain": "Haaland",
     "confidence": 60,
-    "verdict": "act"
+    "verdict": "wait"
    }
   }
  }

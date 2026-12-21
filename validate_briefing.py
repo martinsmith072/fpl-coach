@@ -54,6 +54,16 @@ def main(path: str) -> int:
         if not str(tid).isdigit():
             problems.append(f"panel: keys must be FPL team IDs, got '{tid}'")
             continue
+        roles = panel.get("roles")
+        if roles is not None:
+            for role in ("bookie", "scout", "analyst", "planner", "contrarian"):
+                r = roles.get(role) or {}
+                for key in ("opinion", "transfer", "captain", "change_my_mind"):
+                    if not r.get(key):
+                        problems.append(f"panel[{tid}].roles.{role}: missing '{key}'")
+                c = r.get("confidence")
+                if not (isinstance(c, (int, float)) and 0 <= c <= 100):
+                    problems.append(f"panel[{tid}].roles.{role}: confidence must be 0-100")
         chair = panel.get("chair") or {}
         for key in ("summary", "verdict", "confidence"):
             if chair.get(key) in (None, ""):
