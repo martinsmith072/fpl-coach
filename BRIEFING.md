@@ -11,9 +11,10 @@ decide and what must stay private.
 1. `python3 coach.py --news`, and `python3 coach.py 258412`.
 2. WebSearch (mode "extended") each doubtful player, the captain, the transfer target, and managers' press conferences.
    Ignore anything from earlier seasons.
-3. Run the panel in `PANEL.md` for 633619 (all five members, same fields each).
+3. Run the panel in `PANEL.md` for 633619 (all five members, same fields each), and add each member's transfer to
+   `decision_log.json` if this is the final briefing.
 4. Write `team_news.json`, run `python3 validate_briefing.py team_news.json`, fix any errors.
-5. Commit only `team_news.json` to `main` as `Team-news briefing for GW<n>` and push.
+5. Commit only `team_news.json` and `decision_log.json` to `main` as `Team-news briefing for GW<n>` and push.
 6. Reply in under 120 words, because it arrives as a phone notification: **transfer, captain and vice, start or bench
    changes, chip, and what could still change before the deadline (UK time)**, for 633619, plus the panel's sharpest disagreement, then one line for 258412.
 

@@ -85,3 +85,13 @@ evidence.
 - **Backtest GW8–16, both changes:** error 1.56 → 1.55, correlation 0.459 → 0.463, average points of the
   model's top projections 4.90 → 5.35, best XI 480 → 489 points (your actual XIs: 474).
 - **Known gap:** odds and press conferences aren't in the backtest, so it understates both.
+
+### Panel replay, GW3–16 (no model change)
+- **Test:** `panel_backtest.py` replays a fixed stand-in for each panel member, using pre-deadline data and pre-match odds.
+  Transfers are judged over 3 gameweeks (12 per team, two teams); buying rules on all players in 9 position and price bands.
+- **Held up:** projections beat the average regular (12.4 v 11.0 points over 3 gameweeks), and limiting buys to regulars beat
+  buying anyone fit (+0.45, standard error 0.20).
+- **Not proven:** odds-only team strength did best (13.2), but xG only (12.8) also beat the 50/50 blend (12.4), and a blend
+  losing to both its halves looks like noise. `MARKET_WEIGHT` stays at 0.5. Check again after GW25.
+- **Limits:** the 3-week windows overlap, so true uncertainty is wider than the standard errors. Some settings
+  were tuned on these same weeks, which flatters the projections. News and judgement can't be replayed.

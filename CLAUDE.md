@@ -47,6 +47,7 @@ report each opinion in a line, then the chair's decision. Skip it for quick fact
 - `server.py` loads data → `fpl_engine.py` projects and advises → `build_site.py` publishes to GitHub Pages on every push
   to `main`, daily, and before deadlines. `static/index.html` is the whole front end.
 - `core_insights.py` match data, `market.py` odds, `schedule.py` all competitions, `history.py` past meetings,
-  `collect_news.py` news (runs on GitHub, saves to branch `news-data`), `audit.py` and `backtest.py` accuracy.
+  `collect_news.py` news (runs on GitHub, saves to branch `news-data`), `audit.py`, `backtest.py` and
+  `panel_backtest.py` accuracy.
 - Model settings change only with evidence logged in `MODEL_CHANGELOG.md`. Test: `python3 backtest.py --from 8`.
 - Scheduled briefing: follow `BRIEFING.md`.
