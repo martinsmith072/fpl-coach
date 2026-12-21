@@ -6,6 +6,7 @@ Run:  python3 server.py      then open http://127.0.0.1:8765
 from __future__ import annotations
 
 import json
+import math
 import os
 import sys
 import threading
@@ -23,6 +24,7 @@ from signals import build_signals
 import core_insights
 import history as history_mod
 import market as market_mod
+import schedule
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(ROOT, "static")
@@ -193,7 +195,33 @@ def load_team(team_id: int) -> Dict[str, Any]:
     advice = build_advice(bootstrap, fixtures, entry, history, picks, transfers=transfers, notes=notes,
                           recent=recent, core=core, briefing=load_briefing(),
                           pending=load_pending(team_id), results=results, market=mkt)
+    if advice.get("meta"):
+        teams = {t["id"]: t for t in bootstrap["teams"]}
+        gws = advice["meta"]["horizon"]
+        advice["schedule"] = {t["short_name"]: schedule.load(tid, gws, fixtures, teams, core) for tid, t in teams.items()}
+        advice["cup_ties"] = schedule.cup_ties(fixtures, teams, core)
+        advice["odds"] = match_odds(fixtures, teams, mkt, gws[:2])
     return advice
+
+
+def match_odds(fixtures: List[Dict[str, Any]], teams: Dict[int, Dict[str, Any]], mkt: Optional[Dict[str, Any]],
+               gws: List[int]) -> List[Dict[str, Any]]:
+    """Win, clean-sheet and goal expectations per match: published odds, or this season's odds-based ratings."""
+    out = []
+    for f in fixtures:
+        if not mkt or f.get("event") not in gws or f.get("finished"):
+            continue
+        pair = (f["team_h"], f["team_a"])
+        live = (mkt.get("upcoming") or {}).get(pair)
+        goals = live or market_mod.expected_goals(mkt.get("ratings"), *pair)
+        if not goals:
+            continue
+        win = market_mod.outcome_probs(*goals)
+        out.append({"gw": f["event"], "home": teams[pair[0]]["short_name"], "away": teams[pair[1]]["short_name"],
+                    "kickoff": f.get("kickoff_time"), "source": "bookmakers" if live else "estimate",
+                    "goals": [round(g, 2) for g in goals], "win": [round(100 * p) for p in win],
+                    "clean_sheet": [round(100 * math.exp(-goals[1])), round(100 * math.exp(-goals[0]))]})
+    return out
 
 
 def load_signals(team_id: int, refresh: bool) -> Dict[str, Any]:

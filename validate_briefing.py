@@ -50,25 +50,10 @@ def main(path: str) -> int:
         o = t.get("outlook")
         if o is not None and not (isinstance(o, (int, float)) and -2 <= o <= 2):
             problems.append(f"teams[{i}]: outlook must be -2 to 2")
-    roles_needed = ("analyst", "fixture_planner", "risk_manager", "captain_specialist", "template_watcher",
-                    "chaos_agent", "scout", "set_piece_expert", "sentinel", "architect", "model_auditor")
     for tid, panel in (data.get("panel") or {}).items():
         if not str(tid).isdigit():
             problems.append(f"panel: keys must be FPL team IDs, got '{tid}'")
             continue
-        if "roles" in panel:  # full decision engine
-            for role in roles_needed:
-                r = (panel.get("roles") or {}).get(role)
-                if not isinstance(r, dict) or not r.get("recommendation"):
-                    problems.append(f"panel[{tid}].roles.{role}: missing or has no recommendation")
-                    continue
-                c = r.get("confidence")
-                if not (isinstance(c, (int, float)) and 0 <= c <= 100):
-                    problems.append(f"panel[{tid}].roles.{role}: confidence must be 0-100")
-            pipe = panel.get("pipeline") or {}
-            for step in ("model", "news", "objective", "sanity"):
-                if not pipe.get(step):
-                    problems.append(f"panel[{tid}].pipeline: missing '{step}'")
         chair = panel.get("chair") or {}
         for key in ("summary", "verdict", "confidence"):
             if chair.get(key) in (None, ""):

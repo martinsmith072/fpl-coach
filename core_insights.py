@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 import threading
 import time
 import urllib.parse
@@ -22,6 +23,9 @@ RAW = "https://raw.githubusercontent.com/olbauday/FPL-Core-Insights/main/data"
 UA = "FPL-Coach/1.2 (personal use)"
 TTL = 3600.0
 RECENT_MATCHES = 6
+LOOK_AHEAD = 8  # gameweeks of upcoming cup and European games to load
+COMPETITIONS = {"champions-league": "Champions League", "europa-league": "Europa League",
+                "conference-league": "Conference League", "efl-cup": "Carabao Cup", "fa-cup": "FA Cup"}
 _cache: Dict[str, Any] = {}
 EURO_SLUGS = {  # how clubs appear in FPL-Core-Insights match ids
     "ARS": ["arsenal"], "AVL": ["aston-villa"], "BOU": ["afc-bournemouth", "bournemouth"], "BRE": ["brentford"],
@@ -73,6 +77,7 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
     events = bootstrap.get("events") or []
     gws = [e["id"] for e in events if e.get("finished") or e.get("is_current")]
     next_gw = next((e["id"] for e in events if e.get("is_next")), None)
+    ahead = [e["id"] for e in events if next_gw and next_gw <= e["id"] < next_gw + LOOK_AHEAD]
     season = season_folder(bootstrap)
     code_to_id = {t.get("code"): t["id"] for t in bootstrap.get("teams") or []}
     elements = {p["id"]: p for p in bootstrap.get("elements") or []}
@@ -83,7 +88,7 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         results = list(pool.map(one, gws))
-        nxt_matches = _get_csv(f"{season}/By Gameweek/GW{next_gw}/matches.csv") if next_gw else None
+        future = list(pool.map(lambda gw: _get_csv(f"{season}/By Gameweek/GW{gw}/matches.csv"), ahead))
 
     team_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
     player_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
@@ -133,7 +138,8 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
         for sl in EURO_SLUGS.get(t.get("short_name"), []):
             slug_to_id[sl] = t["id"]
     euro: Dict[int, List[str]] = defaultdict(list)
-    for _, matches, _ in results + [(None, nxt_matches, None)]:
+    cups: Dict[int, List[Dict[str, str]]] = defaultdict(list)
+    for matches in [r[1] for r in results] + future:
         for m in matches or []:
             tour = m.get("tournament") or ""
             if tour == "prem" or not tour:
@@ -141,19 +147,25 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
             mid = (m.get("match_id") or "")
             rest = mid.split(f"-{tour}-", 1)[-1]
             home, _, away = rest.partition("-vs-")
-            for side in (home, away):
+            away = re.sub(r"-\d{4}-\d{2}-\d{2}$", "", away)
+            for side, opp in ((home, away), (away, home)):
                 for sl, tid in slug_to_id.items():
-                    if side == sl or side.startswith(sl + "-"):
-                        euro[tid].append(m.get("kickoff_time") or "")
+                    if side == sl:
+                        ko = m.get("kickoff_time") or ""
+                        euro[tid].append(ko)
+                        cups[tid].append({"kickoff": ko, "comp": COMPETITIONS.get(tour, tour), "home": side == home,
+                                          "opp": opp.replace("-", " ").title()})
                         break
     for lst in list(team_matches.values()) + list(player_matches.values()):
         lst.sort(key=lambda x: (x["gw"], x["kickoff"]))
     return {"team_matches": dict(team_matches), "player_matches": dict(player_matches),
             "euro": {k: sorted(set(v)) for k, v in euro.items()},
+            "cups": {k: sorted(v, key=lambda x: x["kickoff"]) for k, v in cups.items()},
             "gameweeks_loaded": loaded, "gameweeks_expected": len(gws), "season": season}
 
 
-def recent_summary(core: Optional[Dict[str, Any]], pid: int, n: int = RECENT_MATCHES) -> Optional[Dict[str, Any]]:
+def recent_summary(core: Optional[Dict[str, Any]], pid: int, n: int = RECENT_MATCHES,
+                   team: Optional[int] = None) -> Optional[Dict[str, Any]]:
     """A player's last n league matches (including ones they missed through selection)."""
     if not core:
         return None
@@ -162,7 +174,12 @@ def recent_summary(core: Optional[Dict[str, Any]], pid: int, n: int = RECENT_MAT
         return None
     last = ms[-n:]
     mins = sum(m["minutes"] for m in last)
+    started = {m["gw"]: int(m["started"]) for m in ms}
+    # Every team game since the player's first appearance; games they missed completely count as 0.
+    team_gws = sorted({m["gw"] for m in (core.get("team_matches") or {}).get(team, []) if m["gw"] >= ms[0]["gw"]})
     return {
+        "apps": [int(m["started"]) for m in ms],
+        "all_games": [started.get(g, 0) for g in team_gws] or [int(m["started"]) for m in ms],
         "games": len(last),
         "starts": sum(1 for m in last if m["started"]),
         "minutes": [int(m["minutes"]) for m in last],

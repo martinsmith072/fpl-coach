@@ -271,6 +271,21 @@ class TeamModel:
 
 # --------------------------------------------------------------------------- player projections
 
+def start_chance(season: float, apps: Sequence[int], all_games: Sequence[int]) -> float:
+    """Chance of starting from season rate and recent starts, latest games counting most.
+
+    `apps` skips games the player missed completely (bans and injuries, which FPL flags cover);
+    `all_games` counts them as non-starts (which catches players who have been dropped). Averaging the two
+    predicted starts best over GW6-16: Brier 0.186 vs 0.210 for the old season/last-6 blend.
+    """
+    def avg(xs: Sequence[int], n: int) -> float:
+        return sum(xs[-n:]) / len(xs[-n:])
+
+    def recent(xs: Sequence[int]) -> float:
+        return 0.2 * avg(xs, 6) + 0.3 * avg(xs, 3) + 0.3 * xs[-1]
+    return _clip(0.2 * season + 0.5 * recent(apps) + 0.5 * recent(all_games), 0.0, 1.0)
+
+
 class PlayerRates:
     __slots__ = (
         "pos", "start_rate", "sub_rate", "mps", "xg90", "xa90", "bonus90", "saves90",
@@ -321,7 +336,7 @@ class PlayerRates:
             self.xg90 = 0.6 * self.xg90 + 0.4 * rec_xg
             self.xa90 = 0.6 * self.xa90 + 0.4 * rec_xa
             if rs.get("games", 0) >= 3:
-                self.start_rate = 0.5 * self.start_rate + 0.5 * rs["starts"] / rs["games"]
+                self.start_rate = start_chance(self.start_rate, rs["apps"], rs["all_games"])
                 self.sub_rate = min(1 - self.start_rate, 0.3) if mins > 0 else 0.0
             if self.pos in DEFCON_THRESHOLD and rs.get("defcon"):
                 hits = sum(1 for d in rs["defcon"] if d >= DEFCON_THRESHOLD[self.pos])
@@ -404,7 +419,7 @@ class Projector:
 
     def _project(self, p: Dict[str, Any]) -> List[float]:
         team = p["team"]
-        rs = core_insights.recent_summary(self.core, p["id"])
+        rs = core_insights.recent_summary(self.core, p["id"], team=team)
         r = PlayerRates(p, self.fx.games_played[team], rs)
         # Signal 1: recent minutes. Weight the last few matches equally with the whole season,
         # so a player who has been dropped or rotated is caught quickly. (Match data already covers this.)
@@ -478,7 +493,7 @@ DERBY_DAMPING = 0.67   # derbies are tighter: the favourite's edge is cut by a t
 MARKET_WEIGHT = 0.5   # bookmaker-implied team strength and odds, blended with the model (backtest GW6-13)
 CAPTAIN_MARGIN = 1.0   # captain: within this of the top projection, prefer the likelier return (audit GW3-14)
 MIDWEEK_REST_DAYS = 3.5  # a midweek game this close before means tired legs and rotation
-MIDWEEK_START_MULT = 0.9
+MIDWEEK_START_MULT = 0.97  # regulars start about as often after a midweek game (88% vs 86%, GW6-16)
 MIDWEEK_FORM_MULT = 0.97
 SCOUT_STEP = 0.0       # scout outlooks are logged as gut calls, not applied (GW12: 1 of 5 team outlooks right; see MODEL_CHANGELOG)
 

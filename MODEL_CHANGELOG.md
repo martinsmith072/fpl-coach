@@ -7,6 +7,7 @@ evidence.
 ## Frozen settings (in `fpl_engine.py`)
 | Setting | Value | What it does |
 |---|---|---|
+| `start_chance()` | 20% season, 80% recent | Chance of starting: last 6, last 3 and latest game, with and without missed games |
 | `HORIZON` / `TRANSFER_HORIZON` | 6 / 5 GWs | How far projections and transfer judgements look |
 | `WEIGHTS` | 1.0 → 0.66 | Later gameweeks count less |
 | `HIT_COST` / `HIT_MARGIN` | 4 / 2.0 | A −4 must gain about 6 to be recommended |
@@ -19,8 +20,8 @@ evidence.
 | `DERBY_DAMPING` | 0.67 | Derbies soften the favourite's edge |
 | `MARKET_WEIGHT` | 0.5 | Bookmaker-implied team strength (and next-round odds) blended with the model |
 | `CAPTAIN_MARGIN` | 1.0 pt | Within this of the top projection, captain the likeliest to return |
-| `MIDWEEK_REST_DAYS` / multipliers | 3.5 days / 0.9 starts, 0.97 form | Midweek fatigue |
-| `SCOUT_STEP` | 6% per step | Scout outlook (−2..+2) on this gameweek's projection |
+| `MIDWEEK_REST_DAYS` / multipliers | 3.5 days / 0.97 starts, 0.97 form | Midweek fatigue |
+| `SCOUT_STEP` | 0 (logged only) | Scout outlook (−2..+2) on this gameweek's projection |
 | `BRIEFING_WEIGHT` | high 0.9 / medium 0.6 / low 0.3 | How much a team-news start chance overrides the model |
 | Doubtful (50%+) recovery | back the following GW | Short-term knocks |
 | Momentum | ±4% max | Transfer momentum nudge |
@@ -70,3 +71,17 @@ evidence.
 - **Test 2 (GW6–13, 80 matches, market ratings fitted only on earlier matches):** Brier by market weight
   0 → 0.613, 0.3 → 0.608, **0.5 → 0.608**, 0.7 → 0.610, 1.0 → 0.617; closing odds 0.602.
 - **Setting:** new `MARKET_WEIGHT` = 0.5 (team ratings, and published odds for upcoming fixtures).
+
+### After GW16: chance of starting reacts faster; midweek games matter less
+- **Start chance, evidence (3,900 player-games, GW6–16):** the old blend (half season, half last six appearances)
+  had a Brier error of 0.210. It never saw games a player missed completely, and was slow to notice someone
+  losing his place (Schade was still at 50% after three straight bench games). Weighting the latest games more, and
+  averaging with and without missed games, gives **0.186**, better in both halves of the season (0.206 → 0.179 and
+  0.214 → 0.191). Among players who featured: 0.157 → 0.145.
+- **Tried and rejected:** ignoring ban and injury spells altogether (error went up, 0.172 → 0.174).
+- **Midweek:** `MIDWEEK_START_MULT` 0.9 → **0.97**. Players who had started the last three started 88% of games
+  after a midweek cup or European tie on short rest (n=316) and 86% after a full week (n=798). After a midweek
+  *league* game it was 83% (n=189, one round only), so rest is now shown in the app rather than modelled.
+- **Backtest GW8–16, both changes:** error 1.56 → 1.55, correlation 0.459 → 0.463, average points of the
+  model's top projections 4.90 → 5.35, best XI 480 → 489 points (your actual XIs: 474).
+- **Known gap:** odds and press conferences aren't in the backtest, so it understates both.

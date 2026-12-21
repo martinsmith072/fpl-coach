@@ -10,7 +10,7 @@ This repo builds and publishes the dashboard with GitHub Actions and GitHub Page
 2. List the team IDs to follow in **`teams.json`**, e.g. `[633619, 258412]`. In the dashboard, **⚙ Settings → Edit teams on GitHub** opens this file. Switch between teams with the toggle at the top.
 3. **Actions → Update FPL Coach → Run workflow.** When it finishes, your dashboard is at `https://<your-username>.github.io/<repo-name>/`.
 
-It refreshes automatically every morning, on Friday evening after the press conferences, and on Saturday morning. To refresh now, use the **Refresh signals + advice** button on the Signals tab, which opens the *Run workflow* page.
+It refreshes automatically every morning, on Friday evening after the press conferences, and on Saturday morning. To refresh now, use the **Refresh signals + advice** button under More → News, which opens the *Run workflow* page.
 
 ## Run it locally instead
 
@@ -27,23 +27,25 @@ Open http://127.0.0.1:8765 and enter your team ID. That's the number in your FPL
 
 | Tab | What you get |
 |---|---|
-| This week | A game plan for the gameweek: transfers, captain, lineup changes, chips and injury checks |
-| My team | Best XI and formation, bench order, captain and vice, and your squad's next 6 fixtures |
-| Transfers | Roll or transfer; best single and double moves (including −4 hits); sell watchlist; who to buy (affordable, best overall, differentials) |
-| Signals | **Refresh signals** button: availability changes since your last check, minutes trends, FPL injury news, headlines mentioning your players, most bought and sold |
-| Chips | When to play Wildcard, Free Hit, Bench Boost and Triple Captain, with week-by-week value and window deadlines |
-| Fixtures | Difficulty ticker for all 20 teams, sortable by attack or clean-sheet potential, with blanks and doubles shown |
-| Players | Searchable projections for about 260 players |
-| History | Your points against the average, bench points wasted, hits taken, rank |
+| This week | What to do: transfer, captain, line-up and chip, plus match odds and a rest and rotation watch |
+| My team | Best XI, bench order and your squad's next 6 fixtures |
+| Transfers | Best single and double moves, who to buy and sell, a What if tool, and all player projections |
+| Fixtures | Difficulty for all 20 teams, and upcoming cup and European games |
+| More | News, chip timing, and your history with the model's accuracy |
+
+From the command line, `python3 coach.py --news` prints all of it in one report, and `python3 coach.py --log` scores past decisions.
 
 ### Weekly routine
 1. **After the gameweek ends:** open the app and check *This week* and *Transfers*.
-2. **Friday, after the press conferences:** go to *Signals* and press **Refresh signals + advice**. The FPL injury flags update after the pressers, and the projections are re-run with the new news.
+2. **Friday, after the press conferences:** go to *More → News* and press **Refresh signals + advice**. The FPL injury flags update after the pressers, and the projections are re-run with the new news.
 3. **Before the deadline:** refresh once more and set your captain.
 
 ## Data sources
 - **Official FPL API**: players, prices, fixtures, your team, injury flags.
 - **[FPL-Core-Insights](https://github.com/olbauday/FPL-Core-Insights)** by olbauday: match-by-match xG for every team and recent per-player xG, xA, shots, starts and defensive actions (updated twice daily). Used for fixture difficulty and recent underlying form.
+
+- **football-data.co.uk**: bookmaker odds for every match this season and the next round.
+- **News** (collected on GitHub): Google News searches (players, clubs, press conferences, FPL and fan sites), BBC and Guardian.
 
 ## How the projections work
 Expected points (xPts) for each player and fixture are built from:

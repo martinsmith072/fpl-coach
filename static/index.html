@@ -184,6 +184,7 @@ details.persona summary{list-style:none;cursor:pointer}details.persona summary::
 .verdict{margin-top:12px;border-radius:14px;padding:12px;border:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--panel))}
 .hide{display:none!important}
 @media (max-width:560px){.stat .spark{display:none}.pc{width:74px;padding:6px 3px}.pc .n{font-size:11px}.pc .o{font-size:10px}.stat .v{font-size:22px}header{padding:12px 16px}nav{padding:8px 12px}.card{padding:14px}}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -204,7 +205,10 @@ details.persona summary{list-style:none;cursor:pointer}details.persona summary::
 </div></main>
 
 <script>
-const TABS=[["overview","This week"],["team","My team"],["transfers","Transfers"],["whatif","What if"],["signals","Signals"],["chips","Chips"],["fixtures","Fixtures"],["players","Players"],["history","History"]];
+const TABS=[["overview","This week"],["team","My team"],["transfers","Transfers"],["fixtures","Fixtures"],["signals","More"]];
+const SUBTABS={transfers:[["transfers","Suggestions"],["whatif","What if"],["players","All players"]],signals:[["signals","News"],["chips","Chips"],["history","History"]]};
+const groupOf=t=>Object.keys(SUBTABS).find(g=>SUBTABS[g].some(([k])=>k===t))||t;
+function subnav(){const s=SUBTABS[groupOf(tab)];return s?`<div class="subnav">${s.map(([k,l])=>`<button class="${k===tab?"":"ghost"}" data-sub="${k}">${l}</button>`).join("")}</div>`:""}
 let TEAMS=[],REPO="",CUR=null,STATIC=null,D=null,S=null,tab="overview",sortKey="xpts_h",sortDir=-1,posFilter="ALL",maxPrice="",search="";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -216,7 +220,7 @@ function theme(){const t=store.get("theme");if(t)document.documentElement.datase
 theme();
 $("#theme").onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");const n=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=n;store.set("theme",n)};
 
-function navs(){ $("#tabs").innerHTML=TABS.map(([k,l])=>`<button class="${k===tab?"on":""}" data-t="${k}">${l}</button>`).join("");
+function navs(){ $("#tabs").innerHTML=TABS.map(([k,l])=>`<button class="${k===groupOf(tab)?"on":""}" data-t="${k}">${l}</button>`).join("");
   $("#tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;store.set("tab",tab);navs();render()}); }
 
 function rememberTeam(){let ids=[];try{ids=JSON.parse(store.get("recent")||"[]")}catch(e){}
@@ -245,7 +249,8 @@ function render(){
   if(!D)return;
   const m=D.meta;
   const views={overview,team,transfers,whatif,signals,chips,fixtures,players,history};
-  $("#app").innerHTML=(views[tab]||overview)();
+  $("#app").innerHTML=subnav()+(views[tab]||overview)();
+  document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{tab=b.dataset.sub;store.set("tab",tab);navs();render()});
   bind();
 }
 
@@ -254,6 +259,7 @@ setInterval(()=>{const el=document.getElementById("countdown");if(el&&D&&D.meta.
 const KIT={ARS:"#EF0107",AVL:"#95BFE5",BOU:"#DA291C",BRE:"#E30613",BHA:"#0057B8",BUR:"#8B2252",CHE:"#2A63C7",CRY:"#1B458F",EVE:"#2155C8",FUL:"#E8E8E8",LEE:"#FFCD00",LIV:"#C8102E",MCI:"#6CABDD",MUN:"#DA291C",NEW:"#BBBBBB",NFO:"#DD0000",SUN:"#EB172B",TOT:"#F2F2F2",WHU:"#9B2743",WOL:"#FDB913",COV:"#87CEEB",HUL:"#F5A12D",IPS:"#3A64A3",LEI:"#2C5BC4",SOU:"#D71920",NOR:"#FFF200",WAT:"#FBEE23",SHU:"#EE2737",MID:"#E21B1B",BLA:"#0057B8",DER:"#DDDDDD",STK:"#E03A3E",QPR:"#1D5BA4",WBA:"#2F4F9F",SHW:"#3A64A3",BRI:"#E21B1B"};
 function kit(t){return KIT[t]||`hsl(${[...String(t)].reduce((a,c)=>a+c.charCodeAt(0)*37,0)%360},70%,55%)`}
 function head(){
+  if(tab!=="overview")return "";  // the summary row only needs to appear once
   const m=D.meta,g=D.manager;
   const hrs=m.deadline?(new Date(m.deadline)-Date.now())/36e5:null;let dl="–";
   if(m.deadline){const hr=(new Date(m.deadline)-Date.now())/36e5;dl=cd(hr)}
@@ -278,13 +284,34 @@ function actItem(a){
 function overview(){
   const caps=D.captaincy.map((p,i)=>`<tr><td>${i+1}. <b>${esc(p.name)}</b> <span class="muted small">${esc(p.team)}</span></td><td class="small">${esc(fxNext(p))}</td><td class="num"><b>${fmt(p.xpts_next)}</b></td><td class="num">${fmt(p.selected)}%</td><td class="small muted">${esc(p.eo_note)}</td></tr>`).join("");
   const chips=D.chips.filter(c=>!["used","expired"].includes(c.status)).map(c=>`<div class="sig"><span class="pill ${c.status}">${esc(c.label)}</span>${c.rec_label?` <b class="small">Best: ${esc(c.rec_label)}</b>`:""} <span class="small">${esc(c.verdict)}</span></div>`).join("");
-  return head()+panelCard()+briefCard(false)+`<div class="grid g2">
-  <div class="card"><h2>Your GW${D.meta.next_gw} game plan</h2><ul class="acts">${D.actions.map(actItem).join("")}</ul>
-   <div class="note">${D.meta.notes.map(esc).join("<br>")}</div></div>
+  const L=D.lineup,nm=i=>esc(byId(i).name);
+  return head()+`<div class="card" style="margin-bottom:14px"><h2>Do this for GW${D.meta.next_gw}</h2><ul class="acts">${D.actions.filter(a=>!a.startsWith("Lineup")).map(actItem).join("")}</ul>
+   <p class="small" style="margin:10px 0 0"><b>Start (${esc(L.formation)}):</b> ${L.xi.map(nm).join(", ")}<br><b>Bench, in order:</b> ${L.bench.map(nm).join(", ")}<br><b>Captain:</b> ${nm(L.captain)} · <b>Vice:</b> ${nm(L.vice)}</p></div>
+  ${briefCard(false)}<div class="grid g2">
   <div class="card"><h2>Captaincy shortlist</h2><div class="scroll"><table><tr><th>Player</th><th>Fixture</th><th class="num">xPts</th><th class="num">Owned</th><th></th></tr>${caps}</table></div>
    <h3>Chips</h3>${chips||'<div class="muted small">No chips left in this window.</div>'}</div>
-  </div>`;
+  ${oddsCard()}
+  ${busyCard()}
+  </div>${panelCard()?`<details style="margin-top:14px"><summary><b>How this was decided</b></summary><div style="margin-top:10px">${panelCard()}</div></details>`:""}
+  <div class="note">${D.meta.notes.map(esc).join("<br>")}</div>`;
 }
+function oddsCard(){
+  const O=(D.odds||[]).filter(o=>o.gw===D.meta.next_gw);if(!O.length)return "";
+  const mine=new Set(D.squad.map(p=>p.team));const t=x=>`<span class="${mine.has(x)?"mine":""}">${esc(x)}</span>`;
+  const live=O.some(o=>o.source==="bookmakers");
+  return `<div class="card"><h2>Match odds</h2><div class="scroll"><table><tr><th>Match</th><th class="num">Win %</th><th class="num">Goals</th><th class="num">Clean sheet %</th></tr>
+   ${O.map(o=>`<tr><td>${t(o.home)} v ${t(o.away)}</td><td class="num">${o.win[0]} · ${o.win[1]} · ${o.win[2]}</td><td class="num">${fmt(o.goals[0])} – ${fmt(o.goals[1])}</td><td class="num">${o.clean_sheet[0]} · ${o.clean_sheet[1]}</td></tr>`).join("")}</table></div>
+   <div class="note">Home · draw · away. ${live?"From this round's bookmaker prices.":"This round's prices aren't out yet, so these are estimated from bookmakers' odds so far this season."} Your clubs are in bold.</div></div>`}
+const DT=(s,o)=>new Date(s).toLocaleString("en-GB",o||{weekday:"short",day:"numeric",month:"short"});
+function busyCard(){
+  const S=D.schedule||{};const mine=[...new Set(D.squad.map(p=>p.team))].sort();
+  const rows=mine.map(t=>{const f=(S[t]||[]).slice(0,4).filter(r=>r.flags.length);return f.length?`<tr><td class="mine">${esc(t)}</td><td class="small">${Object.entries(f.reduce((m,r)=>{const k=r.flags.join(", ");(m[k]=m[k]||[]).push("GW"+r.gw);return m},{})).map(([k,g])=>`<b>${g.join(", ")}</b> ${esc(k)}`).join("<br>")}</td></tr>`:""}).join("");
+  return `<div class="card"><h2>Rest and rotation watch</h2>${rows?`<div class="scroll"><table>${rows}</table></div>`:'<p class="small muted">No short turnarounds or big midweek games for your clubs in the next 4 gameweeks.</p>'}
+   <div class="note">Short rest alone hasn't cost regulars many starts this season, so check what the manager says before acting on it.</div></div>`}
+function cupsCard(){
+  const C=(D.cup_ties||[]).slice(0,40);if(!C.length)return "";const mine=new Set(D.squad.map(p=>p.team));
+  return `<div class="card" style="margin-top:14px"><h2>Cup and European games</h2><div class="scroll"><table><tr><th>Date</th><th>Club</th><th>Opponent</th><th>Competition</th></tr>
+   ${C.map(c=>`<tr><td>${c.tbc?"Week of "+DT(c.kickoff,{day:"numeric",month:"short"}):DT(c.kickoff)}</td><td class="${mine.has(c.team)?"mine":""}">${esc(c.team)}</td><td>${esc(c.opp)}${c.home?"":" (a)"}</td><td>${esc(c.comp)}</td></tr>`).join("")}</table></div></div>`}
 
 function card(p){const x=p.xpts_next,hc=x>=6?"h3":x>=4.5?"h2":x<1?"h0":"";return `<div class="pc" style="--kit:${kit(p.team)}">${p.is_captain?'<span class="badge">C</span>':p.is_vice?'<span class="badge v">V</span>':""}${flag(p)}
  <div class="n" title="${esc(p.full_name)}">${esc(p.name)}</div><div class="o">${esc(fxNext(p))}</div><div class="x ${hc}">${fmt(p.xpts_next)}</div></div>`}
@@ -373,7 +400,7 @@ function fixtures(){
   <div style="margin-bottom:8px" class="small">Sort: <select id="fxsort"><option value="avg_fdr"${s==="avg_fdr"?" selected":""}>Easiest (FPL difficulty)</option><option value="attack"${s==="attack"?" selected":""}>Best for attackers</option><option value="cs"${s==="cs"?" selected":""}>Best for clean sheets</option></select></div>
   <div class="scroll"><table><tr><th>Team</th>${F.gws.map(g=>`<th>GW${g}</th>`).join("")}<th class="num">Avg</th><th class="num">Atk</th><th class="num">CS</th></tr>
   ${teams.map(t=>`<tr><td class="${mine.has(t.id)?"mine":""}">${esc(t.short)}${mine.has(t.id)?'<span class="tag">yours</span>':""}</td>${t.cells.map(c=>`<td>${fx([c])}</td>`).join("")}<td class="num">${fmt(t.avg_fdr,2)}</td><td class="num">${fmt(t.attack)}</td><td class="num">${fmt(t.cs)}</td></tr>`).join("")}</table></div>
-  <div class="note">Colours are FPL's official difficulty (green = easy, red = hard). “Atk” is expected attacking returns versus average; “CS” is expected clean sheets. Both are summed over the window, so double gameweeks count twice. A dashed cell is a blank.</div></div>`;
+  <div class="note">Colours are FPL's official difficulty (green = easy, red = hard). “Atk” is expected attacking returns versus average; “CS” is expected clean sheets. Both are summed over the window, so double gameweeks count twice. A dashed cell is a blank.</div></div>`+cupsCard();
 }
 
 /* ---------- What if: try transfers and injuries, see the projected effect ---------- */

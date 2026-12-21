@@ -13,6 +13,7 @@ Without --force it only collects when the next FPL deadline is within NEWS_WINDO
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import re
@@ -30,15 +31,38 @@ from build_site import team_ids
 
 UA = "Mozilla/5.0 (compatible; FPL-Coach/1.3; personal use)"
 NEWS_WINDOW_HOURS = 36
-MAX_PER_QUERY = 8
-FEEDS = [
-    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml"),
-    ("The Guardian", "https://www.theguardian.com/football/premierleague/rss"),
+MAX_PER_QUERY = 6
+SNIPPET = 400
+FEEDS = [  # (source, kind, public RSS or Atom feed). A feed that fails is skipped and listed under "feeds".
+    ("BBC Sport", "press", "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml"),
+    ("The Guardian", "press", "https://www.theguardian.com/football/premierleague/rss"),
+]
+TOPICS = [  # league-wide searches, for what individual player searches miss
+    ("predicted line-ups", '"predicted lineups" OR "predicted line-ups" Premier League'),
+    ("press conferences", 'Premier League "press conference" injury update manager'),
+    ("rotation", 'Premier League rotation OR rested OR "minutes" festive fixtures manager'),
+    ("FPL views", 'FPL gameweek tips captain transfers'),
+    ("fan views", 'site:thisisanfield.com OR site:themag.co.uk OR site:wearebrighton.com OR site:arseblog.com'),
 ]
 CLUB_SEARCH = {  # how clubs are usually written in headlines
     "Man Utd": "Manchester United", "Man City": "Manchester City", "Spurs": "Tottenham",
     "Nott'm Forest": "Nottingham Forest", "Wolves": "Wolves",
 }
+
+
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def _fetch_atom(root: ET.Element, source: str) -> List[Dict[str, Any]]:
+    out = []
+    for it in root.iter(f"{ATOM}entry"):
+        link = it.find(f"{ATOM}link")
+        text = html.unescape(it.findtext(f"{ATOM}content") or it.findtext(f"{ATOM}summary") or "")
+        out.append({"title": (it.findtext(f"{ATOM}title") or "").strip(), "source": source,
+                    "link": link.get("href", "") if link is not None else "",
+                    "published": it.findtext(f"{ATOM}published") or it.findtext(f"{ATOM}updated"),
+                    "snippet": " ".join(re.sub(r"<[^>]+>", " ", text).split())[:SNIPPET]})
+    return out
 
 
 def _fetch_rss(url: str, source: Optional[str] = None, timeout: float = 15.0) -> List[Dict[str, Any]]:
@@ -48,6 +72,8 @@ def _fetch_rss(url: str, source: Optional[str] = None, timeout: float = 15.0) ->
             root = ET.fromstring(resp.read())
     except Exception:
         return []
+    if root.tag == f"{ATOM}feed":
+        return _fetch_atom(root, source or "")
     out = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -61,7 +87,7 @@ def _fetch_rss(url: str, source: Optional[str] = None, timeout: float = 15.0) ->
             when = None
         desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
         out.append({"title": title, "source": src, "link": (it.findtext("link") or "").strip(),
-                    "published": when, "snippet": " ".join(desc.split())[:280]})
+                    "published": when, "snippet": " ".join(html.unescape(desc).split())[:SNIPPET]})
     return out
 
 
@@ -128,9 +154,10 @@ def main() -> int:
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(lambda j: (j, google_news(j[2])), jobs))
-    general = []
-    for name, url in FEEDS:
-        general += _fetch_rss(url, name)[:25]
+        feed_items = list(pool.map(lambda f: [dict(h, kind=f[1]) for h in _fetch_rss(f[2], f[0])[:25]], FEEDS))
+        topic_items = list(pool.map(lambda t: google_news(t[1], days=3), TOPICS))
+    general = [h for items in feed_items for h in items]
+    feeds = {f[0]: len(items) for f, items in zip(FEEDS, feed_items)}
 
     out_players, out_clubs = {}, {}
     total = 0
@@ -147,14 +174,19 @@ def main() -> int:
         else:
             out_clubs[teams[key]["short_name"]] = {"name": teams[key]["name"], "headlines": items}
 
+    if not total and not general:
+        print("Nothing could be fetched; keeping the previous news file.", file=sys.stderr)
+        return 1
     payload = {
         "collected_at": datetime.now(timezone.utc).isoformat(),
         "gameweek": nxt["id"], "deadline": nxt["deadline_time"], "teams": managers,
         "players": out_players, "clubs": out_clubs, "general": general,
+        "topics": {t[0]: items for t, items in zip(TOPICS, topic_items)}, "feeds": feeds,
         "counts": {"players": len(out_players), "clubs": len(out_clubs), "headlines": total + len(general)},
     }
     with open(args.out, "w", encoding="utf-8") as fh:
         json.dump(payload, fh, ensure_ascii=False, indent=1)
+    print("Feeds: " + ", ".join(f"{k} {v or 'FAILED'}" for k, v in feeds.items()))
     print(f"Collected {payload['counts']['headlines']} headlines for {len(out_players)} players and {len(out_clubs)} clubs "
           f"(GW{nxt['id']}, deadline in {hours:.0f}h) -> {args.out}")
     return 0

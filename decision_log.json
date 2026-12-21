@@ -1,0 +1,16 @@
+{
+ "_help": "Real choices, scored by `python3 coach.py --log`. by: coach (my advice, followed), owner (their own call against my advice), odds. weeks: how many gameweeks to judge it over.",
+ "decisions": [
+  {"gw": 14, "type": "transfer", "by": "coach", "chose": "Gibbs-White", "over": "Palmer", "weeks": 5, "why": "chances created"},
+  {"gw": 14, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Hill", "why": "likelier return"},
+  {"gw": 14, "type": "lineup", "by": "coach", "chose": "Vuskovic", "over": "Kayode"},
+  {"gw": 14, "type": "lineup", "by": "coach", "chose": "Rayan", "over": "Kayode", "why": "home fixture"},
+  {"gw": 15, "type": "transfer", "by": "coach", "chose": "Barnes", "over": "Rogers", "weeks": 5, "why": "minutes, discipline doubt"},
+  {"gw": 15, "type": "lineup", "by": "odds", "chose": "Raya", "over": "Trafford", "why": "clean-sheet odds"},
+  {"gw": 15, "type": "lineup", "by": "owner", "chose": "Schade", "over": "Hill"},
+  {"gw": 15, "type": "hold", "by": "coach", "chose": "N.Jackson", "over": "Thiago", "why": "kept for fixture"},
+  {"gw": 15, "type": "lineup", "by": "coach", "chose": "Kayode", "over": "Rayan"},
+  {"gw": 16, "type": "transfer", "by": "owner", "chose": "Muharemović", "over": "Diop", "weeks": 5, "why": "for the Bench Boost"},
+  {"gw": 16, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Hill", "why": "rested midweek"}
+ ]
+}
