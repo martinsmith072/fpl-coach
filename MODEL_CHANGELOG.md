@@ -95,3 +95,15 @@ evidence.
   losing to both its halves looks like noise. `MARKET_WEIGHT` stays at 0.5. Check again after GW25.
 - **Limits:** the 3-week windows overlap, so true uncertainty is wider than the standard errors. Some settings
   were tuned on these same weeks, which flatters the projections. News and judgement can't be replayed.
+
+### Extra match stats tested, GW8–16 (no model change)
+- **Question:** do other columns in FPL-Core-Insights improve on the current projection? Each was added to the projection in a
+  small regression trained only on earlier gameweeks, using rates per 90 over a player's last six games.
+- **Midfielders and forwards, next gameweek (1,069 rows), change in squared error (minus is better):** chances created
+  **−0.5%** (standard error 0.3, better in 7 of 9 weeks); box touches +0.4%; xG on target +0.1%; random numbers +0.1%.
+  Over 3 gameweeks: chances created −0.6% (better in 5 of 5, overlapping windows); box touches +0.4%; xG on target +0.6%.
+- **Defenders:** nothing helped by more than its margin of error.
+- **Big chances missed:** the column is blank for every player this season, so it can't be tested.
+- **Decision:** none added. Chances created is the only candidate: a small gain, one of many comparisons, and no reliable
+  improvement in the top 15 picks (+0.13 points, standard error 0.16). Test it again after GW25.
+- **StatsBomb open data:** no current Premier League season (only 2003/04 and 2015/16), so not usable.
