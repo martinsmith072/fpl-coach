@@ -11,6 +11,11 @@
   {"gw": 15, "type": "hold", "by": "coach", "chose": "N.Jackson", "over": "Thiago", "why": "kept for fixture"},
   {"gw": 15, "type": "lineup", "by": "coach", "chose": "Kayode", "over": "Rayan"},
   {"gw": 16, "type": "transfer", "by": "owner", "chose": "Muharemović", "over": "Diop", "weeks": 5, "why": "for the Bench Boost"},
-  {"gw": 16, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Hill", "why": "rested midweek"}
+  {"gw": 16, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Hill", "why": "rested midweek"},
+  {"gw": 17, "type": "transfer", "by": "bookie", "chose": "Wirtz", "over": "Rayan", "weeks": 3},
+  {"gw": 17, "type": "transfer", "by": "scout", "chose": "Ødegaard", "over": "Schade", "weeks": 3},
+  {"gw": 17, "type": "transfer", "by": "analyst", "chose": "Wirtz", "over": "Rayan", "weeks": 3},
+  {"gw": 17, "type": "transfer", "by": "planner", "chose": "Wirtz", "over": "Rayan", "weeks": 3},
+  {"gw": 17, "type": "transfer", "by": "contrarian", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 3}
  ]
 }
