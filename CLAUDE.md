@@ -20,6 +20,8 @@ Public repo: never write names, employers, family details, emails or league name
 - A projected transfer gain is worth about a **third** of its face value, and needs a football reason. No hit on
   projections alone.
 - **When it's close, take the more reliable player**: starts every week, on penalties. Captain a likely scorer, not a defender.
+- **Challenge the plan before giving it.** Settle every line under CLOSE CALLS in the report, say which picks are coin-flips,
+  and give the best argument against the main move without being asked.
 - **Commit.** Change a call only for new information, not because the same numbers were re-framed.
 - Say when a call is a coin-flip, and when an owner's preference costs little, back it.
 - Watch three or more starters from one club in a doubtful fixture.

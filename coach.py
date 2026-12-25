@@ -37,6 +37,28 @@ def line(p: Dict[str, Any]) -> str:
             f" {('[' + sp + '] ') if sp else ''}{fixtures(p)}{' ' + p['price_trend'] if p['price_trend'] else ''}{news}")
 
 
+def close_calls(d: Dict[str, Any], by_id: Dict[int, Any]) -> None:
+    """Bench players within half a point of a starter in the same position, with what the odds say about each."""
+    odds = {}
+    for o in d["odds"]:
+        if o["gw"] == d["meta"]["next_gw"]:
+            odds[o["home"]] = (o["goals"][0], o["clean_sheet"][0])
+            odds[o["away"]] = (o["goals"][1], o["clean_sheet"][1])
+    rows = []
+    for b in (by_id[i] for i in d["lineup"]["bench"]):
+        for s in (by_id[i] for i in d["lineup"]["xi"]):
+            gap = s["xpts_next"] - b["xpts_next"]
+            if s["pos"] != b["pos"] or gap > 0.5 or s["team"] not in odds or b["team"] not in odds:
+                continue
+            k = 1 if s["pos"] in ("GKP", "DEF") else 0
+            so, bo = odds[s["team"]][k], odds[b["team"]][k]
+            unit = "% clean sheet" if k else " team goals"
+            rows.append(f"  {s['name']} over {b['name']} by {gap:.1f}: odds {so}{unit} v {bo}{unit}"
+                        + ("  <- ODDS DISAGREE: explain or switch" if bo > so else ""))
+    if rows:
+        print("\nCLOSE CALLS\n" + "\n".join(rows))
+
+
 def news_file() -> Dict[str, Any]:
     subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", "news-data"], cwd=ROOT, check=False)
     r = subprocess.run(["git", "show", "FETCH_HEAD:news/latest.json"], cwd=ROOT, capture_output=True, text=True, check=False)
@@ -133,6 +155,7 @@ def main() -> int:
         L = d["lineup"]
         print(f"\nBEST XI ({L['formation']}, {L['xpts']:.1f} with captain): " + ", ".join(by_id[i]["name"] for i in L["xi"]))
         print("Bench:", ", ".join(by_id[i]["name"] for i in L["bench"]), "| C", by_id[L["captain"]]["name"], "| V", by_id[L["vice"]]["name"])
+        close_calls(d, by_id)
         print("\nSQUAD")
         for p in sorted(d["squad"], key=lambda p: -p["xpts_next"]):
             print(line(p))
