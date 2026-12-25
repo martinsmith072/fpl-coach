@@ -16,6 +16,9 @@
   {"gw": 17, "type": "transfer", "by": "scout", "chose": "Ødegaard", "over": "Schade", "weeks": 3},
   {"gw": 17, "type": "transfer", "by": "analyst", "chose": "Wirtz", "over": "Rayan", "weeks": 3},
   {"gw": 17, "type": "transfer", "by": "planner", "chose": "Wirtz", "over": "Rayan", "weeks": 3},
-  {"gw": 17, "type": "transfer", "by": "contrarian", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 3}
+  {"gw": 17, "type": "transfer", "by": "contrarian", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 3},
+  {"gw": 17, "type": "transfer", "by": "coach", "chose": "Wirtz", "over": "Rayan", "weeks": 5, "why": "slight lean over Schade > Ødegaard"},
+  {"gw": 17, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Wirtz", "why": "rest possible, not reported"},
+  {"gw": 17, "type": "lineup", "by": "owner", "chose": "Raya", "over": "Trafford", "why": "easier fixture; coach had Trafford first"}
  ]
 }
