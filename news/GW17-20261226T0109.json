@@ -1,0 +1,2619 @@
+{
+ "collected_at": "2026-12-26T01:09:42.184112+00:00",
+ "gameweek": 17,
+ "deadline": "2026-12-26T11:00:00Z",
+ "teams": [
+  "Str8 outta Brentford",
+  "Let It Bee"
+ ],
+ "players": {
+  "1": {
+   "name": "Raya",
+   "full_name": "David Raya Martín",
+   "team": "ARS",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Opinion: Did Arsenal rush David Raya back from injury too soon?",
+     "source": "Just Arsenal News",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmZycHpfemFSWVRwWUQxWHRkSUN6OWhfMWdrOGJwV1I5aDd0RmFvSmFsOXN1Uk9XMUdMRjdHdXJnODVkM0RZZF9SUzlTVmZIMTlEVXl2RXo3Y0RkSEZRbFNoaFZqbVd4dnppT1NGekt1QlVIY1FGdVQwYkJmZTcyTnA2YXRFa0JNWFZ0UWZoRkpRZXlUcGhzYkVXaFLSAaIBQVVfeXFMTkYwUXR3M1ZfWU5Ka25KYVlCanViLUZPdUVhU0JMYU5yRTFfNEdOZXFUYnhkbkZBNjU0dllvY09tNGlKZnQ2XzRIOENvejk0Y0NnanhkYWJRanBxR3BFNkxRMUptcnVoaFY1TjJzS0htc3Zfb0lPVVl6dXFwREswRThSYlZsOTluWTVkRG1SVDVsWFZrYjhKdTBRNmFySmZaU05R?oc=5",
+     "published": "2026-12-23T19:00:00+00:00",
+     "snippet": "Opinion: Did Arsenal rush David Raya back from injury too soon? Just Arsenal News"
+    },
+    {
+     "title": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTJDNmFwMlJ4T3JOQU9KNS1nSy1XTEZyUVkzbGt5dEVhc3lyakoxRlUwY2t6bi1PYXg5T2lCQURJZGU0Qlp0NGxFdVpOSGJwLWctTXRpYmFzeXdIRVFZVjY0MGhSR08zTF9PX3FyRWkzRUZZV0ZfbW9fakczQXhEZ25ZekpGRW1Uc3FRd2NzQUlCSkxPWmx1cmFaaVRFd2xkajN5X3RnOVcxaU0tR04zdG1hSEhITmpubFlwZ0VGMWU3cEZ1VVBwOTBBU3lqb3ZrV0xVZGNB?oc=5",
+     "published": "2026-12-25T23:56:11+00:00",
+     "snippet": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options Sports Mole"
+    },
+    {
+     "title": "Arsenal stars joined by Chelsea dependable in London team of the year",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRU5laUEtazR0WFhINHNHcEJPSXhnOVN6MTRqX3hJZy12UjQ4RDloUWNfaUV5YUdOa1BUMWJCS0xaYjE4SnZQd0dmRWZvdWd3Zk8yRG1jWTcxZkRmSXpJTXNGVTRPWFRXVnhQY0d6SnlWdUVubTdZUUdJXzB2UkNyZG1XVE56ZkpoNWJzMXRTRG51aTZKYnhyeDkxODVYbzU3NmNaR21tTWxwN0kw?oc=5",
+     "published": "2026-12-25T09:41:44+00:00",
+     "snippet": "Arsenal stars joined by Chelsea dependable in London team of the year London Evening Standard"
+    },
+    {
+     "title": "PREVIEW | Crystal Palace vs Arsenal: team news, lineups, predictions (Premier League 27/12)",
+     "source": "Playmakerstats",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkczendQNEc1LTJ1cWNyZEpjMHlGR19pZ09GdkcxSmhIdnZGRUcwMG1SRUpwX0J2VU1DT3hSLXU5b2g3VXAwN2Nubm5XM2lhV04wZ1pCVGRTbmFKRE1JSnlOOXFlcWdzcm5ncW9ramR2MmZtQy1UR3lMdEdRZVlwcXgxWFVaNTZkZkkyWU0ySktialBKTE02eWZOVEtBdTBOSzRTS3EyVzVCN2N1VGc0VUJLTlY4clZGRUtVVXRTR0xKVFBtYnlV?oc=5",
+     "published": "2026-12-25T19:03:56+00:00",
+     "snippet": "PREVIEW | Crystal Palace vs Arsenal: team news, lineups, predictions (Premier League 27/12) Playmakerstats"
+    },
+    {
+     "title": "Arsenal cautious on Saka return, Mosquera set to stay",
+     "source": "LiveScore",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamxyX0U4NWdKcUl5QzFhdnZmWTR4d1pBcXJiU2lKYTBjQ0FVRmhhRW5wd3haQTNHWUNKT2pTWXdmdGlFRG1TYzhBSjZsWl9LaUdfb2l5MXJRME5UTEZuZDZNQl92d1l2OW45NFVjZkc4NjNpNGJRYXJlWWlCVFhXWThTTEswLW1ma0NqcFRxSmtEME5HNV9ESDllNHpMblpI?oc=5",
+     "published": "2026-12-24T08:39:02+00:00",
+     "snippet": "Arsenal cautious on Saka return, Mosquera set to stay LiveScore"
+    },
+    {
+     "title": "Ian Wright noticed Arsenal doing something very uncharacteristic against Manchester United",
+     "source": "Arsenal Insider",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0tZYllTR19adU8zVG1EMElMcFhxekVMTlBRMzlBcDI1TEViQjlJWEIyV3doVlZZaXFibnFTYk1kN3JnVEppTVNlZmkwNjBGZ0dIeTRveTN2TWoxZHNoNThELTRHX2dJdUVIMURpdjc5dGkyQWo2TVdrbmdBalJIbGw0UQ?oc=5",
+     "published": "2026-12-22T09:00:00+00:00",
+     "snippet": "Ian Wright noticed Arsenal doing something very uncharacteristic against Manchester United Arsenal Insider"
+    }
+   ]
+  },
+  "60": {
+   "name": "Hill",
+   "full_name": "James Hill",
+   "team": "BOU",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Bournemouth's James Hill and Marcus Tavernier's Christmas This or That",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sWTRXVHRCWFMyOWx6c3M3VHpUbnJGSGl5ZzdWNXdGTXNucjFrWUJfU19EeGwydmpoTDFYVERTV0p2d0lTVDZKOFdVR1JfOGUyd0txVzM4ZGZRbjNCQTdidzhSOVBUU0Vx?oc=5",
+     "published": "2026-12-22T11:39:24+00:00",
+     "snippet": "Bournemouth's James Hill and Marcus Tavernier's Christmas This or That BBC"
+    },
+    {
+     "title": "Spurs vs Bournemouth Bet Builder Tips: a 19/1 pick built on corners",
+     "source": "Squawka",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2ZZUDJ0NkxGNjBHdTJFZ0NJMHpvMkdvdHEtUm1OTUxXMjRtNnpVTXN2SjhrUGFaV2YxR2VISEJueGxPcFpoZjdHYlJjQ0R5S1B1SGo2cVlSNXBsRkZNeXBueUhCMVVUTkk4TjQ0NGYwS3UySDVXMW83by1FUEU3djF0cWhfYy01MTBMTHhB?oc=5",
+     "published": "2026-12-25T15:36:25+00:00",
+     "snippet": "Spurs vs Bournemouth Bet Builder Tips: a 19/1 pick built on corners Squawka"
+    },
+    {
+     "title": "Lomu, Hill and McEnroe: Christchurch film company going from strength to strength",
+     "source": "Bournemouth Echo",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTgzSGJWQ2xsTFJzNXNaTVZJckdpSGlkU2xWbldZUkwwZzd2dTZaQ2REdUFtanBuQUhXYVhuM3l5Y1ZUSDV4c2Zhc2JoOHlka01RVkdUY00yY1Qza2V3aHBzbG9WOFhWVmVOWUpLeFBLejU1ekJ2UmZBRzBxbmROUWlQbHJfcmNDRHlZemVOMXZXWC00RUF2ckZSLUtIRE1LSFduV3UzZUQzQQ?oc=5",
+     "published": "2026-12-25T00:00:00+00:00",
+     "snippet": "Lomu, Hill and McEnroe: Christchurch film company going from strength to strength Bournemouth Echo"
+    },
+    {
+     "title": "Stat Attack – Coventry draw with Bournemouth",
+     "source": "Vital Football",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY253ZWE0MzNMWTBnNThfQnhVZUtNUGZTMlpfc0RXU19IbDRGRHFHVzJBLWVPWXRpclIzdEQ5WkxHYkZRQzZDaWM3OU9PbXYwVGdJZEhENVg1UFFqZEhGRUFsQlllWHYyenF3YTMzd0ZYVXNvd3B4UU1weUp6ZkttTkVB?oc=5",
+     "published": "2026-12-23T09:43:57+00:00",
+     "snippet": "Stat Attack – Coventry draw with Bournemouth Vital Football"
+    },
+    {
+     "title": "Arsenal End Winless Run With 4-1 Demolition Of Bournemouth",
+     "source": "LEADERSHIP Newspapers",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS21CZWJfVl95bmNPeVk2dHoxeVhHSnlob2x6SFBwZ2hwRlJ5SXBJdVZ4Z2YzMzE5T2lYaVRqcEdTVl9Pdk4wRmY1RUhGYjVOZmRoWkl2cGJOSzd1M1A5VXN2REVVMlBqdVVWYjdOSWcwY3VzMzh6TlhzdW1NR0FyWjNKdkhadkd4?oc=5",
+     "published": "2026-12-25T21:48:29+00:00",
+     "snippet": "Arsenal End Winless Run With 4-1 Demolition Of Bournemouth LEADERSHIP Newspapers"
+    },
+    {
+     "title": "De Zerbi: Tottenham need a confident Solanke",
+     "source": "beIN SPORTS",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVgxVFZlM2FwTTVjRWk1UXRqbnhJRnZCMEZzYUNzcFI1OEp4YVFLNUp5R0ZpVDJ0WW5FQW5JM3hDUHI0QUloZ1ZQbEt3ajRoNGE2X1NRYUtudjRQNTZhQTFxX2JGRzhkWVB1NUx2X3FPaGc2TG1XREJZRWR4eExKMlZQTkU1YjhLa19vQjQwZ3hidDlkc0JmR1QzOGJvNGIwLTBsZkJ5SmV1dFh4R05obEJqcENOZEtoUnc?oc=5",
+     "published": "2026-12-24T12:32:05+00:00",
+     "snippet": "De Zerbi: Tottenham need a confident Solanke beIN SPORTS"
+    }
+   ]
+  },
+  "115": {
+   "name": "De Cuyper",
+   "full_name": "Maxim De Cuyper",
+   "team": "BHA",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Scout Selection: Best Fantasy team for Gameweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5",
+     "published": "2026-12-26T00:11:21+00:00",
+     "snippet": "Scout Selection: Best Fantasy team for Gameweek 17 Premier League"
+    },
+    {
+     "title": "Brighton FPL Gameweek 17: Who else but Gomez to get Albion back in the goals?",
+     "source": "We Are Brighton",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRkhlaXFueWNncVJ2MC1GY2JtRHdBMzI2UDFWTDcwWkdvZjFTSjdDR1B1cmdwRHdJMklPZFQxQ0JCOGVXUGlzTUVIM0RCQklWQjZ5Y1V0OFBuRnNIbGRvRzg3UWRBcnZocVQ4UkQwcjZrN09ZRDc2QjFzZkRWd2oyOHhlRlpGZUc2WEJKQlVsblJGb1hDeVp5dVc0M05JcFZqMGM2azVuWUhaVVVsdk5aX2ZUZzd2dE14?oc=5",
+     "published": "2026-12-23T14:48:38+00:00",
+     "snippet": "Brighton FPL Gameweek 17: Who else but Gomez to get Albion back in the goals? We Are Brighton"
+    },
+    {
+     "title": "Team of the season: Arsenal and Brighton the only clubs with two players",
+     "source": "talkSPORT",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XeFhSOFdtQ2FqMHQ5SUxNMFJhSDRnbjlzTWQ1aGxpYUlxV1BMb1FjZ0l2WEphMFlrTGdlZjhpNmJIZ1diVEtvTkozMUprU0JPUW5mb1BXTTdnUHExbWhpcHJiUzJnOF96U0haMnJ1NHVHY00?oc=5",
+     "published": "2026-12-23T15:11:34+00:00",
+     "snippet": "Team of the season: Arsenal and Brighton the only clubs with two players talkSPORT"
+    },
+    {
+     "title": "Who Are Brighton's Best Wingers?",
+     "source": "roundtable.io",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnlNZVhWY3gzdHR3UE1pcV9nN2Ewd0FOSEVMNWFJODItOVlKZFFxS2RMdFJWOGVDQ3NydWNZeWEzN1Exa1M3bThCSVZnNFc2aGliekRpRTVEa19MS2JUaU9INTFTbzVoQk5SVTRHb2JYa2hIRmxEX0NuTGNXTEtWQk85LVEwZUxtQkRMRTluNS1BbkdUSXNZYzB3UlU2dHdVcVlndDQwWUtqc09vUW9sdjlyWmg?oc=5",
+     "published": "2026-12-23T13:43:45+00:00",
+     "snippet": "Who Are Brighton's Best Wingers? roundtable.io"
+    },
+    {
+     "title": "Premier League team of the week",
+     "source": "Weston Mercury",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1AyX3p4RHBWNEgyaE05aF9EbFBJY0tkQUsyTHRyRVQtb1N1b05tZXhvR3B2bHUwU3ZfbXRoWHlHYWUyV1ptZDNyaER5a011TGFnUXhLMm9ySlI4SENjbURCRmN2djBXQ3VGbk1acDhURTRZVGVuT2VaMzVYeWpUei1mczhhNmFQenI3Yg?oc=5",
+     "published": "2026-12-22T08:31:53+00:00",
+     "snippet": "Premier League team of the week Weston Mercury"
+    },
+    {
+     "title": "Who is the best FPL captain for Gameweek 17?",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbE1xTjdzbklvNGZTTUR4YWJfUG9HT2JEU3BEYzlXd1B5alBsWTNqZ2hZVUJuWjRVT2Y4UWZvU3ZYbDd2dDBSZlB2Rm5kSG1rWEpOblB3ejhSdEtkQXBGMExyWWcxYmxNQkhHRFkxc21NcGdlT1I0SnhhZXFNTHRJc0xNUFd1MUx4QTduakp5Z0pRUUU?oc=5",
+     "published": "2026-12-24T15:29:12+00:00",
+     "snippet": "Who is the best FPL captain for Gameweek 17? Premier League"
+    }
+   ]
+  },
+  "504": {
+   "name": "Vuskovic",
+   "full_name": "Luka Vušković",
+   "team": "BHA",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "'That would interest me' - Luka Vuskovic would want Liverpool move, expert reveals",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOalhySE9UYU50b3VSc00wbU1fd1dTMUI2UjU1MEJnbnZJQ3I4T29UT3JUTmIxY0xIeGswTko3WWg4TndWdFBJdEJUVGZHYzQyRF9LSG9IMlFkZmo1Ykt3c1pZNmtVcEpJYnBjZndrRHZsdjBlUldBOERDLUhmNEZPQkxXa201ZDNuel80bk11WlVJUnZiWHVYdGpjemlUYkh6d0dfQXMzUzZ3eGprRWNXb1RzenNZNkpHdU14OW54aw?oc=5",
+     "published": "2026-12-25T08:20:00+00:00",
+     "snippet": "'That would interest me' - Luka Vuskovic would want Liverpool move, expert reveals Football Insider"
+    },
+    {
+     "title": "Luka Vuskovic makes Christmas time-off admission to Brighton fans ahead of Fulham and Tottenham",
+     "source": "SussexWorld",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPS0EzRFBGYk5lV1hjbGJuRU1BZXllZmJaYW4yZTh6RkMyb0p1TGhyT0M3YlEwNV91anNDYW96X0tDeWhfMlJ6THBQZXVUUVJ4UFAxSW9acDQzc0ZVcVZ5ZGpTYmt1UjRfWV9rV1VOZmllNmw3ZmxDWm5KUDdBSmdjT01PaVNuM0xSN0lLZkYyd2dqSDBXYTNoOURCSjRmczRRS2ZLX2JaX2JuRzFUaWZiUVZ6ZFY4a2k2TWUxc0dFdEt3TnF4NGJJbE5nVDFEeC1iYUFOUzJOVVZudVpyN3NneW0zT0tLWU1DcXFJQVdoRmQ3WGhQSFlnNHg5Mm15d0phOThxV0tB?oc=5",
+     "published": "2026-12-22T12:00:00+00:00",
+     "snippet": "Luka Vuskovic makes Christmas time-off admission to Brighton fans ahead of Fulham and Tottenham SussexWorld"
+    },
+    {
+     "title": "Team of the season: Arsenal and Brighton the only clubs with two players",
+     "source": "talkSPORT",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XeFhSOFdtQ2FqMHQ5SUxNMFJhSDRnbjlzTWQ1aGxpYUlxV1BMb1FjZ0l2WEphMFlrTGdlZjhpNmJIZ1diVEtvTkozMUprU0JPUW5mb1BXTTdnUHExbWhpcHJiUzJnOF96U0haMnJ1NHVHY00?oc=5",
+     "published": "2026-12-23T15:11:34+00:00",
+     "snippet": "Team of the season: Arsenal and Brighton the only clubs with two players talkSPORT"
+    },
+    {
+     "title": "Best U21 Premier League XI: The league's biggest young talents",
+     "source": "https://www.footballmuse.com/",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUU1TU0d4TmJyZXhVSFFDWkh0cHRjZ1daS1hnZ25NWDE5MngzTzNua2g4U1ZXNklleDNfUmppQkRuRHJBOXlHMU9obWphcjZJMnFDT1JTdV9RT0RCNkd5ZnFZTm5rTzBTT0E0NklpTllybXpYM1pIckZkRjlkbm5uTnJGN3FTdXNuTkJ0R1JZZnZzYjhF?oc=5",
+     "published": "2026-12-24T14:24:00+00:00",
+     "snippet": "Best U21 Premier League XI: The league's biggest young talents https://www.footballmuse.com/"
+    },
+    {
+     "title": "Premier League team of the week",
+     "source": "Weston Mercury",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1AyX3p4RHBWNEgyaE05aF9EbFBJY0tkQUsyTHRyRVQtb1N1b05tZXhvR3B2bHUwU3ZfbXRoWHlHYWUyV1ptZDNyaER5a011TGFnUXhLMm9ySlI4SENjbURCRmN2djBXQ3VGbk1acDhURTRZVGVuT2VaMzVYeWpUei1mczhhNmFQenI3Yg?oc=5",
+     "published": "2026-12-22T08:31:53+00:00",
+     "snippet": "Premier League team of the week Weston Mercury"
+    },
+    {
+     "title": "Luka Vuskovic 'certainly won't go back to Tottenham' - ex-Spurs scout",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTNKRjIwTmg5SjlBQlNndTljSGg4TTRVLXJvYzM1TzNMa2E2N25DcWdnLXFsWmVvR09DRFlRT24zWXNrYU1tMVNXdkh5S2hoWjFMUkc3SmlEeVFKNmxRTFVBNHlyVkh3dmo2WVhkWlZCZzZDVDhSOHVvc3p4S3pfR1V6TDVYaTY4eExfaWwzVjhJVXpMUFdnb3J0aVJyV05KRkJjWDhpQmRJZ2EwTzNHRE5WM2Y2X2Rn?oc=5",
+     "published": "2026-12-23T17:15:00+00:00",
+     "snippet": "Luka Vuskovic 'certainly won't go back to Tottenham' - ex-Spurs scout Football Insider"
+    }
+   ]
+  },
+  "124": {
+   "name": "Groß",
+   "full_name": "Pascal Groß",
+   "team": "BHA",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Sports Illustrated’s 2026–27 Premier League Team of the Season So Far",
+     "source": "LiveScore",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSThkM2xRVzBaU1AtRmNIeDB5bnZ5LUFjU0NMQW9PeVN6R2t4Qm12S2hkZHphdmFuZDB4ZnZwMWR5eXdJN1FaQ1VOVGp4ZTIzY19xaVhtakpianRuVGozNWJCekRtb1BpcjNINzlmM3VQS1R2NkVqV3lRMUMxQ29Dam5FZ3dud1Z3NktTT29TcGVtQU5hVnkyUEZUem9KM1lMZm81cW9fTy1UNHlnakpYWnowTHI2UkdaWUZfMTIxdm1hZ2c3TVh5SQ?oc=5",
+     "published": "2026-12-25T12:15:27+00:00",
+     "snippet": "Sports Illustrated’s 2026–27 Premier League Team of the Season So Far LiveScore"
+    },
+    {
+     "title": "Team of the season: Arsenal and Brighton the only clubs with two players",
+     "source": "talkSPORT",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XeFhSOFdtQ2FqMHQ5SUxNMFJhSDRnbjlzTWQ1aGxpYUlxV1BMb1FjZ0l2WEphMFlrTGdlZjhpNmJIZ1diVEtvTkozMUprU0JPUW5mb1BXTTdnUHExbWhpcHJiUzJnOF96U0haMnJ1NHVHY00?oc=5",
+     "published": "2026-12-23T15:11:34+00:00",
+     "snippet": "Team of the season: Arsenal and Brighton the only clubs with two players talkSPORT"
+    },
+    {
+     "title": "Watch Brighton & Hove Albion vs Ipswich Town",
+     "source": "TOD",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNk42NnFTQzBkZF9ITEIyTkhOMnFwVkJrN3psWlhTakVMdVNMTjliSUlid2RsVmxaQUdUbU5pdnZGQmhnSThuRVNuSzJFam5Kbm1IV1pEM2dYdGtsTU9SM2R0ZnFRQ24tYmx2ODVvMVc3Wk0tZ1NRZHN4NkJPaWxKTjZCZEs4OEFybzJ3NFhrUHdzT1JkNVA0cFRIU3lmRUJyNzdnUWw0OVJ6bnZnNF9WYTN3?oc=5",
+     "published": "2026-12-24T01:35:50+00:00",
+     "snippet": "Watch Brighton & Hove Albion vs Ipswich Town TOD"
+    },
+    {
+     "title": "Premier League Team of the Week: Brighton take four spots in Round 16",
+     "source": "Sofascore",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNek4yTE1ZYlBaRjN1RWRnWFItc3VnN1N3WEEzb19NaUNRLTczaDlpZ0FrNFZiaVFCOWhVQ0kxUTE2Z2QwaXFzeGg3dXZyRjFvYTMzOE5QdE0zRENWYjhjeFBkRzVaTEd0TFRhM1diUngwOFo1Q1M0MTZjQnM3WU5VcjRpazJKMHJQSG1Ka2dmaEk5SkI3Rnlfd05Yel9zSjdW?oc=5",
+     "published": "2026-12-23T16:12:22+00:00",
+     "snippet": "Premier League Team of the Week: Brighton take four spots in Round 16 Sofascore"
+    },
+    {
+     "title": "Aston Villa vs Brighton & Hove Albion Box Score - April 10, 2027 - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHNjU1IzQk5mSWRvUlRSbFZSeTY3YmtZdVhKaWVlZk1ndXJPdTFvbjNuWEJCTVlmWlUtdktQNlBYd2JhcmtFMzdHMHVQaTdlb1R6WDk1TDY5Rk54QUZJMzhqMkNyRHdWMDUzVjZVdnk4T2NMTUIxcXJXZUdBNnZxTjRIOFVyV05LaFVGMjlmLXM3VmNUeDNOYlVVcGk2VmMydGc?oc=5",
+     "published": "2026-12-24T02:22:29+00:00",
+     "snippet": "Aston Villa vs Brighton & Hove Albion Box Score - April 10, 2027 - The Athletic The New York Times"
+    },
+    {
+     "title": "Five Things We Learned From Brighton’s 4-0 Win Over Ipswich",
+     "source": "roundtable.io",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ2dubEJVZXN3WXpJNU56SjZSWnl6MDhrVTcyUGpiZVJkazdIRTljdG5rbzIzclZiSnliT2xXMmZBNE5DdlhwZkEtam9PQUJWV3pFeE1rMnd2eFhnc1JILTB5MFlzTWxrZjRMLU9IUkhKX0hnd3VVM0JkUkJRVEhKMFhDVF93T0pNeXZYWFp5R3N6elJmMmFqS0hxNERMaXF4bENYMEZ2VHNoWlF4RDQzT0h3X2VNVElRZ0FnYmFVOU9sQlkzY1JZa25YMURoLXhVVFo0OHB6WThxN2I2eHc?oc=5",
+     "published": "2026-12-24T13:35:37+00:00",
+     "snippet": "Five Things We Learned From Brighton’s 4-0 Win Over Ipswich roundtable.io"
+    }
+   ]
+  },
+  "480": {
+   "name": "Gibbs-White",
+   "full_name": "Morgan Gibbs-White",
+   "team": "NFO",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Morgan Gibbs-White: Man Utd identify Bruno's heir, Tottenham push again, Man City see the perfect fit - Exclusive",
+     "source": "TEAMtalk",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZUw3dWxBdVBpaG5teUlrdS1Ub29zYkFlS0FHcFoyMFBYTDk0M2lmUHlackpwTmxWay1GaHNfRDhzb1ZVMDNkZDQ1TXAwMWFrYVVGX0Z5T1MzcmlCWWxnT0ZSZVowTl9QeE90X2VyTnhQMEtuaWN5bWg4WGZVNVJ3N2VmR045V0g0QnVWWDZIUUNRZEVkelpqRzRwTG43d2xONWJWbThKak40UE8tUnVMSXJVUVFyVVY2aXRmUVhZbi1jVDZsRkZSWWZIemF6WkhXN1Fr?oc=5",
+     "published": "2026-12-23T12:41:44+00:00",
+     "snippet": "Morgan Gibbs-White: Man Utd identify Bruno's heir, Tottenham push again, Man City see the perfect fit - Exclusive TEAMtalk"
+    },
+    {
+     "title": "Nottingham Forest in a losing battle to stop Gibbs-White joining new club",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXV1WWpXTm9uTHgwMENnRThqVWJUd1FyU1ZBWkhQTWo1TmNQWHlCQVMzTm83X1lyWERUZ2I5NUJSa1V6QkhZRkdsR1QzRVl0VWktYzUyRjRhOS1QRFJFbEZ6RXBSeXR3eDFjWk8tZVVERGJqcG5heWZXUERYaWlBc3hpRi1FUG5Vd0g1OXdvaUx2c1l0WUd1WGNRRUhzNHNPLTBIUTkyc285cUxKUTk0NDAyU1drV0lzUHRVdU4xUHpfamdI?oc=5",
+     "published": "2026-12-22T07:30:00+00:00",
+     "snippet": "Nottingham Forest in a losing battle to stop Gibbs-White joining new club Football Insider"
+    },
+    {
+     "title": "Nottingham Forest preparing for battle to keep key midfielder",
+     "source": "Flashscore.com",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEVYUGdtSGpuM3E3RVE5Sk9KQWxQLWczUXN4X2JHNXg5MWtEbFdxbmZUbzA2VUl6cTVYc0Etd2c0OHpYX25JRXU1YU1zZE5TWjVTS0hYQ3JQSVZsTHhDNjB3MnNpTTlkZkJZdlpzYlVPRFQ5T1J4Y3hNZ0RjdXB5R0o5RUY4OF9LZS1wU1lKRXlsWUY5MFNxNkROWE1TRHEzbXVRcVlDbFQtdmlNMzQySkY2OFk3VEJaYXlCVG9qZ3h4aldhZGFId0s4U0pJREJ0Zjc2LTV2MVc?oc=5",
+     "published": "2026-12-24T09:23:31+00:00",
+     "snippet": "Nottingham Forest preparing for battle to keep key midfielder Flashscore.com"
+    },
+    {
+     "title": "Nottingham Forest Face Big Decision On Morgan Gibbs-White's Future",
+     "source": "RealGM",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWdDbURJLUU3eDZxaTVZRElYRzZUNEI3aGZ5NG5LYlp2OHA0bzJnenptR3NTa1ZJSTVaSHhVZVJuRm44TXhYZ09aYzdHbHNZSWZJaURMZlFJc1IwZk5jRk5NNUJodzExdVY1dENQX1RhZmlMcTNUWHZfT1ktM214V0o2ZTVuQXBaUjNIZDdyWElwemxMbVV6b1I0eHprdGhMTkxHclZnUHQ?oc=5",
+     "published": "2026-12-23T15:13:47+00:00",
+     "snippet": "Nottingham Forest Face Big Decision On Morgan Gibbs-White's Future RealGM"
+    },
+    {
+     "title": "Morgan Gibbs-White transfer: Forest talks draw rival interest",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEFFelJ2VHBwS1Iydkl4NERvdDhnaXpOSnpDMU5UcnN2cjFtWHJHbEltRWwzd2k1WjlCLWt4d0ZRYUFaOW5hMVRtWEdab2VNVGZtQ1lRbV9fRHlRMlZEMHl2ZVVrLU9SUm4wb1VETW9BWk1ibk9wYzQwaGo4Y1VYSQ?oc=5",
+     "published": "2026-12-24T06:31:00+00:00",
+     "snippet": "Morgan Gibbs-White transfer: Forest talks draw rival interest Dave.Sport"
+    },
+    {
+     "title": "STUNNING GIBBS-WHITE HAT-TRICK! 🔥 | Nottingham Forest 4-1 Burnley",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWM2R1h3c3VCQTFzb0dRT2gydDF1cHJYR0FQbTZoYzJ3Szk4VzBLdXk3YzNXODdpQVJWbUpQb2ZVMHJWa0toaTJGU3N4Q2ZGWnpfMHhwTk9wbWk0M1hWNU1lWk1uNngzZkpBR3ZFUmdPOTI1TVNfQURJbUUwSXNLelF3eUVnWHlmYkI4ZmZUOTk4MDhRSmlKQUlmdklSSWhK?oc=5",
+     "published": "2026-12-22T05:18:37+00:00",
+     "snippet": "STUNNING GIBBS-WHITE HAT-TRICK! 🔥 | Nottingham Forest 4-1 Burnley Premier League"
+    }
+   ]
+  },
+  "453": {
+   "name": "Barnes",
+   "full_name": "Harvey Barnes",
+   "team": "NEW",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Not just Harvey Barnes - Alan Shearer raves about second Newcastle United star before Man City clash",
+     "source": "Shields Gazette",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGphbmZJMXBlWEEyVVNHa3RVbFRnTDVrWFpoQ0hLV19XV2tqek1KaHdqVFVWQ1pXNlVCRkNoNTVvZzhaUXFCbHA0a3ZoNFk1b0phVTBJOUkzQzg4M2IyU2sxOURIcHJJV2Foc19JNktPLUlucUhHTENyMTY4dWVlRmFTQnZEMElJVmVyTFlHV0VNdHFpTU44MjM2UXRvS0EtWDJmLWZlUWE?oc=5",
+     "published": "2026-12-25T17:00:00+00:00",
+     "snippet": "Not just Harvey Barnes - Alan Shearer raves about second Newcastle United star before Man City clash Shields Gazette"
+    },
+    {
+     "title": "Jaissle backs Newcastle ace to force his way into England squad without his help",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2E3cWdWVm1wa01JZlRTRjBDcVhMRzZWTnFrNGxWWWVWa00xQkY2RUJrakV6bWZfX3ZiM19CZ1VDNmRvVHVYd3UxZ3NjMS1nTnItMTFzekJRQjNKTF9wUDk4OW44RjNMcC1nR0FyMVdLZ2dJQXlmMHlYeDczZWVDRTI1N1VHVWw2LWVyR3RaYw?oc=5",
+     "published": "2026-12-25T22:30:00+00:00",
+     "snippet": "Jaissle backs Newcastle ace to force his way into England squad without his help The Sun"
+    },
+    {
+     "title": "Controversial Newcastle transfer of £69m attacker branded smart business with 'predatory star' to become Jaissle's 'best player'",
+     "source": "TEAMtalk",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlpuTGNWMXVGLXFnOFFMYk1MOVNvWkNYbUoxaUZ0X3JxWjhBZ0JhbTc3T2V2Q3lWX3ZodFNMVnBHbXpIR3BZZ1BzV05iWk54WnlyeWJhNkszYlpWYmFublZEWjRBczBtRHFmMmoxNkp3NWd1SlhlcUNQYk9rMlhuN19KMGIteGJnSEoxSC1WZHdkSnAyUVBRRkxlZEJSUks5c0dNVVpLN1FVXzBneVdrWlQtR0NncUlXSkE?oc=5",
+     "published": "2026-12-25T20:09:15+00:00",
+     "snippet": "Controversial Newcastle transfer of £69m attacker branded smart business with 'predatory star' to become Jaissle's 'best player' TEAMtalk"
+    },
+    {
+     "title": "Harvey Barnes 'in the money' after landing Newcastle bonus - expert",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSko3SExDd3ZQNXlUd3dMbnUzaGxxSFZldXVmWFRlZ2tpTFZzRUhZa2Zqc0YwamJHaHBEelZneVB4LVMwYUd1Tmktb0pNb1d3Wi1PYTMxM0hqOXR3UHdWNFpXVGVjRzVoX1Juck8xRExTSERTLWxoQ1k2WjhfdjExYVlYTDUwNTN1Mk5LazBiN1doOThzem4ycm9NdEtBNC1laGdHTkFHcVRnbzFOOEpMYXBVNDFqZw?oc=5",
+     "published": "2026-12-24T18:55:00+00:00",
+     "snippet": "Harvey Barnes 'in the money' after landing Newcastle bonus - expert Football Insider"
+    },
+    {
+     "title": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByNTFzdTZNSk4tdW5zMFBmaldTUkk0eHNMNjd3djdaV3JJVU5VUldGMl84NDRTUjU1dGxfZzFKdUxpckZrZ3VrdDliUW11VHRNeUNzZzM3bVlOTk10WnpUc3l2US14Ti1v?oc=5",
+     "published": "2026-12-22T18:52:30+00:00",
+     "snippet": "'Faster than a brown bear' - Barnes and Newcastle's rapid attack BBC"
+    },
+    {
+     "title": "Newcastle vs Man City prediction: Barnes and Doku to shine in score draw",
+     "source": "Football365",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWhDX1ViWDItS2RqT2FnZ2Nha05lTV9sM0lPR21iY1R3ckVQRkIxeWRHY3FHUEJwZi1sbWpzY1lOUG1UX0NQTHJ1VkdzdTZGemtZVnE5WmVTejlaNVpOQmNSSFR1N3FpSVVDaEM0YXRrN0dYSTZBWUpGLXQxSjNia0Zyc3k1OTZQZmpySjg1blRXUGl3M3cwYnRCZHBWdEM0aVB5ZUxuTmViYkZqUmc2aTJsbw?oc=5",
+     "published": "2026-12-23T19:34:29+00:00",
+     "snippet": "Newcastle vs Man City prediction: Barnes and Doku to shine in score draw Football365"
+    }
+   ]
+  },
+  "366": {
+   "name": "Wirtz",
+   "full_name": "Florian Wirtz",
+   "team": "LIV",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
+     "source": "Liverpool FC",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjFDSTdDRm54RUp2QWpyLXc5ckNBdi1GY2hkaEdHOTlGQ1k5S1pUZVRHMmx3eEZERVl5SlpmZkFJNDZJXzhyTE0wd1Bpbm00Z0o3akpZbHdSXzNqSVdLUF9LMktvb2VFSmZLVzIzZXJjSlVLcWtlSVEyMzBoX19sVW9DRDBXb0lKajdVcEd4WQ?oc=5",
+     "published": "2026-12-25T11:20:11+00:00",
+     "snippet": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch' Liverpool FC"
+    },
+    {
+     "title": "Wirtz on Hull: “It’s Not Going to Be Easy”",
+     "source": "The Liverpool Offside",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTU3MTFLOG05V1hmVVhkUW1IRU0yOVREVkdHRGdIcS1BNWJ3T2pKbzRySG1RZ1ZYSEp3cXBEaGJvakZzZHpPUDI1QUJZLTFwWDdFeThFMTFmY3dNQXlMTF9IQi1RQzc3c1NyUnVLWGpjcWh1R3M5RzlfaGJrckhJOEw5VFRJLVQxd1NjaDZKeTFpUkhvenR6YjZyaXc0OFFTZkI4aUpkZkE?oc=5",
+     "published": "2026-12-25T20:15:09+00:00",
+     "snippet": "Wirtz on Hull: “It’s Not Going to Be Easy” The Liverpool Offside"
+    },
+    {
+     "title": "Liverpool insider shares secret to Florian Wirtz transformation with patience plea over Bradley Barcola - Exclusive",
+     "source": "TEAMtalk",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSk5RSmRGbHh1WU0xcjBHZ1RzZ3JFd0FaQ2pTNFVTdU5mMkVkX0JBclBSYWNtTnVHb1VINFRPN3dlY0s3U2tiZXo2aXJTWDBZRnVtTERycWZGd25Ya0NoZ0hLUUQwMk1aZVpFX1hsSDllYWEzUFAxRml4c2FSenM3ekVhbnNfdzJtcFFoV3VSVlhzR3BoVlp5b3VNTnNhd3BIbHNVekhPT0wwV3RoU0tkdm1CV1BsSEU?oc=5",
+     "published": "2026-12-25T10:03:25+00:00",
+     "snippet": "Liverpool insider shares secret to Florian Wirtz transformation with patience plea over Bradley Barcola - Exclusive TEAMtalk"
+    },
+    {
+     "title": "Liverpool News: Wirtz 50th Game and Boxing Day Streak",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85d2FzeUdvUGl5eFRCU1ZjZTZmQTVMTUVfbnozbjJOY2xHUFBiaUVORzM0V19mNkJPX1Q3THVWVFpjR1FXMmM3WTlXNEhTN2REUi1WMUdTRUZqdDc5MzlaWDducEU0SnZiRXJhNmJhbkFKT05j?oc=5",
+     "published": "2026-12-25T11:54:00+00:00",
+     "snippet": "Liverpool News: Wirtz 50th Game and Boxing Day Streak Dave.Sport"
+    },
+    {
+     "title": "Liverpool learn new penalty verdict after Wirtz controversy",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZU4xbjhrZnV4NlZOUVZzcWNueGdDdzdYb1I3NVFlYkQ0U1lRZHdla2JvQ2t4NFhNLVB1Wkp5UjVocE91dFFzcDVWWjJIM2NzaW0ySnp1d3RXY2JYV2ZCaV9Ca1k1VVFrTEFVZE5Lcloxemp2aXUwdWhDWlhMUjQ3MmtrekV5ODNqdHFuZDBlQTA5R3ZVbUdsa3I2Q00?oc=5",
+     "published": "2026-12-23T11:42:57+00:00",
+     "snippet": "Liverpool learn new penalty verdict after Wirtz controversy London Evening Standard"
+    },
+    {
+     "title": "Florian Wirtz and Jeremy Jacquet take top honors in Liverpool awards",
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSjYxVzhEdmR2dG94alh3aTJ0NEF0YWZ2aUM3SlhzeFlCc0xzTS11XzYxSnQzU2RZdWtWNjZucGxlNFlHMjFSaXVJSldFWFVIQndVQk5NM1BmcWRIMGdZX1cxNFhWNHpVT1p4aDVoTUY2VmtLQ1A5QVhhS0FlaXhZWXkxX1J5YTQ?oc=5",
+     "published": "2026-12-25T19:00:00+00:00",
+     "snippet": "Florian Wirtz and Jeremy Jacquet take top honors in Liverpool awards Yahoo"
+    }
+   ]
+  },
+  "411": {
+   "name": "Haaland",
+   "full_name": "Erling Haaland",
+   "team": "MCI",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Erling Haaland goes to Vice City! Man City star shows off GTA VI-style Christmas portrait from girlfriend Isabel",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzdQRFJRLUg0NlQ4V29IOXgyREhteXlWTFhiR2FSUlRnSUxOVUdsbzYxcE82ajRjbnVwOVlMSkJsWS1LdDUzTlpFRk5RaDZDMXpmZnVvMEJ1bURaLU1nYnNTNXlfTDlfRjNEYXMxbUFjdGFrSlY5Ymc4bnJ0Z0pGSEQ4WVZWMHU3R2o2REdwTWFuM2FOd202RGJ6cy1LLW93WFVfNXVHLV9Oa3h4empQNlZkQmJqdDBsNVFLclBpWlQ2Q2Jja2tvYVNjVQ?oc=5",
+     "published": "2026-12-25T20:32:25+00:00",
+     "snippet": "Erling Haaland goes to Vice City! Man City star shows off GTA VI-style Christmas portrait from girlfriend Isabel Goal.com"
+    },
+    {
+     "title": "Maresca: Haaland will be rested",
+     "source": "Manchester City FC",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjdndlFxMS1FdjA4eHBRZ3VvbFpZTHRGdDFUSGdmcHp0Q1M3ekNpbGtKei11WERBb0RiZnBFRFBEV2VmNmJMZVVHMS1Rc0JtcEtKMGZzVW1YeFA5aEs5S1dsZ1V1MExrU3dVNXhqUHhsb3JxUFlXdF94LVd1UWw2WTZycVhORlpBb2RScmJwMVlfS0xfN1NTMTdHUEFXdnhUbVJDLXRNUUlKdzhFWjRuRjNyeVo?oc=5",
+     "published": "2026-12-23T11:28:00+00:00",
+     "snippet": "Maresca: Haaland will be rested Manchester City FC"
+    },
+    {
+     "title": "Erling Haaland issues fitness update amid Man City injury concern",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEFCMVhma19CZThQN0d3OC00WE1CMktVYVJZOXV3YkZJMFRmUFpwTTN5SXpmRVhMa3V5UFBiYUw3dllfRU5YdkVUMkphc010VGhhX1o2Wm5CLVRzVUN5RVNiRV9ocDFpUlcwS2hoZW5mSVM0X3RycWRUeXJHYmE5dnR2SEVuYWFfdTBRajFPem9MLU1BOUE?oc=5",
+     "published": "2026-12-24T17:31:07+00:00",
+     "snippet": "Erling Haaland issues fitness update amid Man City injury concern London Evening Standard"
+    },
+    {
+     "title": "Scout Selection: Best Fantasy team for Gameweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5",
+     "published": "2026-12-26T00:11:21+00:00",
+     "snippet": "Scout Selection: Best Fantasy team for Gameweek 17 Premier League"
+    },
+    {
+     "title": "Newcastle vs. Man City Predicted Lineups: Red-Hot Haaland Faces Rare Bogey Team",
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXR4M3FUaXMzbXpOckVSN3ZoNlI4eXM5RUhXUm5qSEdTb3JxTllyaVpSUFMySUhaNG1kTl9wQldraW9lWDVrOUZMX3k0clpVU09vbENKZUdhcDNKVFZaNWQwX2hMOTdZVVczYU5hT003Yzg2bHVvN3NmMkxaNnlQbTN3ZTN5U0xKejVDSDBGeXdrSFE?oc=5",
+     "published": "2026-12-25T11:00:03+00:00",
+     "snippet": "Newcastle vs. Man City Predicted Lineups: Red-Hot Haaland Faces Rare Bogey Team Sports Illustrated"
+    },
+    {
+     "title": "Man City drop Erling Haaland hint as one star ruled out vs Newcastle",
+     "source": "Manchester Evening News",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLVlSRDIxSmM0c2dzS2N1REd5ZWZnX2RKUUVjRDJNWm5EbWVhUUVxbHRCSWJXRFRUcTR4R3NvMk13dGRuMXMtV3VUcy1fTjhNNGY0NWFldFZXTkdQNDZCSjl5SnNPczRXd0s2Vm1qazlielNWeUxGXzdWRXNINDRhYTYtYTFNaHNJTHFONXdwem5ON3NRbW000gGcAUFVX3lxTE5mS3Y3MkxDN0pIV0Jab1p2NDM3NzhDSDVub1FWblJJZUpucmRaeGdBanB5RGNHdWsxUWRBQzNTdDVnMEJ5MGtiYVNQcTZ4bThUTWhQSFJ3MGh1bTFpT3o0LWF0ZnJnSTBRS2pONzIta1ViYzJDNnF5NTFnSzc0SDYxSXpVSWltMFpza1owTzMxZ19kY24yaTVyWjJQRg?oc=5",
+     "published": "2026-12-23T10:54:00+00:00",
+     "snippet": "Man City drop Erling Haaland hint as one star ruled out vs Newcastle Manchester Evening News"
+    }
+   ]
+  },
+  "249": {
+   "name": "Barry",
+   "full_name": "Thierno Barry",
+   "team": "EVE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Everton News: Moyes on Medical Team, Barry and Sunderland",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wLWJVNjlkMmI2ZWllRGVUU2ltcG9RQ2tNZEljT205XzhRM1VXTzg2ZTFzM2xzVl91SHlPc0E5VElPLVVuYUZOOGVPVDgyUzJJaDJZN1JmZEtja0VQbmlub1RkVmVCT2x0cVhTZ2Vkbw?oc=5",
+     "published": "2026-12-25T11:54:00+00:00",
+     "snippet": "Everton News: Moyes on Medical Team, Barry and Sunderland Dave.Sport"
+    },
+    {
+     "title": "David Moyes details private Thierno Barry talks after public criticism of Everton striker",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcjNHZWdMemZnWVE0SUhwMUE0dmFfYndBOElCUHRHRUV0cnNYaFRrWnZ4dWhFSURYTVE0aXh0dTd6VjhoOGxhdW9mUzJZWjJJWDdWMHRjbVB1bFY4Z2FpdXBoeV9jLVo3RmVnMnA2Mkg5UWViWWtTaFhzNlV4aDBvbF9ZYmZFZTMwaTFLQlpNclBKUHVaRkVFZjM1WUFZVk41M1Aya3hR0gGrAUFVX3lxTE5zNk9vSEREZlptb0xlMjN6SjVad1VERlhoblBHOGR5QzFuaXBqalVhU19fLUVZOE1uWldKZVNQdGF3X2diTHB6Q2FlbWpXVVkyNVMweVUwR2pmRnpwN1VsRzdmNUVpOVllU21SLWFTOWJPOTdiSjcwSEtPNXdHNkxDZ2ZlVUs1ZHQ1bDZfVzdUdXJSSWo2X1NBenFQN0tYZG1VNzN0S3hWSlZPSQ?oc=5",
+     "published": "2026-12-24T11:58:22+00:00",
+     "snippet": "David Moyes details private Thierno Barry talks after public criticism of Everton striker Liverpool Echo"
+    },
+    {
+     "title": "Everton news: Moyes' comments on Barry 'scathing' - Sutton",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0td01fbW9SSi1QeXM5Y05hNFJXM3p6ZER2X3phcWMyaFpCNnc1TWd6TUU3d3Q0VHZyWkNlTTJQRHVxT19vUkJYM1BFd1VzcnNnbFAtTGpGNTh2eGJDOTRjMHpmX0N5NTJ2?oc=5",
+     "published": "2026-12-22T12:09:35+00:00",
+     "snippet": "Everton news: Moyes' comments on Barry 'scathing' - Sutton BBC"
+    },
+    {
+     "title": "Everton striker Barry fine after private chat, says Moyes",
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEZpY3R1ajlSd3NOalBEc1M0Y1VZYTEwVGlxaWpXQkhGOEpYWlRZRXoxMjF6VGxMRERYaVNtclFoaHFGQkZzZHhBcmFjRGxOZ094RXpUUXRaU3FPNW85RGliSGhnc19fYXpVTFcxRGZPeGpiTW16ZXlpMzEzSllVcU5BUjJXTnVhbjJLMXZJNl9XdVNxR2V6dU5GaHpaTDFOTmpJbnQ5UklxZw?oc=5",
+     "published": "2026-12-24T11:23:43+00:00",
+     "snippet": "Everton striker Barry fine after private chat, says Moyes Reuters"
+    },
+    {
+     "title": "Everton thwarted in bid to sign Suarez as Moyes reveals Barry talks",
+     "source": "talkSPORT",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDVheVhsb2ktaDFjdXYzcl93US1kbXBRUW02aWp0Zy15UEZQbmVHSWxVbXdaV2tKeFoxNjk1aXRoNWo0R3hRR3VXcWFrZ2RvZ0I5MWstak1md0pmMGhVNlZleXhxaV9tSjJ0VDhHbjB5SUNjZnp4LTlVTnREVS1DYm5PQTlzWmh1?oc=5",
+     "published": "2026-12-24T12:31:41+00:00",
+     "snippet": "Everton thwarted in bid to sign Suarez as Moyes reveals Barry talks talkSPORT"
+    },
+    {
+     "title": "Everton transfer blow! Sporting reject €45m bid for Luis Suarez as David Moyes clears the air with Thierno Barry",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVk2cVFPY1dHYU9aVzlnQWhjVk1TT1NHc0pINGVwTVcwbFk0aFVIUFNQcThua3Q1UU1zdU5BalF6Z3BEeERhZF8wWi10ZlVJWE0yejNJa25aUUZ1UlZ0QnpyYnJRM25sMFRfRVB3RVVwMi1objRYR1RmZWtDeWhweVl5bnEtRlEyTW4wMlVfM19RdG0yVzZlYllxeU0zNVdIS09GUm9GQVpMemFHNTZ0OUZXYnk?oc=5",
+     "published": "2026-12-25T06:45:05+00:00",
+     "snippet": "Everton transfer blow! Sporting reject €45m bid for Luis Suarez as David Moyes clears the air with Thierno Barry Goal.com"
+    }
+   ]
+  },
+  "166": {
+   "name": "N.Jackson",
+   "full_name": "Nicolas Jackson",
+   "team": "AVL",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Aston Villa vs Nottingham Forest Box Score - March 20, 2027 - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTZoNEFTYUFkZVk4NkpYYjFydF9xUFlGckloOXB0TnZrLTBqcEtmMHZFVHRFWmt5bGdBYnU5T1JQZ0NtYU5BZml4M3NGV3ZxWVhBWFRwOVdCNEYxNG15NG56YldudXMtemFUZENVMnUxQ0o3SGMzcVdEQ2pvVS02YS1Bc3ItODJsenJ5WW5kVk9lek5wWHZySmM1c1ItZw?oc=5",
+     "published": "2026-12-24T01:52:12+00:00",
+     "snippet": "Aston Villa vs Nottingham Forest Box Score - March 20, 2027 - The Athletic The New York Times"
+    },
+    {
+     "title": "Where to watch Everton vs Aston Villa (Tue 5 Jan, 19:30)",
+     "source": "Tu Futbolero",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzRDVUR2OUN0bUFOd0dDNkNtSjBNUGFDaGdqNnlmbDFKSXY5bnI2MEVwMlhyTWRCVWRhRFRNUDI3SG5Td3hHZ1dfb2tMMUxoemJ1dkVyTF9TTzFkbzlaV0Q0WXlObmZKQy1aRlZzNWoxbXBmcVdJV1N4b1BqNmZIQWlIZnA5RVhTV3VFUlJUWTV0S2ozMGc?oc=5",
+     "published": "2026-12-23T01:21:49+00:00",
+     "snippet": "Where to watch Everton vs Aston Villa (Tue 5 Jan, 19:30) Tu Futbolero"
+    },
+    {
+     "title": "Bet £20 Get £60 Free Bets for Aston Villa vs Leeds with Betfair",
+     "source": "Footy Accumulators",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa20tNkdvTVBuV1lDelVObGtEcm9LcG5LbEk2VEJWRXlMbWxkNWF3YmIxNjNyNVktZ255dUZfYkFKVW84VUF1d056T1FOU0hwY0lYekhKdVFacFNYSU00RGxtcmw1THBXZG9oSmNlNDJlc0RoN3VkeTJZUnRFVHVjb0hBSTFPME1HMk9UbkpMUG1COS00eVpWWEl0czB1VEpJWkdqX2EtSW15LVVReWpNTA?oc=5",
+     "published": "2026-12-23T09:24:26+00:00",
+     "snippet": "Bet £20 Get £60 Free Bets for Aston Villa vs Leeds with Betfair Footy Accumulators"
+    },
+    {
+     "title": "Aston Villa vs Leeds United Box Score - February 20, 2027 - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnEtancyVTduTEliZ19sN1N5bnd4U21rcEVOY3VwMlQ0clJrMGk3TUpDeFp5dFF3eDdJc3lJOFdidS1fR1BXSUlHUkZNa01PZFY3RmowLVRMaXJYbHFJQzJwNWk2dU94eEZpTG5nc3BqclNkNS1UR2ZGdUNvMDkxOUVrSXFuczJ0Rm1NdXN1eDNVRy1DYlNr?oc=5",
+     "published": "2026-12-24T01:52:44+00:00",
+     "snippet": "Aston Villa vs Leeds United Box Score - February 20, 2027 - The Athletic The New York Times"
+    },
+    {
+     "title": "Aston Villa vs Bournemouth Box Score - January 02, 2027 - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0FpdDVmOHByMUg3dDVOektIRGdyWmVqdER2Skp4YW5KSWU1N2lHUlo4Ul8yOENnZUpMTWhzM1VKU3R1Ty01UlBudTZRUktJUzVWZ0Q3VjdOX2d3Q1FldDVhaXlPdWpyWlhuNzR0eUxycjBTTEg1THZ6WVdjRjZwMUFjZTZrRTZ1dUZaRzZhN1hUSWs5S0E?oc=5",
+     "published": "2026-12-24T01:46:17+00:00",
+     "snippet": "Aston Villa vs Bournemouth Box Score - January 02, 2027 - The Athletic The New York Times"
+    }
+   ]
+  },
+  "385": {
+   "name": "Trafford",
+   "full_name": "James Trafford",
+   "team": "LEE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "‘Mistakes happen’ - Maresca’s Trafford Leeds transfer admission amid Donnarumma error",
+     "source": "Yorkshire Evening Post",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDdjWlJfTDJDakRtVVBYVkVVekMyTVhhNjdGN1JnaGV6YmVfbFZGYU1oT2d2enlxcU13XzBPWmZSUlpaRGFTTmQ1bjFTWWdsNk1VUXFDYURZNmlHbWotRG1GNjdIcE52YjJITjdzS3pEaGRVRE8zYjNsRUR2NFVNLUJUQnRMMEk0T1FSaWtZdE9zamVXdkJES0FQbVdFMTBuT0lFZVM4SzZkWndxXzlxdWtoRHN3eGRpVmtzenNzUUtmUQ?oc=5",
+     "published": "2026-12-23T12:10:00+00:00",
+     "snippet": "‘Mistakes happen’ - Maresca’s Trafford Leeds transfer admission amid Donnarumma error Yorkshire Evening Post"
+    },
+    {
+     "title": "‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate",
+     "source": "Leeds Live",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFc1YTV4U0YzSXh5cjBPcDQteFgwc1E5MkJwSkxiUUhiOUVRNUZLLVA2TkxnelVtUVczSGtxRDVhZXZOeWh6THNhQjhxVHQwV1dDRTd2WVRKRlVxaVZEQ3poc2dFMkJCbDM2UGllejlHSGRjR0o4UU9SUTlRNjZacDE5cEtkRzVFWnBmVzF3?oc=5",
+     "published": "2026-12-24T05:00:00+00:00",
+     "snippet": "‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate Leeds Live"
+    },
+    {
+     "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUp1Zmp1T3ZFcTFDYzFfX3R4amU2eXRieFdFM3lKUVZWVG9SbnB5cGRKdHZDdXo4QzdLdVcyQndtblFjdC1keDVhQ3Z1dUJQcVF1Z0dCa0RCVWw0NllVRzZHdkhIdWREaDJpX3ZOcGRSa3lLMlkxUklPbXJsbXFXTl9xODN4cVYwdTVwWUlJNmZPQ2RFbUY2aHZDSFgtX0JwYUVxT2cyVS1ZdU9mVlBsaDYzVWNvQjFmajhV?oc=5",
+     "published": "2026-12-23T13:10:00+00:00",
+     "snippet": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’ The Guardian"
+    },
+    {
+     "title": "Manchester City boss responds to suggestions regarding Leeds United goalkeeper",
+     "source": "Yorkshire Post",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1NQR1F1eloyeU1BYVBXV2JWTWRXUTl4dk5HQXdqbjVFaUw3cF9qbGozSkhhSnFsMGtBRlBQbC1qdmJIbWk5RGZuOE9vUGJSaTEzdk5QOXR4NGUzdzVpa3JBTmJ1aTZXZ29ZeFZGbjQ4VS1ValgxUlVVMUt4eldOR0tHZTlsR3FDR21GTG45Zm5UQ3NZY3RQTGs4WXc4ZG1QUDVxT0tWTk5xQmZac200SQ?oc=5",
+     "published": "2026-12-23T12:01:00+00:00",
+     "snippet": "Manchester City boss responds to suggestions regarding Leeds United goalkeeper Yorkshire Post"
+    },
+    {
+     "title": "How to watch and follow United v Leeds",
+     "source": "Manchester United",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnZHUHRZd0MxdGRlMzRYYVd4SWp5UWJIQTNmSHU4dmdrNXE5ZmVlOXY1QmxmYUMxZEs3UU10Uy1URzhuOE10ZlNUQ3k3aDJvWmNLRVg2Wi1PMTRqZlg0NTVMbk9ZU3loelh4U2xMRThveW5zVW9PVFVXTTBpR1FZUndpcWJmSjIwYWxjTC0wdGJyOGVFdldj?oc=5",
+     "published": "2026-12-24T20:36:11+00:00",
+     "snippet": "How to watch and follow United v Leeds Manchester United"
+    },
+    {
+     "title": "Maresca refutes suggestion City were wrong to sell Trafford",
+     "source": "Leeds United News",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSkoyTy1jYTBvdjd4cGcwbEJOQkE0eVh2R2RoYmJ5ZHlkNW0zWklEWjR1NzFDYXZHN0t4Qzc4MFRjSFl4VkFncWUyZDFuYVhSUzR4bWJ0SUZhdzE0NnhYSDNJY3Y5RDNXVEMtM1hrZ1ZlRGVLbUMzQVZkYXZOOHZGNHlveXZtUFJrTExoUzBvVWtCUW53UWxVdGh4Ym1xWU5QWWZwQkQyNWYzUnVRSnNEMGdqekJsVGtLUzZpNWQwMDlOc3AybEE?oc=5",
+     "published": "2026-12-23T18:00:00+00:00",
+     "snippet": "Maresca refutes suggestion City were wrong to sell Trafford Leeds United News"
+    }
+   ]
+  },
+  "88": {
+   "name": "Kayode",
+   "full_name": "Michael Kayode",
+   "team": "BRE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Colwill vs Michael Kayode: stats comparison, market value and head-to-head",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWmt1RTZhMk1zTXBJQ0xZNHNhamtNa0taYWhDN2dXZEZGbVc4VF8xZmlrOGxmQ3FpOERhZFdBSTQ4TUphZDVZSDBickdtMHJjeF9QNHJkVFJEVEN5a2hvQUhR?oc=5",
+     "published": "2026-12-25T19:44:21+00:00",
+     "snippet": "Colwill vs Michael Kayode: stats comparison, market value and head-to-head 懂球帝"
+    },
+    {
+     "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)",
+     "source": "Playmakerstats",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEhXb2FUeXFhRDFIaVYzWnVDaFVuWE8wdFNqZnU1bmtDR2dSUVU0OXp6aER1dEtIcUJ1NllzU1lLSE92VGhfdklzRU9lY3RlOGtqcmxFUGFfQndXcUJHZUZ2QVRkbnZGMHc4dFZBZFl4emRWNXJRRXJzVE16eHdEZHBMNS1kQmppNHFQdGRkN2xidWJyM1pOM2ZmdlNHYzRxd000Y25aVkZKR3RmdkZrYVVaNi1IbVZiRXQ5ekwzVVJIaEs5c1dj?oc=5",
+     "published": "2026-12-24T15:11:42+00:00",
+     "snippet": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12) Playmakerstats"
+    },
+    {
+     "title": "Ipswich vs Brentford Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026",
+     "source": "Sportsgambler",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0ozd05EZHJlV290LVh6aXR1Y1ZHX3Z3SHpQNkxoeUswaHN6bG5NaWpwOUFIYjBRWmh4TnVqQkg0UkY2SXBNaHViNzFqMDFYdWJqcFhVZDlnUWlTbmk2akxNSkp2c2ZERkUyMXNtMF9uMjctNEFYNHJvZWlwY3dyT3dQaHJlWnNOQ2NESEM1ZlJSUDRiMDI0SGRmVElGSFEzeWhYMFpaSHJyY2hW?oc=5",
+     "published": "2026-12-25T23:39:41+00:00",
+     "snippet": "Ipswich vs Brentford Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026 Sportsgambler"
+    },
+    {
+     "title": "Brentford vs Tottenham Premier League Match Centre",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzhzX3hCMWRHcl9xM1Z5bXdLdGZ5V1ZCM1NBUDQ1eXluZmlMemdWLWZJWHl3bVR4UmZDelZmNjVGRU9RdFVTdWxtUURQekp6MGtnbmptUWx2WDNFYmtWUU1hSU9wRkRkX01pb215LWY4MFV0R2lpeUx3cl8wa3NZUnBCS3BDSmc?oc=5",
+     "published": "2026-12-22T10:57:01+00:00",
+     "snippet": "Brentford vs Tottenham Premier League Match Centre Dave.Sport"
+    },
+    {
+     "title": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXdPdnk0bFJiSEZmOGM5NVlCMHE1RTFPOVhDUEZzemUwOHZZQjJ0QXBDdUFJaWlvR2FPZWRPN0dmTXd0Q2RJd1Z4LUZtLTFuVWdPZUt1Q1ZHZVV2X1p0OXB1Nm9aMWVkd2VCQWNwVTNEUzY1ZTA2ZlhfUXlyTmtNOElFRV9DUDk3Q3k0NVdHSm8zb3BoOU9sbzRWOWdGSnQ5MGtRdU40TlJibG1uSmtGOEVkZFVpOUVhOUtNV1UtVVNRc3laa0NBamFxSjlKdDJGQlF4SW5EUHEzUQ?oc=5",
+     "published": "2026-12-25T15:00:00+00:00",
+     "snippet": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash Sports Mole"
+    },
+    {
+     "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElWMEMxMWxDakxpSzVLOU9IWEc0SzdJaFdWS0hzdzFLeTkxcnpVZkN4ZjhkRmk4cTFQN05rVEdoQ0swOEVPODY1c1ZpUTNFM2RfY0ZLYWJFZXlwcmN1akVKM3c0SnFSdGJTaTlST0NtVzZVcjU0eE0tNWFhREp6X2pseElBeTBYRk0tZkN1UTgzMjQ?oc=5",
+     "published": "2026-12-24T14:10:00+00:00",
+     "snippet": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12) Yahoo Sports"
+    }
+   ]
+  },
+  "94": {
+   "name": "Schade",
+   "full_name": "Kevin Schade",
+   "team": "BRE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Brentford make Schade transfer decision as contract talks stall",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSENNNWx2MG92VVk2OC11SnN3bXBiRnVSSGl1VmJic3Y1ZnhzUlFmbnlrOVBJRmstUVRLanpReGx6a2NJdUNRajlVVG1tWUxIaE5hZHFLWDh3Ui1Od0NMMnh1VWJjOTRFeDljVEV5NHFaUHF4cGV0bnlEUGxyelVGLUJIUlNkSll1N3ZEZFd6Z0pVZFk?oc=5",
+     "published": "2026-12-24T22:24:57+00:00",
+     "snippet": "Brentford make Schade transfer decision as contract talks stall London Evening Standard"
+    },
+    {
+     "title": "Arsenal 'handed January transfer boost with Brentford willing to sell Kevin Schade amid contract standoff'",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHByVjltamZ1bzVLREVNdnFGRXo3RXBaNmRZaGlIaWVOdDN4RURlUF9uejIwbXVkempLeC1xQzFyOVhkU0tId09UVkJPaGVuZW90bkVUVEdkRlZtTmJTa2RXZnNXcVZGbFNZdF94bndGT1d5RGV1THNKcXlzc0tXazBHSXRBQWpjdFlzRDNFaklEY28zYy14aXdB?oc=5",
+     "published": "2026-12-24T07:35:00+00:00",
+     "snippet": "Arsenal 'handed January transfer boost with Brentford willing to sell Kevin Schade amid contract standoff' The Sun"
+    },
+    {
+     "title": "Schade, Santa Hats And A Cracking Boxing Day Opportunity",
+     "source": "Beesotted",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHRPSl9HQ013aUtCZm5JTjBUb1lTelkwLTJqM1p3TjVOWEdwbjNjeXVFZG5DWE5aT3RKX3ZMaXNlbXhFZXBjMTZndDcwS2lQYi1wQzV5ZnRCT0tITVBldDJOZEtjUFl6Uk9jOTI3dVpqYlpKQktELW9DVkVpOWw3VWhtMA?oc=5",
+     "published": "2026-12-25T06:26:25+00:00",
+     "snippet": "Schade, Santa Hats And A Cracking Boxing Day Opportunity Beesotted"
+    },
+    {
+     "title": "Brentford transfer rumours: Kevin Schade, Arsenal",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JLURPLU1qcjNmNHVoa2luX2xrdk5fWEpIY2N5LXFfM04ybTk4T3JCT0NSeXZSUGRKaWhYeUswSTJvU0lFZHZoQXlXQTBuX0RhQ3RLaDdwVS02emF1bWVPZk1rUFNmdXds?oc=5",
+     "published": "2026-12-24T08:13:20+00:00",
+     "snippet": "Brentford transfer rumours: Kevin Schade, Arsenal BBC"
+    },
+    {
+     "title": "Kevin Schade to Arsenal: Brentford 'rethink' resurrects Gunners interest in Brentford astar",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTFOY0hqZGJFT19qODRRejFla3B2bjJJd1oydmVlRW9veTlJem5GVXRQWUdWZ1RBSFMxQkJyVV9ROXFWZWtqb005Zkp0UmxHNk44UlgxdlU1X2w4Rlh2RFQtV09jbjY4S0Z4QklaRGNFRlVPR0dlbGkyVnY0RkVXVWZCNVJmLXdDeHBNejFyZHRqVzkwb3BQTTBxUlplYTJEN0V0cW1HX0tLcU1iMHZXUGdNcWFjM0ZwZkxrd3hhQWhKalBNc0pr?oc=5",
+     "published": "2026-12-24T00:56:00+00:00",
+     "snippet": "Kevin Schade to Arsenal: Brentford 'rethink' resurrects Gunners interest in Brentford astar Sports Mole"
+    },
+    {
+     "title": "Brentford hold firm Kevin Schade transfer stance amid Premier League interest",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSzk2S3dsX1A5LVZuQ29CU0RodDl6alVHUC03VF9iaGI0NDBzU3kyU05PVWxkUXVrT3V4R3g5bThyWDZXamdBY2RURW5SdXJ1WUJYWWR0d1VRbDBGcVZ6QkpUMGo0RG1NeEZTU3BIRnFlc1d1X0lsbnI1Mm9PWGh4aFVobEJ6b1gzT1FMREpGM295UQ?oc=5",
+     "published": "2026-12-24T08:50:00+00:00",
+     "snippet": "Brentford hold firm Kevin Schade transfer stance amid Premier League interest Yahoo Sports"
+    }
+   ]
+  },
+  "334": {
+   "name": "Muharemović",
+   "full_name": "Tarik Muharemović",
+   "team": "LEE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "‘I think there will be’ - Gary Neville’s prediction regarding Leeds United star Tarik Muharemović",
+     "source": "Yorkshire Post",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXp6dDZSd3FwMGZsdmhWTTlVeGhldTRWUVRUODRYUlNpUE03N1ZyRC1pVUhnM2piOFFDMkZzcHVDUlRqWlJKeV9sVEdmMDFGd1MwbUVYZk9DNjhjNkFJdVlhYVFwbFRMd0lNQzdTVEZGU2Y2TU81LVdNUGRkQ2VNMG1pV0t1endTQk9KRTZlbzFOa2UxN3pJanJHT0ZwWXM?oc=5",
+     "published": "2026-12-22T10:29:00+00:00",
+     "snippet": "‘I think there will be’ - Gary Neville’s prediction regarding Leeds United star Tarik Muharemović Yorkshire Post"
+    },
+    {
+     "title": "Leeds United stars visit Martin House Hospice at Christmas",
+     "source": "Harrogate Advertiser",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTVidVhaOXk4dTc5ZVhyNmlZMjJkR3R3ZUZSWlNXQUZiV1JONENqUHlrZV9VQ3QtS1k5bmwyU05hakZ5ZTJzRzFGNzJnS2tBWURqTWdyRlY5S3JUR25idmJ4YTIySVJiNWJ6dVVTdDBPWnl6OE5oYXRPc3NoS3cxVUtKdXBqVlE5QUJxajF0U0lENDFLaDUyYkZPM0cwcVlVbnFOc0J0Qjl2ckFNMEE?oc=5",
+     "published": "2026-12-22T08:49:00+00:00",
+     "snippet": "Leeds United stars visit Martin House Hospice at Christmas Harrogate Advertiser"
+    },
+    {
+     "title": "Alan Shearer's Premier League Matchweek 16 Team of the Week: Haaland, Gakpo and Bruno Fernandes named",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOaU43Um93Q1dHYzl2dzE1aG9iVG9TZXhINjV3cUxDQk9hdUYtWTB5M2xuZFZQclRKRVJ4YU9ZMzNjcngtb1NvS0VCRG9lRHZqTVN3bkkwZw?oc=5",
+     "published": "2026-12-22T14:45:00+00:00",
+     "snippet": "Alan Shearer's Premier League Matchweek 16 Team of the Week: Haaland, Gakpo and Bruno Fernandes named 懂球帝"
+    },
+    {
+     "title": "Gary Neville on Tarik Muharemović and Manchester United",
+     "source": "KarloBag.eu",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2hTUkFFcmtSNk9HUXNYTFY1RUNGc3UzSlpPR0NFSERzV21MNnZiSG1qVkxUNllRMXFfOHQxMXhuYVd3dnNkd29PbHVLQnFadlBWTUJmRUN2NktKV3Jib3g4VkVWa2F2ZkdkendEYXduM2NrbzZzTzBoX3NyWUR0QUpjOGdYM2JtbFIxTFZXdHIzREVXdnBRSjdPZjBCVVhvSEtnanVDSVg1Z3ZwYUU4T25rdzN2Q2Ju?oc=5",
+     "published": "2026-12-22T15:49:37+00:00",
+     "snippet": "Gary Neville on Tarik Muharemović and Manchester United KarloBag.eu"
+    },
+    {
+     "title": "Sergej Jakirović Named Premier League's Top-Rated Coach as Tarik Muharemović Makes Team of the Season",
+     "source": "KarloBag.eu",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1owSnhDc3RTcWVselplSk9Vem85TDhPWEV6czljeE84YXdCSElRVnFSSkdSNmNOWVVQTWtlOVdmTnVhem1ieldBUmowTHhUcXJVV014MmEySkhRUUFqZERYVWZINzdlSVlNMnRfbnNhcHRqaW1GQTdwZnBYc0M0ZmI1c0o2N0pyanBSZGVuVmdIMzIyUm1WUmFybXM0VktKRlFfRDJiZHJNRExaWlNYLVFiUFRicjVV?oc=5",
+     "published": "2026-12-24T03:26:04+00:00",
+     "snippet": "Sergej Jakirović Named Premier League's Top-Rated Coach as Tarik Muharemović Makes Team of the Season KarloBag.eu"
+    },
+    {
+     "title": "Sports Illustrated’s 2026–27 Premier League Team of the Season So Far",
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjVrWlF6X09ES2tPSGEyN1RmZVB5elJPS2FBNnRSR191Vnd3X09lUlFpT0RhdzQyamptYVBXTkxpc09hV2duSTBLSVRtQV9lNjVCa0hrQjd0bk5wb1hyZzNFVGdDUTEyel9fTFk5dklyOGpHcUtGVkI0RFR3emhUbVVWcDBRWDNicllubHFHSG9mYmxhal81eg?oc=5",
+     "published": "2026-12-25T12:00:03+00:00",
+     "snippet": "Sports Illustrated’s 2026–27 Premier League Team of the Season So Far Sports Illustrated"
+    }
+   ]
+  },
+  "346": {
+   "name": "Calvert-Lewin",
+   "full_name": "Dominic Calvert-Lewin",
+   "team": "LEE",
+   "why": "transfer option",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn",
+     "source": "Leeds Live",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVFyemR3emxyWXlKSS1fdmxnWFZ6TEVYMUtsaXdrNGJPejlKYnV0WlByQVc1eG92ODdiRUVBbkhaTXpHMzRFOUttU3NfYWJfUjVFRzBBd3Z0MGlQeWd0U3FoTHk4d2o3c1RCRG51WTVucmRMa242TERwN0wzWEdWWU1QNW01eE5kVHh0T3hVbWZSbmFY?oc=5",
+     "published": "2026-12-25T18:00:00+00:00",
+     "snippet": "Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn Leeds Live"
+    },
+    {
+     "title": "Farke never doubted ‘special’ Calvert-Lewin’s quality at Leeds",
+     "source": "www.dukagjini.com",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSng1SFRQVEJrc1NQeXh1V3hqRm9uNGRUbUp6b0ZtVmw1V3dqNU84TDQ3dENUQ1Bhd3ZyT3BRQkN3bTdKTXJqdWRBVHlYdGdFVVFZNjZlak1pSDkySlJLUkp3R2VyejkzMkRNbXNDTjFua3hfOTEyd0lFZWh3bkdrdEdmb21tT3VSQm51dXFuZ2V5dw?oc=5",
+     "published": "2026-12-25T20:04:31+00:00",
+     "snippet": "Farke never doubted ‘special’ Calvert-Lewin’s quality at Leeds www.dukagjini.com"
+    },
+    {
+     "title": "'Special players need special treatment' - How Farke revitalised Calvert-Lewin",
+     "source": "TNT Sports",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnlwa2E2VzBJQTRJcTZ3TkRCX0tOb0FLWnRqQmxNVkt3b1ZHVmRGWEpEWGFHb080VHppNzM4dFNVbWlYbm9Pa2NnR0VIZG11aFBOUG0wSEJnTlRTOVlsZ2FyZzVGekk3eG8wR1B5SmpTcUljUE1EYWYxNURXNjgyOXV1eWppM0hOVkNBOERDWV9LRXJCS0lhUXFUUnRHMEdSUVkxajd4dkFNRUppSm1pVC1rcW01MlJNcVVsNEJJVk1hT2NneU1KZkNkOHRSUQ?oc=5",
+     "published": "2026-12-24T13:19:00+00:00",
+     "snippet": "'Special players need special treatment' - How Farke revitalised Calvert-Lewin TNT Sports"
+    },
+    {
+     "title": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'",
+     "source": "The Mirror",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeTQ2VUR2bmpwNVY0ZmhHN1hwS2VzclMtT3k1b2dxRGwybGZDVVBLa29MQ1lsTHZTN2NaQ2xPOHdtTXluc1pfUnRoY2tucl9xOXVPR1FYZURrdWxXYjBMc04tSWFOaDdCbU5RaC1hR3BEcGRRZDZrbndWV3NRc2lyUDNmVDh0ZWRfUzJHcEtCRkTSAZYBQVVfeXFMTUJXaWJEdThDalVLMGpHampDMG9KNkw0dGJmWmRNYlRNakJSamJXYVdDSTg1d2lyVzVBb0t6ejVHNlR5VmJXVE1zY0pmb2hFRjk3ZlI1bzFWOGdLMEFwZ1V3LTdETHF2RXdneEVNYUV4X3VSaUNvdk04UGtLbmVzWkdSRW4wdDg3UHlCN2RPVW8xVEIyNTJn?oc=5",
+     "published": "2026-12-23T18:00:00+00:00",
+     "snippet": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman' The Mirror"
+    },
+    {
+     "title": "How Calvert-Lewin became the player every Premier League club wants | The Independent - newspaper",
+     "source": "Magzter",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVo1UWNLYTdPRjh0RUROMF9Tc2FQaHlVNGZCX3VQWUNpalMyS3pKRE1pYmV6ZFRMRWhjeTg0MGVBWExQWlE5RGZLUHQtckxmQ2ZVY2FTWjg1ZWxVRUZ2UkVCSHNHWmRaMk9sbjQ0ZDBiX1RxSlNBelg5VTZCcHhEbGJWaHhKUjM0TkJrN3hCNVl3NDU0bi1tV2FhU1ZOZGhDejZPYUZsUHNOSUo3ZUhNRnpWR1d0WDV3VDdtcUpsaEE3dw?oc=5",
+     "published": "2026-12-25T10:53:18+00:00",
+     "snippet": "How Calvert-Lewin became the player every Premier League club wants | The Independent - newspaper Magzter"
+    },
+    {
+     "title": "How Dominic Calvert-Lewin compares to Leeds United's greatest Premier League forwards",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSG1kWkFXTGhKS3BZRk5mcWI3c0VRZVhZNm94THlYaXMxNjB2a3VqS29HOGNjQ1ByMkw1M05yWThIZG04cDJvempTZzVFR3dZSjdvYjlibWpaTEVjTzNNYUktdm5BSFozUlhRMTBhejVEWXdXQWtESkhHZUlzN1NxNWU5VDRhd3UxR2M2bW95RjhHd0VvNHhr?oc=5",
+     "published": "2026-12-23T07:42:00+00:00",
+     "snippet": "How Dominic Calvert-Lewin compares to Leeds United's greatest Premier League forwards Yahoo Sports"
+    }
+   ]
+  },
+  "566": {
+   "name": "Silva",
+   "full_name": "António João Pereira de Albuquerque Tavares da Silva",
+   "team": "BOU",
+   "why": "transfer option",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Home",
+     "source": "AFC Bournemouth",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tUmtCYjFudUl4aEZpZVBPbjlVdVh3RDBFMDh1QWI5Y3pGTzk5WGpTb3MwMmM2Z09MZV9TVldndzN2aXRubFNjbmtEbFAyTF81NDBDdGgyMWw0RThFSzFuMjdlVFMtZw?oc=5",
+     "published": "2026-12-23T19:10:27+00:00",
+     "snippet": "Home AFC Bournemouth"
+    },
+    {
+     "title": "Man United should swoop for £26m star Troy Deeney says 'won't be at Bournemouth in a year'",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX0ZvaXM2NGJlY3FUM2NiYThCbFlJUXJ6SkE2U0ZwUnAyRUZxVUFGSUpPMWlGWm5xWEM2X203Q01LMnQ4dVFkdHBwcjE0M0hlbkdSMjZmUFJmN2x5SndkTDhMWEcySmoxU2lOX3pxZkxUZDRjMHByb1dqdERyNDdlbV9kRXE2QTB1RGo2a3pXbmNDMUtaNWE5WE16eWtsS2I2YzJrRl9BdjdrNUN2YWh0V0dCWEVWazdfNXd0d0E0STZDMzY0QkZJVW5LRDJaamdfMDRvRHF3?oc=5",
+     "published": "2026-12-22T11:14:05+00:00",
+     "snippet": "Man United should swoop for £26m star Troy Deeney says 'won't be at Bournemouth in a year' Football Insider"
+    },
+    {
+     "title": "Premier League team of the week",
+     "source": "Herts Advertiser",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1JHTjh0VFVTTjVuSDUtNlVGUTRwN05pdGQtcDRYQURIZEk5R2o4VlNoTTNLXzhFbEhaSzhxMHZORUt1ZzhzLVEwbzJMaExtRC16ZmJXTXM0cUsyME5WdjRsOXFZOVFWQ25nV1VUZmJSZE1zb05KaW5pS3B2UDdHTg?oc=5",
+     "published": "2026-12-22T08:31:53+00:00",
+     "snippet": "Premier League team of the week Herts Advertiser"
+    },
+    {
+     "title": "Stat Attack – Coventry draw with Bournemouth",
+     "source": "Vital Football",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY253ZWE0MzNMWTBnNThfQnhVZUtNUGZTMlpfc0RXU19IbDRGRHFHVzJBLWVPWXRpclIzdEQ5WkxHYkZRQzZDaWM3OU9PbXYwVGdJZEhENVg1UFFqZEhGRUFsQlllWHYyenF3YTMzd0ZYVXNvd3B4UU1weUp6ZkttTkVB?oc=5",
+     "published": "2026-12-23T09:43:57+00:00",
+     "snippet": "Stat Attack – Coventry draw with Bournemouth Vital Football"
+    },
+    {
+     "title": "“I honestly thought it would be worse” – Bournemouth defender lifts lid on life in England",
+     "source": "Sport Witness",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0pTQnUyTXp3Z3ZiSVR2eGpwYmxqVjZGNkk3d1FwZDVZR2VCSnV6bTRKV213Y1BSaWJsOEZtWVBKTlVwVkVsUU0xWlNfT1E5T1Z5Q0c2X0JYZ2JRUGlkTTRQei00RWZSLTR2aTQzMjZ6U0d4QnpfcnJ6LW5MQXBfb0pSSjJwT3ZOZUhQYTUyalgyVzBoaVZrMnZrdzdvbk43SERXQmd3cWU0TlJIZzNNUUg4Mlg?oc=5",
+     "published": "2026-12-24T18:13:13+00:00",
+     "snippet": "“I honestly thought it would be worse” – Bournemouth defender lifts lid on life in England Sport Witness"
+    },
+    {
+     "title": "Bournemouth journalist names the player Tottenham fans should keep an eye on this Boxing Day",
+     "source": "To The Lane And Back",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVG1yc1pGaDFybXZQTXlhZXdqV2ctSHNXUnh2Qk1GWENsdi1uU0N3ODJ0a25UOTlzaXpkUnZEUFZ4Ymx5TWZfbkozN0ZhQ0ktVnJYZV8zVHN5SlJrckpDR3hDZ3lkbjZKNnlCX1dncW5nS0lheEUxOU1HOVFXN0RJT1kyWXprQTFVc1RNTlVoT2x5ZFg1QTdDbUpwakpvQW9SLVFxeXA0U2lPcnV1?oc=5",
+     "published": "2026-12-25T11:20:00+00:00",
+     "snippet": "Bournemouth journalist names the player Tottenham fans should keep an eye on this Boxing Day To The Lane And Back"
+    }
+   ]
+  },
+  "230": {
+   "name": "Branthwaite",
+   "full_name": "Jarrad Branthwaite",
+   "team": "EVE",
+   "why": "transfer option",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Jarrad Branthwaite is a defensive monster, Everton price will break records",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTEVXdGtzZFM2OFBzaGMxSnJhaGpFVXItMWVnOGg5V2YyNmhuUlJxSko4TGxfYVNTWC1PeWVOZzh5YXNaTFBRRGxaaDlFYklENVdIUHAzeWdpNEFXT1NfTklISTNtbUNlOE1feEZRYWdqTWExZWRoN1RYc3R1TzdnM1V0QTNYOXN2QVlsNVIxNlpTOVRqU1JnVHVRR1hXaXkzSlpZOE1OTnJhektjTFlDSzlKREpfdWtv?oc=5",
+     "published": "2026-12-25T12:15:00+00:00",
+     "snippet": "Jarrad Branthwaite is a defensive monster, Everton price will break records Football Insider"
+    },
+    {
+     "title": "Jarrad Branthwaite reportedly open to Everton exit in 2027 as Man Utd stay interested",
+     "source": "Read Everton",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUNXSXFwRk9NdkxCUlVlYmZCTXhBZUNrWnRSbkpNNkNRangwck54aDF5NC1pa1Fuc1B4QkRyTVk4SHFrS0tteVZjWGlhdFA4SGJqb0NiclZvdV9UWEZPNDVYMlVhM0kwYnNGMGdIa3VLY2R0SXd2MlVCb2c1TDRyWXdKMXN0WFpoTF9HYXBsd2xwZWpCeVh2ZWRrMkNuS3lrajZaeU9B?oc=5",
+     "published": "2026-12-25T15:07:28+00:00",
+     "snippet": "Jarrad Branthwaite reportedly open to Everton exit in 2027 as Man Utd stay interested Read Everton"
+    },
+    {
+     "title": "Man Utd tipped to sign Jarrad Branthwaite in January on one condition",
+     "source": "Football365",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlhxWlBWRFpqOEw5U3h3MkI3a1RWampIb0VBc2FyVDBicklSMGxCcjFxZ3NaaUZINFdQS250TmE4NUpMVmdLQnY0YXAxeXZncE1hZUJYQjhacENYTW1fRXMtNkszRjVxeWVkQ28yWm5VWnBNeTczaWQ1QWQyM28xeEVGQWkwSnBWVVBpWXZnZkdqR2hw?oc=5",
+     "published": "2026-12-23T11:08:39+00:00",
+     "snippet": "Man Utd tipped to sign Jarrad Branthwaite in January on one condition Football365"
+    },
+    {
+     "title": "Everton fitness update on Branthwaite and Garner",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUHM4SVRVSDRQZlhoMEpkOTQ5OFNqUzNFTF9zRXpqTWFoSXN5eEwxc1F6LTZ5M1NVby1qT0pNRXotUi01blcza3RjTFp6RnZOOFZsY3R2UC04WlVEVUhwWnE3bFNrcW13T1NrU1huM0cwM1VWRkNVc1lhQW56aUJNbVZrS1ZvajU5aHFTQVRiREJldGtUaWNaUG1n?oc=5",
+     "published": "2026-12-23T17:21:01+00:00",
+     "snippet": "Everton fitness update on Branthwaite and Garner Premier League"
+    },
+    {
+     "title": "British Media: Jarrad Branthwaite Open to 2027 Exit as Man Utd Remain Interested",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VdTZXT3hhNWhPeThJSFhQUXpoRjRJVTZKUkljTmFnaFcwUHhhSVZrVFRMazNIVGI1UHo0MVVZcV9hMm5LcmNBaWtfQ0sycXVmZlFNRzdnNA?oc=5",
+     "published": "2026-12-25T11:30:00+00:00",
+     "snippet": "British Media: Jarrad Branthwaite Open to 2027 Exit as Man Utd Remain Interested 懂球帝"
+    },
+    {
+     "title": "Ben Jacobs: Man Utd Could Sign 6 ft 5 England Star in January",
+     "source": "GiveMeSport",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0FpakNzekd4Y0t5TXFDbzlfZnM4VUNZMEpBMU1oWTBqY1FHMExERThvTUM4RHFHV3NmSVE4VHc0X3JCc013MWdJNUF0V1pxTXUyZUZVZ1AzY3lHem53LVJUdF9fVGdFOU5SQ3FtUTlrZ3BfLUVsLWQ1Vkh0Ml9nRmVOTUZ1LVhQ?oc=5",
+     "published": "2026-12-25T08:15:13+00:00",
+     "snippet": "Ben Jacobs: Man Utd Could Sign 6 ft 5 England Star in January GiveMeSport"
+    }
+   ]
+  },
+  "105": {
+   "name": "Anthony",
+   "full_name": "Jaidon Anthony",
+   "team": "BRE",
+   "why": "transfer option",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Fantasy Football Scout: Gameweek 17 hints, tips and advice",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTXh3cVQxUUN2N3o0Q1J4eUhVcWtlZEJCVk9Fb1BhaVVJcE45SzhJcDZuR0k5SzJQc2dFYVd4eVE5bHF3bGNMYV96UzY4bUlmUTg5MUd1V1diNWJ2X2otZGhRR1dWUDUwRWgzM2lGRGtRMlZNM2c3XzBDeURTWnl0UFQ1Yk95TklMMERfLURVY2lmbnNoeDQtaXV3X2E5UkNlN1ZNTnJWMGktWGdsQW16NHRXelBzUQ?oc=5",
+     "published": "2026-12-23T14:35:45+00:00",
+     "snippet": "Fantasy Football Scout: Gameweek 17 hints, tips and advice Brentford FC"
+    },
+    {
+     "title": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXdPdnk0bFJiSEZmOGM5NVlCMHE1RTFPOVhDUEZzemUwOHZZQjJ0QXBDdUFJaWlvR2FPZWRPN0dmTXd0Q2RJd1Z4LUZtLTFuVWdPZUt1Q1ZHZVV2X1p0OXB1Nm9aMWVkd2VCQWNwVTNEUzY1ZTA2ZlhfUXlyTmtNOElFRV9DUDk3Q3k0NVdHSm8zb3BoOU9sbzRWOWdGSnQ5MGtRdU40TlJibG1uSmtGOEVkZFVpOUVhOUtNV1UtVVNRc3laa0NBamFxSjlKdDJGQlF4SW5EUHEzUQ?oc=5",
+     "published": "2026-12-25T15:00:00+00:00",
+     "snippet": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash Sports Mole"
+    },
+    {
+     "title": "Ipswich vs Brentford preview as Anthony Barry talks collapse ahead of Boxing Day",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBENHRJSDNOdXJqZm5iRndmeDBabnJDdy1fY0NLMWhkY3hxVTV2RWpqTmplSU8xNDhOYU5wWTMtd0xmYWwzYlZXekFZT09tTHVhZkk3WWVsN05yRjgwZW5BM3N3UWk1d1JsR252OGZBX3VIUQ?oc=5",
+     "published": "2026-12-24T12:48:17+00:00",
+     "snippet": "Ipswich vs Brentford preview as Anthony Barry talks collapse ahead of Boxing Day Dave.Sport"
+    },
+    {
+     "title": "Brentford transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+     "source": "Sky Sports",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVBUZXpaSE00dWtkQTFNZ2U1QmZHRG04djlRLWNUWlQwb25vbnBkQnJfVWZOMEdXckswRDZRU2wtQi1POHk4ZUo5MDBfQVVDWWNJQ01uLV81cUpUYVA5R2dJZmRhX2VaRTFtbDNLWEthLVp4VVdodXdSNTE1MlZ5NmRSMHNZbUlRZHlxWWpQSVNnbnEzS0VRdTJBUnRaVDM3bEdGd1dEX21pSEpKZ281Vm1Hd19UTnBmU2FCUlhHVllBRHlzcmkxdllsbmZMb1RWeW50Uw?oc=5",
+     "published": "2026-12-22T15:39:23+00:00",
+     "snippet": "Brentford transfers, latest news, rumours and gossip: Live updates, goals and highlights Sky Sports"
+    },
+    {
+     "title": "Watch: Our verdict as Town abandon Barry deal, plus Brentford preview",
+     "source": "https://www.kingsofanglia.com/",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEt2R2E2QjVkV1V2X0NGeWpHLW12bzVNcjhYNnRRakVuWmdrdzktQTJ4S3J1QjJNR29sXzdkWG1Hd3hkUmVaX1JIMVhKc18tNE1lLWJSV0tpc3FYTklsdzRLVVQ2akRiWWhMQ2lrU0gybzExWnNsZDNRbUxEMXBzY09TNXRhUmZHYnNnTHRublE2eHUyRjJzdmFHSzg1dy1NeUJlZVlKQ3JDX1dVSXNxUnpaanA?oc=5",
+     "published": "2026-12-24T20:56:12+00:00",
+     "snippet": "Watch: Our verdict as Town abandon Barry deal, plus Brentford preview https://www.kingsofanglia.com/"
+    },
+    {
+     "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElWMEMxMWxDakxpSzVLOU9IWEc0SzdJaFdWS0hzdzFLeTkxcnpVZkN4ZjhkRmk4cTFQN05rVEdoQ0swOEVPODY1c1ZpUTNFM2RfY0ZLYWJFZXlwcmN1akVKM3c0SnFSdGJTaTlST0NtVzZVcjU0eE0tNWFhREp6X2pseElBeTBYRk0tZkN1UTgzMjQ?oc=5",
+     "published": "2026-12-24T14:10:00+00:00",
+     "snippet": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12) Yahoo Sports"
+    }
+   ]
+  },
+  "31": {
+   "name": "Konsa",
+   "full_name": "Ezri Konsa Ngoyo",
+   "team": "ARS",
+   "why": "competition for place",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTJDNmFwMlJ4T3JOQU9KNS1nSy1XTEZyUVkzbGt5dEVhc3lyakoxRlUwY2t6bi1PYXg5T2lCQURJZGU0Qlp0NGxFdVpOSGJwLWctTXRpYmFzeXdIRVFZVjY0MGhSR08zTF9PX3FyRWkzRUZZV0ZfbW9fakczQXhEZ25ZekpGRW1Uc3FRd2NzQUlCSkxPWmx1cmFaaVRFd2xkajN5X3RnOVcxaU0tR04zdG1hSEhITmpubFlwZ0VGMWU3cEZ1VVBwOTBBU3lqb3ZrV0xVZGNB?oc=5",
+     "published": "2026-12-25T23:56:11+00:00",
+     "snippet": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options Sports Mole"
+    },
+    {
+     "title": "Arsenal at Crystal Palace preview: Injuries, suspensions, and predicted lineups",
+     "source": "The Short Fuse",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkl1MDQ3aW1MTzlzV2FlbzQySEh0V0U0Tm9VQjFqeGpPcnV6Q0VxRWNMdDZJTTZ3enBmd1U1RWNsTXNBQW1GV2VVNl9ENHpSVTI4cjV0UHl5OXdaM05feDdUZV9PTEpQMjNzR3JhRVBUakZTd1YzaHNId0hHbTJUUDBLUjA5aXVkVUdVNVpsM29neTNWUW5xMW5WTnNjT2lVMHZ0U0cwUEVnMl9LYjlwVVRkeHlwTFhuaEVvX3VYeXR2aFFaSEx1ZWhXZ0xOcHVscWQwd01TVHAtTExKYWRNZXNB?oc=5",
+     "published": "2026-12-25T20:20:13+00:00",
+     "snippet": "Arsenal at Crystal Palace preview: Injuries, suspensions, and predicted lineups The Short Fuse"
+    },
+    {
+     "title": "Predicted line-ups for Premier League teams in Matchweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkVHSi12Y1J4dk50d1l2aHNNUmlKNFNQQ3pLZFNLRTRiTW1qQTNIbUJTMTJHM29wZnpLUU54NU14Z0pzcUJYQ0hKTlhfREYtVG5wYWl5c1llYlh1QmdoSlFkNFFZNEZPM3NyVi0wLUNmbWF3WmJoVFFtemZIVWZnN2E4SG0zVUk5VW9WRHZKWlZvTmJrcnR4MkJoRjl3c2Rtb2I2aA?oc=5",
+     "published": "2026-12-23T17:22:22+00:00",
+     "snippet": "Predicted line-ups for Premier League teams in Matchweek 17 Premier League"
+    },
+    {
+     "title": "FPL Price Changes: Konsa, Tonali and Dowell All Fall",
+     "source": "Fantasy Football Fix",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vbzh0eVhIWDJrVVM3VllxNG9kWEVSQWhORFF4ZmtsX3hnc2RrbGV0MkpnTlo3NlVOcUdGRzhLQU9zVUpzeXB6VHVYc24zRFBramxNMmdlZ0VWRHIxUEx1MURNLUIxekFDNmg3alNMbl9tSl93ZXJGb3VQUQ?oc=5",
+     "published": "2026-12-25T00:20:04+00:00",
+     "snippet": "FPL Price Changes: Konsa, Tonali and Dowell All Fall Fantasy Football Fix"
+    },
+    {
+     "title": "“Nothing is won in December” Konsa says there is still much time left to win the title",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeG1RWGV4OHQtM2trREZydFctQkhjaC1VenFQUEhybXo4ZVE4TjJUU05HRnJjbm9YT3pFWG9VUEhwYkN3NFhPRWxQdU80NGxhV3hqRDJpeHhRcXFiRU4xeXlyREhoYU9CYldxQ3dLd21FVmlCbm1YRVozdC1TYl90RDJSZ090b2txUmlUZllwWlY?oc=5",
+     "published": "2026-12-22T12:00:00+00:00",
+     "snippet": "“Nothing is won in December” Konsa says there is still much time left to win the title Yahoo Sports"
+    },
+    {
+     "title": "Ezri Konsa says Arsenal want to win the title again but must take it game by game",
+     "source": "Read Arsenal",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUk9FejRPODVKbUVRYmdIN0wxby1KSks0RGhENHJIRFFCZV9KY3MxVHZPaDJQbDgtOGFpZDNOam5zWHFTZXc1dU1oTThRXzNzNExiNXFSdjNNV01aaXQ4ZGJuSmNSSWF5YlF2eV9QUVJJZ2JiNzh6TUhNZkkyanc4TGZQVmdLUGNkRDZWbDVqSjREemtiQzVaSFN6dW1Eck8yWDltdWhrTHNRNDFoakhGNWZYQWg?oc=5",
+     "published": "2026-12-22T16:12:18+00:00",
+     "snippet": "Ezri Konsa says Arsenal want to win the title again but must take it game by game Read Arsenal"
+    }
+   ]
+  },
+  "148": {
+   "name": "Hato",
+   "full_name": "Jorrel Hato",
+   "team": "CHE",
+   "why": "competition for place",
+   "fpl_status": "i",
+   "fpl_chance": 0,
+   "fpl_news": "Back injury - Unknown return date",
+   "headlines": [
+    {
+     "title": "João Pedro ‘feeling fine’; Reece James and Jorrel Hato nearing returns as well",
+     "source": "We Ain't Got No History",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeE5WUWVEY0JpVXVsczB1WlN1VnBFRVRac0RydTFfQ0w5bDlSTi02MXg4RDk3ampRb2RwNGZTX0lyNjJEbDkyWVpvSE1RTERKOUJWUFRSaEtaRW94RXdHWE5GSEhFNS1xZ29Ba2ZkZkhpTjBKN2ZKM0xIelhER3hyTlI1Rm5NRDl5eUFWNGVoQkI3RU5TSEFUOWl2a05wbzFKUzhBNXNKU3FRbGVKTzVocGJmWGswM2lLdGx1ZEI4MHFGTGhpX0RYUFRZeDdIWWc?oc=5",
+     "published": "2026-12-25T07:56:00+00:00",
+     "snippet": "João Pedro ‘feeling fine’; Reece James and Jorrel Hato nearing returns as well We Ain't Got No History"
+    },
+    {
+     "title": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site",
+     "source": "Chelsea Football Club",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXNPTFdORm92dHp5OE4xemxPb1B1QWtTN0RRdGs5Tm00NmtoWGtQYldCMnJNQlpUa0I4TDhwbXlOc2gtd040NkVwV2RJRjBWQzZZTkdPOWhyYTVqUHY0cVFWWWxPNm5kY3haWFprMmRXckFTWWhrajdjamUyZjFhNm9PcDlYbXM5T3ZWZi1SQkE4WElDVk1Jdw?oc=5",
+     "published": "2026-12-23T14:10:00+00:00",
+     "snippet": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site Chelsea Football Club"
+    },
+    {
+     "title": "Chelsea injury news: Joao Pedro, Reece James, Jorrel Hato updates provided ahead of Coventry City trip",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnhZOUk2Z2RZak5QZWRGbzhZeFlmQ0c4S2UxOVZudG5fdEhfRjlKU2lxeDF4N09kZFRpbURZdDNQYWU5Wk5SQm5JN0F6eGFiZVdLdmRtYlE4RVVGYnAzenktMGNaczVicnJxWFQ5WExIUXllWlpjN3pzTnRuYVJQQWpTaTl2enQ3clk0NEl1dWpzZ09LYTY0RGZSMEJFX3E2M2R6QVNFTkNudU5XMzg3TGFlc2liMVlnQzhDMGJhaU5Pd3dyT1VqZjZ4WlRwcXNoWkdPLVhqYWJxaEQwU3c?oc=5",
+     "published": "2026-12-23T14:27:17+00:00",
+     "snippet": "Chelsea injury news: Joao Pedro, Reece James, Jorrel Hato updates provided ahead of Coventry City trip Sports Mole"
+    },
+    {
+     "title": "'Now is my time to join the biggest club' - Hato's first Chelsea interview",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdER4N3hRU3QyVkwwemoyWlpVeDhYQllibk13TTU1NDZwRGY3RXhRMVZ1NDVreE43bVVsS3p4aFowRGFfOHliUV92cm1WX0wxVVk3cWRWaDA4MEs5YUh1RUwxRWpsMUgwQ2s2NlhqNVlFa1dPLWlWZ2xqM1M0eVpaUlJ3U1VMdw?oc=5",
+     "published": "2026-12-22T08:08:12+00:00",
+     "snippet": "'Now is my time to join the biggest club' - Hato's first Chelsea interview Premier League"
+    },
+    {
+     "title": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry",
+     "source": "Football London",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXc1VjJJMktlMkVXWnI4aHNjYkRSQ21zRVBkNzdMaFBWcmpMSF9USFlUWjItNUtrYlZjOGd6d3dFeDhfcXV2Ri1OZ1BhMmVzeUJycWQ0b2RRQ2thQXhHMml4Q3lSdzh3cXp6SWpxSHI3RW0yOWJkYldpbTRzMWlqdmtKZTBVeW5BZGtlNm9FTVpTU19FSkHSAZsBQVVfeXFMTTBiQUxzLVd6X21ZXzZweGM4czVuWktUM2UzSXFTSk9RRFcyd3VORkkzekNFa29qcEE1RkpkZkdULVdTaGY2ZmNoVDd6ZDdlOGh1cnJqeWlpdEdVM2puMzR0QWJ2aVp6allwZndXbk1wcW1VZnpnbzdDNVpJYy1iaGZqZjNBSmRudWpWU2lUbDVoXzZGVTJqNlRoV2c?oc=5",
+     "published": "2026-12-23T16:55:11+00:00",
+     "snippet": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry Football London"
+    },
+    {
+     "title": "Alonso gives update on Chelsea pair’s returns",
+     "source": "Hayters",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJZTY0b3EwZlJqUHR2SE1QMlV4R2ZtSnVZSTY1ajloNnpWRnFGSmZnalBfM1ZzbDAtaU9NN1J1bFAtaFhQZEVGNHlaWmlaX1I4TmhHbG5NdEljYTJ3QV93eXZwQ2U4VFpTbF9mQUZxaEY1ZUXSAXhBVV95cUxNU0JkZV9UUkNPWXh4RlRVOEEwWkVlcmJlaU5wbm5hZEptLXNhcDREZUpYenFzbEp0MzdyYndfMWp3ZWFPUXB6VzA1UTdNamhMbWIxNnhrbE1aY19IYzlNRE9tMmhNeGlBM0ZLLVo3Y2pZQjdRSVc0ZHA?oc=5",
+     "published": "2026-12-23T14:25:08+00:00",
+     "snippet": "Alonso gives update on Chelsea pair’s returns Hayters"
+    }
+   ]
+  },
+  "82": {
+   "name": "Kelleher",
+   "full_name": "Caoimhín Kelleher",
+   "team": "BRE",
+   "why": "squad",
+   "fpl_status": "s",
+   "fpl_chance": 0,
+   "fpl_news": "Suspended until 30 Dec",
+   "headlines": [
+    {
+     "title": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSF9uWEN6RlJmMWFpY25ramdtVzlpcTdkMkhHX0tiU0tzUUdCTlZaY0tiREY2VVZzcmhmdEVyMUZwOG1IY3JhY3g2MWxmd1JMdHpueDJzeXV6Z2YwT0pIZS1OTG8tbm9ITFA2ZnZuVDVUYnZpR3hVM2FXVTNOSGZUUVN5RjdGS2g4RllLSDUtcWQxYjdwZVQwelVRdlZmNEhNTmtKNWlGNmpJSGJmMERUV2IzMEZ1N0lscXc?oc=5",
+     "published": "2026-12-23T14:35:45+00:00",
+     "snippet": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension Brentford FC"
+    },
+    {
+     "title": "Andrews backs Brentford's Valdimarsson to step up in Kelleher's absence",
+     "source": "beIN SPORTS",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlRTeE90eW1Wek0zaDhLeHZVVERIb0FFMUItMUpVUzY1ckdTVk1ZWEdPZ2FZOUx2WkZrSmhMWXVOV3p4bzk1dFVZU1JpR2dXVGZQWjBrM1FoNTBxWlQtMVpxQVhKTU1WdWc3TVNSNWNUbnBwNkRCd3NMbVpCeVNodnBsRWZsMGhRWmRWcmpGdXh2bDJjWF9xNVl5cVNidlYzYmQ5aXlqeG1GM3cwa0dnVXgzUms0azFOSE9zRTM3TFUzOFZpVy1vOWxxRzZ1NDI4dDFtaVRGMVRWdlZ1?oc=5",
+     "published": "2026-12-24T14:40:37+00:00",
+     "snippet": "Andrews backs Brentford's Valdimarsson to step up in Kelleher's absence beIN SPORTS"
+    },
+    {
+     "title": "Brentford will be without a star man at Town on Boxing Day after red card",
+     "source": "East Anglian Daily Times",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFhUUS1POXo4WkhwUktDeVZSRkVCaU50T3ZSYmZjRVVCeTAwT2h6Y3RaSnIxTWl2MXpTQ1BPSFhXX2FvNEs3bE5qbnZPR0VKdTJLSFdTVTI1dzhaZUlxOUJESXVqYk9xWUk1cFo0aEJha0ZUdmZKcGdwdlc1WVE5WVk3aHhFSVhqU2VCemhodVlyeUJGTUlXN2V2WnU2TjlRSTBLRndB?oc=5",
+     "published": "2026-12-22T17:00:00+00:00",
+     "snippet": "Brentford will be without a star man at Town on Boxing Day after red card East Anglian Daily Times"
+    },
+    {
+     "title": "Ipswich vs Brentford injury news as illness hits Town and Caoimhin Kelleher serves ban",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tT0Q0ZFIxQmpWb2JFNHl1clk5ei04bUJ6eWdoVkJCX2pORUhmTFhNZ3dBRWhNTkl3c2F6RFJRUFNqRG9FQnFXM2NfV0RMZXRNcFI5c2xqNkYzRkxHbHNURFUybVlwcGUtSktuRmhNcTM1elJETlBRUlczNGw?oc=5",
+     "published": "2026-12-24T13:11:53+00:00",
+     "snippet": "Ipswich vs Brentford injury news as illness hits Town and Caoimhin Kelleher serves ban Dave.Sport"
+    },
+    {
+     "title": "Keith Andrews admits Caoimhín Kelleher ‘will be a miss’ as Brentford face Ipswich without suspended keeper",
+     "source": "SportsJOE.ie",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwR0g5R1I2Q2VmdUtXc0lNbDI1Y3FJdlRnNGl5UFIwVXQtSzdneUVzSXpuUFh0VGYtUXd4Mzg3d1lwSXRRVXl2ZUhXVWZqaEVrNmdNY0FIUlVmaWlwY1A5bWt3bjVlR1hvUm5oWHF5dHd5d0R2Qk9oUmlMVXo?oc=5",
+     "published": "2026-12-24T12:04:22+00:00",
+     "snippet": "Keith Andrews admits Caoimhín Kelleher ‘will be a miss’ as Brentford face Ipswich without suspended keeper SportsJOE.ie"
+    },
+    {
+     "title": "Keith Andrews backs Valdimarsson to fill Brentford keeper void with Caoimhín Kelleher suspended",
+     "source": "Irish Examiner",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ORmExSGpaN3RlS25xN0E2SHdueEtsV0k0M1p1SXQ5TllodlFiVktza3RnMmdKeDNhZnRJa0Qyc0pxM29laHJyVTVjME5wWHN4eFVIMmhfOXVieDBFSnhRdEhSd0RYUzB0dGZZWUtn?oc=5",
+     "published": "2026-12-23T15:23:00+00:00",
+     "snippet": "Keith Andrews backs Valdimarsson to fill Brentford keeper void with Caoimhín Kelleher suspended Irish Examiner"
+    }
+   ]
+  },
+  "362": {
+   "name": "Jacquet",
+   "full_name": "Jeremy Jacquet",
+   "team": "LIV",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Florian Wirtz and Jeremy Jacquet take top honors in Liverpool awards",
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSjYxVzhEdmR2dG94alh3aTJ0NEF0YWZ2aUM3SlhzeFlCc0xzTS11XzYxSnQzU2RZdWtWNjZucGxlNFlHMjFSaXVJSldFWFVIQndVQk5NM1BmcWRIMGdZX1cxNFhWNHpVT1p4aDVoTUY2VmtLQ1A5QVhhS0FlaXhZWXkxX1J5YTQ?oc=5",
+     "published": "2026-12-25T19:00:00+00:00",
+     "snippet": "Florian Wirtz and Jeremy Jacquet take top honors in Liverpool awards Yahoo"
+    },
+    {
+     "title": "Scout Selection: Best Fantasy team for Gameweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5",
+     "published": "2026-12-26T00:11:21+00:00",
+     "snippet": "Scout Selection: Best Fantasy team for Gameweek 17 Premier League"
+    },
+    {
+     "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObng2OWFnN3QzdW0ybkNpUVlhQU5sbEZHTkJYemJtQWdvY09RTEh2YzhJb2w2MmhPV0ZTdUtFVWZTUUhOdnpxbWtYQ19oQTBrUTJyMF8tTzB2ZUNZZkE4RUdsUGhMWW91Y3BSNDFKNW52cGJ2SFk5cGhyZ09lcWQta0syWHJfakt2YUZRdS16SUpTTmdYV0Izb3ZMZ3RjSEowLTZiWlJiR2I2WEXSAbABQVVfeXFMTnBZSWNKNW5uWm1RdXVDSjMtcEh1VmhveTU0aWxCMExXbUFoVllOSlZhSzNZUGZQeXo4aGJnSVJwZ1JlbEU3RkZUQ2RGU3pndXJfemRITXBfRmhoZjg3OXpPeGFHRzVRS080WUVZbTZ4V2MxRllNZ21kMU5wdFU4aFRVWUlNdl9iNmZnMG94aFZOb2pmSGxuXzhhVWV5amZwNlV4VXh1TzVlQWJUQVJRWnM?oc=5",
+     "published": "2026-12-22T10:16:38+00:00",
+     "snippet": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made Liverpool Echo"
+    },
+    {
+     "title": "Liverpool XI vs Hull: Confirmed team news, predicted lineup and injury latest for Premier League",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXBfbVc2WGlBNjdNSGxJLWs0Wk1KdXVDS2tZTGlZc1RkT3BWTzRYcFpKcG9OcTFCb2ctcVUyTXFVZzBTWVd5NVpHSWtQWk5samdxRGNwTFlyMlZfQkZHSTExTllySF9lYzVTUEdkUTRDQ0M4NVpmdkpZT1d1SDhBdXJTeGhBNDJTaEhOQjh5dURLdlNZeVBFcG5ZM21hcXVLMTNRdEpGMlU2TjNNOS1FS29YTm5OUi1SQmlRV1RLaEh4enBPWklfTS1mOEpXT2ducmkyRTF6bWRyODBNWXc?oc=5",
+     "published": "2026-12-23T13:03:37+00:00",
+     "snippet": "Liverpool XI vs Hull: Confirmed team news, predicted lineup and injury latest for Premier League London Evening Standard"
+    },
+    {
+     "title": "Van Dijk, Gravenberch, Munoz and more: Full Liverpool injury update from Iraola ahead of Hull",
+     "source": "The Empire of The Kop",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWEyOUZGMXY0eDh2RGVSRlh6SzhnT3dvQ3pjdkg5UEt5akFPdG4wZlZraHFENmdiNWI2ZFVlWmFjamlHOTlUZ1Zvb3V0Nnp1Mmd0b29QbVU4Z191aWlYQnN3ZC1pV3ZoZmo2Z3dkdzhydXpsWGlDQ2RqUlpnWTJSUzZRZjEwSlJURm5RX3pGN1pxTlB60gGaAUFVX3lxTE5OVVJuTGcxYTdEQ3psT0ZtYk84YmNRLTlGRHhMZloyUlZMbUZ3U3pQei1lNkFtVE5xQ2tQMmdQUXV4VS11UUM4MXl1djJ4TU54YXpTaHAydVFKS1pha0dsRXpuRUVpUW54bG4zVzFnUldhWlRWeWVENW1HdEhNY0VHY0xlNHdQZng5UTNIaWIwR0ZONTFNczhfNmc?oc=5",
+     "published": "2026-12-23T15:19:42+00:00",
+     "snippet": "Van Dijk, Gravenberch, Munoz and more: Full Liverpool injury update from Iraola ahead of Hull The Empire of The Kop"
+    },
+    {
+     "title": "Gary Neville and Jamie Carragher divided on Ronald Araujo after sensational Liverpool start",
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZmFNai0zQmJnZzduSkZaS1VFTW1uVUNSckxkVGE4LTFLYnhYOG5rSVlNa2ZDUWdDaDJBMUQzdmhZcVJULXZtck03cm1XNk5xR1g4RXJnTzlXMy1Pby1mdnRDUll3b1diRkMxR1JrdEowNUpiYkdwc0J6OHh4SzJ4M1pGQlhyS0dYTTZNOTVEbktaRHhkQ08zNmhBVmxXMm5EWDdUQWFsTHdrX0ZHQTNNQzNleklrMElSRzYzc1JNUVRwdmktSF91RkE4eHR3TE9NMVNIY1YxTnl5RXhISXlWUUxYeC1kWDNI?oc=5",
+     "published": "2026-12-23T16:53:13+00:00",
+     "snippet": "Gary Neville and Jamie Carragher divided on Ronald Araujo after sensational Liverpool start NewsBreak: Local News & Alerts"
+    }
+   ]
+  },
+  "85": {
+   "name": "Van den Berg",
+   "full_name": "Sepp van den Berg",
+   "team": "BRE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": 100,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElWMEMxMWxDakxpSzVLOU9IWEc0SzdJaFdWS0hzdzFLeTkxcnpVZkN4ZjhkRmk4cTFQN05rVEdoQ0swOEVPODY1c1ZpUTNFM2RfY0ZLYWJFZXlwcmN1akVKM3c0SnFSdGJTaTlST0NtVzZVcjU0eE0tNWFhREp6X2pseElBeTBYRk0tZkN1UTgzMjQ?oc=5",
+     "published": "2026-12-24T14:10:00+00:00",
+     "snippet": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12) Yahoo Sports"
+    },
+    {
+     "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)",
+     "source": "Playmakerstats",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEhXb2FUeXFhRDFIaVYzWnVDaFVuWE8wdFNqZnU1bmtDR2dSUVU0OXp6aER1dEtIcUJ1NllzU1lLSE92VGhfdklzRU9lY3RlOGtqcmxFUGFfQndXcUJHZUZ2QVRkbnZGMHc4dFZBZFl4emRWNXJRRXJzVE16eHdEZHBMNS1kQmppNHFQdGRkN2xidWJyM1pOM2ZmdlNHYzRxd000Y25aVkZKR3RmdkZrYVVaNi1IbVZiRXQ5ekwzVVJIaEs5c1dj?oc=5",
+     "published": "2026-12-24T15:11:42+00:00",
+     "snippet": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12) Playmakerstats"
+    },
+    {
+     "title": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXdPdnk0bFJiSEZmOGM5NVlCMHE1RTFPOVhDUEZzemUwOHZZQjJ0QXBDdUFJaWlvR2FPZWRPN0dmTXd0Q2RJd1Z4LUZtLTFuVWdPZUt1Q1ZHZVV2X1p0OXB1Nm9aMWVkd2VCQWNwVTNEUzY1ZTA2ZlhfUXlyTmtNOElFRV9DUDk3Q3k0NVdHSm8zb3BoOU9sbzRWOWdGSnQ5MGtRdU40TlJibG1uSmtGOEVkZFVpOUVhOUtNV1UtVVNRc3laa0NBamFxSjlKdDJGQlF4SW5EUHEzUQ?oc=5",
+     "published": "2026-12-25T15:00:00+00:00",
+     "snippet": "Team News: Ipswich Town vs. Brentford injury, suspension list, predicted XIs for Premier League clash Sports Mole"
+    },
+    {
+     "title": "Watch Brentford vs Manchester City",
+     "source": "TOD",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSks5WlZMVEV3c1lJd0JnWWgzY2JQYlhlVmVvNzFmaXBvYThfYmNBbmIxSE5zQW15SFhCUHRiX09lY0YyWDkzZGsyVWp1eGV1c2hQd3Z3bkFOZkFPcFFFX0N3NDFhbGdMOGk1OVBvUTJjOTJ1aXhhUDlvanpENWs2bmk3d2dENV9ibXB6MEx1X1BiUjF0VGFfMXpsdVE3UTh1U1RPNVFJWQ?oc=5",
+     "published": "2026-12-25T21:13:03+00:00",
+     "snippet": "Watch Brentford vs Manchester City TOD"
+    },
+    {
+     "title": "Preview: Ipswich Town vs Brentford - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmJrR0dzZ2xoV2k1X3c3Rmt4cWpiQWh1bUVHc0E4RVlYZkVTNWdQLWVPYk90ZkY5V2t2T2NJb2RmZWUweVNaOTdBNkdKZXVnQWI2Z2RVQkp5Ylctb1Yydkc4b0plVUwtWXJuc1NFbGQ1aW0wRTRLU0FSTlFPaHBub0t6QVJsOWN2M1RudnhUWUh0NEstcTRTdFNlQVYxN3VXX05DUGw3NXB6WW40Tkt0SGNZMnVvMkhwbGk2Nw?oc=5",
+     "published": "2026-12-24T08:37:00+00:00",
+     "snippet": "Preview: Ipswich Town vs Brentford - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "Ipswich vs Brentford Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026",
+     "source": "Sportsgambler",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0ozd05EZHJlV290LVh6aXR1Y1ZHX3Z3SHpQNkxoeUswaHN6bG5NaWpwOUFIYjBRWmh4TnVqQkg0UkY2SXBNaHViNzFqMDFYdWJqcFhVZDlnUWlTbmk2akxNSkp2c2ZERkUyMXNtMF9uMjctNEFYNHJvZWlwY3dyT3dQaHJlWnNOQ2NESEM1ZlJSUDRiMDI0SGRmVElGSFEzeWhYMFpaSHJyY2hW?oc=5",
+     "published": "2026-12-25T23:39:41+00:00",
+     "snippet": "Ipswich vs Brentford Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026 Sportsgambler"
+    }
+   ]
+  },
+  "95": {
+   "name": "O.Dango",
+   "full_name": "Dango Ouattara",
+   "team": "BRE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "FPL Gameweek 17 Transfer Tips 2026/27: Who to Target",
+     "source": "Fantasy Football Fix",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0Y0alFoMTRWOWszaTU0YW9tNzF5VnNwd0lmZUxkcEF5STBSRTlrenYtMkZxUlJrRTF1bXQtcDdXRzZhWXQxdjRWbTNmZW1CUkVxWjVrOUE3VHVRZDNzcHBvclUyVi1ndkRSX1dNek5JOHk2c3d0R0RkX2ZrbFpxUnhHQQ?oc=5",
+     "published": "2026-12-22T09:24:24+00:00",
+     "snippet": "FPL Gameweek 17 Transfer Tips 2026/27: Who to Target Fantasy Football Fix"
+    },
+    {
+     "title": "FPL Gameweek 17 Scout Picks: Brentford triple-up",
+     "source": "Fantasy Football Scout",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVhIRFB3bWRFYkVaLTBZckJSZTN6b1lmb25hMnYzbjhvNXZyMkY1b1g4eEp3QVhqSGJjWDVjamJ1QlFDRTdlVFJnQUdJOUtvSWp2TFhlM3RCd05sSWlrUVlpNnV1VHhsQVh3QjlSMDhxcXhKQmVLZTNvYmwtQmppZ3JwUHJ4b3Fuc1c5c0Q2eDBRUUF2NUZhcXJyWGtYLUU?oc=5",
+     "published": "2026-12-25T23:08:20+00:00",
+     "snippet": "FPL Gameweek 17 Scout Picks: Brentford triple-up Fantasy Football Scout"
+    }
+   ]
+  },
+  "236": {
+   "name": "Dewsbury-Hall",
+   "full_name": "Kiernan Dewsbury-Hall",
+   "team": "EVE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Dewsbury-Hall hails Everton's attitude after 'massive' point",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3lPbnc5UjN4c0ZmZEJQaUEyVjk3d3AxcW1Vb0p5ZmtIc1VEdl9BVzRDYks0dG1VM05EOUJEZzNLUFdVdE5HMXJtOEdVQVUwUWJ1bUJ5NlB2RUNXcENZLW1IYzlkOXRxaWI3TlduSmt4R2l2bDBaMTh6WDJpRHRpbEhaTnB6RWM0NkI3c0ZZY1V1a0N5MU93eEJYelVKSUlDT0NkWWZB?oc=5",
+     "published": "2026-12-24T22:50:27+00:00",
+     "snippet": "Dewsbury-Hall hails Everton's attitude after 'massive' point Premier League"
+    },
+    {
+     "title": "Everton's best player, goal and game of 2026 picked out as 2027 predictions made",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFSWFBwMWFhZFJweG02c19zUDI4TXE1REQxYU9sUFVmcmotWDhlbXNnaUo2SjlWRkIybVF1SmF2bGkwd0dpcVJTTF9YTVE4VFlqYnpNUk1LX3haQjVNS0xUU1ByUUJ6QWltUmkyX3AxaHl2dEY3UHpFVHV3YjFWeGxVU2dhNlZnSmQ2YzVldzFoNGM5dEtaQy1rdjN5dWlMQ2fSAacBQVVfeXFMTi1NUWItUG15TWVXSGVBSmtPbHVvcEh4OUM3b3ZYTFl5b3BfWnlGUldWNF9uSF9zdzJoYkVtREpHUk1uUVp6b216M2JFVjhUd0RvMEtDRlpKRDR6REhQekRRMTZJWlZRZDJuaGt4ZFctalh0dHNHUEhyOElVSmQ4dUl1RDc3eVJGQjJwV2NaX3V5NzN5MUd5TlNhV21VMi1HYlpHelJlcHc?oc=5",
+     "published": "2026-12-25T12:00:00+00:00",
+     "snippet": "Everton's best player, goal and game of 2026 picked out as 2027 predictions made Liverpool Echo"
+    },
+    {
+     "title": "Everton vs Sunderland – Match preview and team news",
+     "source": "ToffeeWeb",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWhvclVmWFI4QkdwdkVXTlNsQndWeHhuREUwUzRydjNQQmJoSDA3bExBOURWMzRMbm1ybmtSMUhyWE5NTk5yZW5yT1VtYlVzemhIX1BqbF9rZHpiVWRBQ0Z1UlVJcmU0aHNfZnFINnVNQkFwMGFoQUhabXYxNEd6ZHVhT1RUU09TTFNKS1U2THlPTWNMZW5jZFVR?oc=5",
+     "published": "2026-12-25T15:28:05+00:00",
+     "snippet": "Everton vs Sunderland – Match preview and team news ToffeeWeb"
+    },
+    {
+     "title": "Last-minute Everton vs Man City tickets still on sale for next week's Premier League clash",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcFAxakFiZVoyVmMzSnBQQ25HTHMwbHY4bnc5QU8wQmt0X21TMkF6alVjZERRTXBhRFk5OHdKbFNyZnFUMkh3T1pqSmhqU21sQUZja09qRjhOVldGX3JuZndyLUxGeHlrYUpJQVhaVzJRLVJhazIzTGlTRUVnQTYzbFkwSUk2UHlGeTZScHFGeWc4UDRPQ0R3cHk5Zk9nU1AwYmhwa9IBqgFBVV95cUxNdnJUTWxWRVE2YVdEV0JkTU9ORERpM1hiSTc5SmJYenNBaXdBUHhJNU1kaE56UTNDckZtQTdtVFREd3c2WXZBdm5EV1NXWXJMSXRDSWJYanU3OERtd0doSWpLS3ZIT3hKV0l0M3AyN0RvZ3BneDdyMzk2OWkyOW9nMENTOEowNkZLRHJxcUZiVzNsRE9samJiMm42X3ZneFNSNDFMWEVUZkcwUQ?oc=5",
+     "published": "2026-12-23T14:02:00+00:00",
+     "snippet": "Last-minute Everton vs Man City tickets still on sale for next week's Premier League clash Liverpool Echo"
+    },
+    {
+     "title": "Everton vs Sunderland Betting Tips: Prediction & Lineups",
+     "source": "Squawka",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzA2a1BBeFZDd2RiNnUyTjg1Ty1FNkNvRUtMYkVXdnBaQmZidlFKX1o5T1Z0OFFRWi14ZjQ2SEpLdFRlZURMdzM0aE5Tdnlac092UjJhM3hRZjVET0FzWFZpQnZiVy13elA0LV9sWW5XXzg1d2dSTWNSZG9VU0pHNjhSZXNCSzRBZEpfQjJza05aanpTa0JIdkRYQnRXdFZyMjh0SjYwRS1FOHM?oc=5",
+     "published": "2026-12-25T14:05:05+00:00",
+     "snippet": "Everton vs Sunderland Betting Tips: Prediction & Lineups Squawka"
+    },
+    {
+     "title": "Pre-match Everton vs Newcastle, Premier League Round 24",
+     "source": "BeSoccer Livescore",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkNLVWJlUUpLcGloSm1faTlIV2FVUkdYVXFDWVp5WFZsSmRBNnZkS2dCSlhhUzVEajhRem5sMmk2UzVhaUFhQTl2bjkySlBfLVdCSFJmUU9kdTFMSUVJVXNRWUlDSXBrVXhXVUtCOHBEbGZseXJIZjlZUDFjVWw0OERZQTFoQQ?oc=5",
+     "published": "2026-12-24T18:34:38+00:00",
+     "snippet": "Pre-match Everton vs Newcastle, Premier League Round 24 BeSoccer Livescore"
+    }
+   ]
+  },
+  "79": {
+   "name": "Evanilson",
+   "full_name": "Francisco Evanilson de Lima Barbosa",
+   "team": "BOU",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "'Everyone has to be selfless' - Rose and Evanilson have discussed sub reaction",
+     "source": "Bournemouth Echo",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWVETlJRZVZ3RnVwTHRZN3FxdkR1R256ak9peGhNb1dyYk9NOXJWLUpoVGdZY3NpY0NINjNvVGxlUnk1SS1GcDFZTzJJeFJDWnNnUGxKbVRHbjlXODJJRDJWdU5Ta3VJclpUbWoxMVRvaDg4WlVEN0N4UDhzWE5QRDNteC1scEt3VFJWc0hkM1VZenBPaW95THJSRUE5MWxGRXhMRw?oc=5",
+     "published": "2026-12-24T00:00:00+00:00",
+     "snippet": "'Everyone has to be selfless' - Rose and Evanilson have discussed sub reaction Bournemouth Echo"
+    },
+    {
+     "title": "Tottenham vs Bournemouth Betting Tips: Prediction & Lineups",
+     "source": "Squawka",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWFkLVNNNXpUYVMxLUlFT05rR1l1TnhoUHctWjZyRjU5MHllRTBYaktLR1Jfb2N2QTlqWDVDd3NjZTR0MXpUVU1GMHMzb1llWjRJU0o1by01cHFKRU9SVnVnMG1ITVpDTTFoVFBITVU4RUgzX0FkSFAwMWlpQ3lkTVZDN05IMkpTZEpkTDV4azV6UzNQS1RQeFVTZlE4NFlhaEhURVN2SXF1R3MxRVdv?oc=5",
+     "published": "2026-12-25T14:02:46+00:00",
+     "snippet": "Tottenham vs Bournemouth Betting Tips: Prediction & Lineups Squawka"
+    },
+    {
+     "title": "Fantasy Premier League Gameweek 17 preview: Should you sell Tavernier and Evanilson? Who to target from Arsenal",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmtPNmVVbGxUd0t1YTVXaXBLaGpyY2Zma0tHNVdHMm5lSm5XUC0tSTNHTzNQSy1IUnk5U1BOTDEwNlBHQU1kSnR0bmdiSDFsLUJwR0dfUjZvenNkSk1ZdGVSVW5kYm5PRjg3VVBYaGFydl9xdF94UHFyMHFFa2xsaU5xTWFZLXVPT1JTOFBMWlJWVUZwaXJNRWQySktZWFk?oc=5",
+     "published": "2026-12-24T05:20:00+00:00",
+     "snippet": "Fantasy Premier League Gameweek 17 preview: Should you sell Tavernier and Evanilson? Who to target from Arsenal The New York Times"
+    },
+    {
+     "title": "Arsenal gets boost in bid to sign Bournemouth forward",
+     "source": "Just Arsenal News",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2wwRmpVMHVNX2Z2V01FOEthTmxUNTVMZ1ZZcHhWYlpVdGxlYjBmMFVHZXRiZDN6TVlUTWtUSUwxME9RTTUxQlMxYVZnaHBJTFQ2aGJtYkpYNkQtZEszMzNXMTYtZlVIdWl0N0w3Y3o5YkZHUk1JcG4zbzNNUjB0dmZzbFU1U1h6Q0lkUktGNjdCZ9IBlwFBVV95cUxNNHRtWHVVVGVDRVFuMENQRm5IRXpBZUxjbzdYUV9XdXZaT25URWFCVWx5YWNDVEp2ekdfVHNpS080NEtXRjl1S1JHLUJJbzRVc2ttUTBFYnVXMEljdEhpS1JjWDByTGF3ZUhfcUt4X2thWWdBNmZ4UF9hN3ZrRjJmb1kwVnJLUW9yS2NOOG1kSmlIbmt5d3lV?oc=5",
+     "published": "2026-12-22T15:00:00+00:00",
+     "snippet": "Arsenal gets boost in bid to sign Bournemouth forward Just Arsenal News"
+    },
+    {
+     "title": "Tottenham vs Bournemouth Prediction, Stats & Lineups",
+     "source": "Squawka",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUUxWnJ0bkNPdlB0cFhiQ2M0ZkdiVDBWaWtKWmczVGNNNk90ZS1HRGQxRlZrcTRTczlxVUprUUFsWlR3OGthTG5iUmRXcnlIb1J3MmhoODlPci1wRVlnSk8tdDBCR2dzTi1haTAzcm9YSGtXNTVkVGpDTThDdFFlVW5nSXRkNWtyMmtndjdYdGo2ekNjMzh2eDVMakFsNDNCVThEeU5PNURneHVaZmRV?oc=5",
+     "published": "2026-12-25T09:26:15+00:00",
+     "snippet": "Tottenham vs Bournemouth Prediction, Stats & Lineups Squawka"
+    },
+    {
+     "title": "Aston Villa vs Bournemouth Box Score - January 02, 2027 - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0FpdDVmOHByMUg3dDVOektIRGdyWmVqdER2Skp4YW5KSWU1N2lHUlo4Ul8yOENnZUpMTWhzM1VKU3R1Ty01UlBudTZRUktJUzVWZ0Q3VjdOX2d3Q1FldDVhaXlPdWpyWlhuNzR0eUxycjBTTEg1THZ6WVdjRjZwMUFjZTZrRTZ1dUZaRzZhN1hUSWs5S0E?oc=5",
+     "published": "2026-12-24T01:46:17+00:00",
+     "snippet": "Aston Villa vs Bournemouth Box Score - January 02, 2027 - The Athletic The New York Times"
+    }
+   ]
+  },
+  "40": {
+   "name": "Rogers",
+   "full_name": "Morgan Rogers",
+   "team": "CHE",
+   "why": "squad",
+   "fpl_status": "a",
+   "fpl_chance": null,
+   "fpl_news": "",
+   "headlines": [
+    {
+     "title": "Morgan Rogers among Chelsea stars 'not happy with the manager' - pundit",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnFBX2l0VG1VUlh5Ym11V1ZjUW9sN0twQkRnMV90WjlCTkwzN01iYXB4RVVyRHExMlFrd0MxYjdpYlgzUFpKZ0R0Y1lSV1ZBT1FJU3dySXkyWTZDY2FzWlp3cDZlWjJKejV6QlZZQk14N29JM3ZRbjZFcjJqREhFeGhsWmRpaVlIMXA3d0Q2RzhiWDJvemY5aW9fci1ZRXhxZjhyS19GUktPNHJBQy1r?oc=5",
+     "published": "2026-12-23T15:30:00+00:00",
+     "snippet": "Morgan Rogers among Chelsea stars 'not happy with the manager' - pundit Football Insider"
+    },
+    {
+     "title": "Four winners and four losers as Chelsea lose: Morgan Rogers' worst game since leaving Villa",
+     "source": "The Chelsea Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR3ZNQ1FzWDlCMXBmbmRaaGlEVlhQTTZIYXM4RVFMRmxUWC1MTF84c2NBbC1XaHlTblRlMHdnZlMwVHppMmtDSUVQYzg0T0ZiUzlmUUE4ZjlDNFMyYWc1elFQRkFvWXRSVEZVZTJxbjZLX2NVanR3US1xREx5S0Q1cWlPbEJDTk9EMjBMWWI4b09QbkY3QTNWS3ZaM2NSOFh1eUxSSmU3Z2tvTnhjYUZoVERDbzEyck1NS1hxUUpZalpBT0dVWEdfTGFBWUx4bGZtcU1PQXJUdWM?oc=5",
+     "published": "2026-12-22T10:00:00+00:00",
+     "snippet": "Four winners and four losers as Chelsea lose: Morgan Rogers' worst game since leaving Villa The Chelsea Chronicle"
+    },
+    {
+     "title": "'Down to earth' Rogers to get freedom of hometown",
+     "source": "BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MQUtUa3VBbHdfaU9mVzV3M2RLcjB2Y29peGphczdHdXV2SVZiSV9yZ2NmYW5tU3NmMFZMLVhfZDZNc3FfMlJRbUFWdHRyR2NRcEVlSy1SOTN1LW8?oc=5",
+     "published": "2026-12-23T11:18:19+00:00",
+     "snippet": "'Down to earth' Rogers to get freedom of hometown BBC"
+    },
+    {
+     "title": "Palmer 5th, Lewis-Skelly 11th, Ampadu 40th: The 50 most valuable British players in the world",
+     "source": "Transfermarkt",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlcyaVc0ckx1UUxPWmx4UVJ2ejZFQk5BSzRobVhpOEpoWE9LbXd3d1ExNl8wbm00d2FUSmxua2VtUlppN1g4ZDB5UXU0THYtR215MGhmVncxa3BoeERsaTZ0OF9UeGlUTG93RjVucWRJMWdQNjdhWXQ1OERxdHVNMHFlTXN6cnl5WWRIYm5FbG5xQm5wd1liVTZUajZKOElxSEZFUWpGZ3ZtMWh5NFNHVVlfMnhJQ0htbUlJRU9Eem96U3ZNaGhWVTFHc2YwM2M5RTI0Uzln?oc=5",
+     "published": "2026-12-23T08:00:00+00:00",
+     "snippet": "Palmer 5th, Lewis-Skelly 11th, Ampadu 40th: The 50 most valuable British players in the world Transfermarkt"
+    },
+    {
+     "title": "Transfer news LIVE: All the latest moves from the summer window",
+     "source": "The Sun",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVd5SlBoY05CT2ZmYzZFUXpYNWE3MlBDaVNxNy16ZXhMcTY3TXpuZzVoLTk2SjhVdU9fQ0w3WjhVaXVQUTRweUEtTVk3d1dkZFhNbkNIOVV4WTdjWGZockdmSE4xZTFxQ0VhYWhvVFY1RHREMmREWm1oMmU3a1ZrQ2dqMERaVFMydUFHME5qb3ZUTUV0YW1KQzR3NnFrLXpOaE9QUXlGMElNX25j?oc=5",
+     "published": "2026-12-23T08:57:32+00:00",
+     "snippet": "Transfer news LIVE: All the latest moves from the summer window The Sun"
+    },
+    {
+     "title": "Every chant Aston Villa fans brutally mocked Emi Martinez, Morgan Rogers and Chelsea with in 2-0 win",
+     "source": "Football Ground Guide",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPanRWdXVZaGFvY2x1eDJEWHBkaGhyRHpqMVdGRGpsTU1WbVJuZEVJa193RGM1VWpaZG5raUZmbWtER1pldHVMdjZob0tzdjhYaHd1MU82d3A1UkRlRFU4UGJXc08xVHA2eGNLaWR2Q3d3UEticE9KWGgtNEpSU1ZNSkVuNlJabDNJQy16aFZCLVpUYWlhZnpPU0NkNHg5SUFoX25PR1UzLUJEWGJFSmYxY0NzTTBqWXZiUGVpbG1GWG1yVXRFSE5CY2V2V290c3U3ZTNNRTZJUkw?oc=5",
+     "published": "2026-12-22T11:56:48+00:00",
+     "snippet": "Every chant Aston Villa fans brutally mocked Emi Martinez, Morgan Rogers and Chelsea with in 2-0 win Football Ground Guide"
+    }
+   ]
+  }
+ },
+ "clubs": {
+  "ARS": {
+   "name": "Arsenal",
+   "headlines": [
+    {
+     "title": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window",
+     "source": "Sky Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHcxMXZ2Ukd0NE05dGM4U3dwTGpVLS1nS2xpOVdXWjc5RmdqM1YtbkhvRlVPeUFjT3dlSDVYX0NNU25GbzlSYjRFV1ZKcGpHaDNab2YwYV9FTkxyYk5UMW52YWRJV2ZjdmFJRVg1WUdyMjVDREVLVXFXUEgyelpFc3NNanRzaV9PdTVEMmdMMzBSQkdPSnVCQjZPa3FTQU1BS1BiejVMTkRJcG5kOXdoN0pWUFhyVnRhbnNETklLNHhDZC11ejlNc1ZlVHhqd2RIanJZ?oc=5",
+     "published": "2026-12-24T15:53:01+00:00",
+     "snippet": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window Sky Sports"
+    },
+    {
+     "title": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXgzSU5lZHFmZV9keUxGZGh5bWw2clE3NnJDOTEtRlhfM281VVBYREluaWxZSUVDak1ldjBmSmR0bVhCMVVpbjNlSkJCRFB3X1dyUTA1RmtYYkg2LXRPM2dHM0duc0l2SFR2N3BTc1JzUHBpWFFfdHp6LWVHcHUxYnJrRkhMbU1IR3pRbEkzTnM2NDhmZ3hKNXBkZi1iVVM4ZkFUY2JjVTBjLWVRT3lqSXZ2T2x6dF83MW80TQ?oc=5",
+     "published": "2026-12-25T12:20:00+00:00",
+     "snippet": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "Crystal Palace vs Arsenal injury news – 2 out, Saka latest",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CT1UyZWNxV2xydVNuSkFoRkRub1YtdGlmcWdPdWVGR04yZUp3Z3hOWkVmMDdLLXZubkFXcHFKRFFjOGEwU29YbWNJN1pUTEVQYmEyaVhzZlR5QXctV2dEWUR5aFNJUlZhTm4wN1dPRQ?oc=5",
+     "published": "2026-12-25T18:07:00+00:00",
+     "snippet": "Crystal Palace vs Arsenal injury news – 2 out, Saka latest Dave.Sport"
+    },
+    {
+     "title": "PREVIEW | Crystal Palace vs Arsenal: team news, lineups, predictions (Premier League 27/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYldZSkQ4VWoyc3FoaEVNYTRqbkZyUHpPRWtZX0FKS09vWkxwc0RqVTZNU2RGTE1NVEMyWDZXRWRib05NaU5DMlBtSUdUS0I4M01FdkVUVG1CRi11TE83YXZQemhacEJsdzdrX0JQM2JrTmgyNUZidmFZVGEwVHFObkJhVGlpU2J5eEV5QWM0WE1VRVU?oc=5",
+     "published": "2026-12-25T18:00:00+00:00",
+     "snippet": "PREVIEW | Crystal Palace vs Arsenal: team news, lineups, predictions (Premier League 27/12) Yahoo Sports"
+    },
+    {
+     "title": "Arsenal could have £137m added to January transfer budget in major boost for Mikel Arteta",
+     "source": "Football London",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2Y1MTBVd2J5UFNyWjlzcG9MZXhVckR0MTUyVVhoZFdjblBSME5xZVh1Zmc0Y0x6LU42MklYc1RhbVVuemE5VUN2TV9JaUR0SE5vbm1tNlpzS0N4OVItREs5LXRtN1FWM0Y0UzFuUnJDWklxQkNfTU5KRjdNcGtyM1E1NEVlLXdENWxYWHdnaENOOEc2dW1fc3F30gGfAUFVX3lxTFBqYWxvMW5NaFBGZy1sSDFibGlBUTZmVXBmdFh1MVI4eWtVTVZjZXltY0ZzWmZ6eGliUnNHc0tGejdMcC0yUm5tUmsxODJ2czlISnI3R2J0NnlOZ2VmTlJNdGdjbUxyblFRaFZyUHhqNnhRdms3Y3lRVFJHT2J1RHVqWXp5NmJoeG53cWlrZl9YQk9MbGJEeUVvRHRsYUpiVQ?oc=5",
+     "published": "2026-12-25T12:03:27+00:00",
+     "snippet": "Arsenal could have £137m added to January transfer budget in major boost for Mikel Arteta Football London"
+    },
+    {
+     "title": "Arsenal's first January transfer 'decided' after Antonio Nusa agreement struck",
+     "source": "Daily Express",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTNtSXdkQXVqMkI2WUh1WU5mREZ1Y1VrSEFlcVVVU1NKQkQ5RS1WUkloeVJCQTR3bVV6VGd1TXZpa2k3TkZMYXc5Qlo3NGh2aWVxLWVqdkNZbWJ6LXI2N25ab0NNdjE0c3paUkNxR3M4NV9TdXdkZ0hkemVvWHpEZG5NVXB0SmFiNFFR0gGQAUFVX3lxTFAzYXJuRm5UVURfci1lOU5qR2s1RHB6OXlKRzdtV2dNY2dUS05iVEctOWZxZkw4WGljVUxULV9PUld5VWl4bWRfYlhnaEQ5V1E2NkpwRlQ1ZnlNLW1WQ2dpalI0a0JicVVzU1loaEtxYWNwQ2NUUVc0X05WWE9zOGwwQTRLZ2pXQ0pJZkw0RzZrUw?oc=5",
+     "published": "2026-12-25T16:30:00+00:00",
+     "snippet": "Arsenal's first January transfer 'decided' after Antonio Nusa agreement struck Daily Express"
+    }
+   ]
+  },
+  "AVL": {
+   "name": "Aston Villa",
+   "headlines": [
+    {
+     "title": "Team news for Leeds encounter",
+     "source": "Aston Villa",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmtvSmpqM0xoLTNrMUxLZmtLTTF5S3QxSTN5cFBOVzdQc09uLVpYR3pHQko5Z2VwZXZrODRTaGh6bTJPVkNXbzhIc1F3QmpOSnhYVEF4aFd0aTRkZEdzN3ZlUEhjVFBSajRGSU51S1U4SDRvWlZtZTJPWnQzY1hWSzRJazhqbTE3VHNNOQ?oc=5",
+     "published": "2026-12-24T13:38:19+00:00",
+     "snippet": "Team news for Leeds encounter Aston Villa"
+    },
+    {
+     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
+     "source": "Leeds United",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFZenFUNUhucUpTMFhfWWZVUWYyeEhTSENFVW9POUdqdmFmbng1ZUZNVHV0RDZyOXhzSVMtRGN0NTg5Z01tak0tUnVvZjBQbjZEVnFNb21DZ1doVVROeTh5TVFoX09GN1M5clRrV2kyMngtUGVYV3FVbTRiS2xwVHpEVjhiN0R5SVVrelVFSXVFb25qMUI0eUVlMWpVUEt5T2RoTGphZ3k4QVdkWU1UZ2FjUWFtZw?oc=5",
+     "published": "2026-12-23T17:46:42+00:00",
+     "snippet": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know Leeds United"
+    },
+    {
+     "title": "Team News: Aston Villa vs. Leeds injury, suspension list, predicted XIs",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVTBkWGlRWW1KaVFBSjZjYlBlTzhXM2xzVHdNM3JrQXhfMC1pbE1EV1Jjd2x6Vzd2MTBqTFhTc05xXzVMMVFablRrdHA2U3BDZXdtSTQzNUl6Y3dmVFlSU1ZXUlZQUGVPd1BWcHV6TFJ6U1NEVGdDUGRRUWM0cTJpTm5LSVFVV2toMnhpU2dxcVIyMTNpMlM5Rm95ampPUzM0TUVjSFR5bWJSaUtVa0JkMEFpWGpBMEwxaEltY29MT0F6MGhxVGRub1NteXY0Slk1djM2WkRKZFE?oc=5",
+     "published": "2026-12-25T12:30:00+00:00",
+     "snippet": "Team News: Aston Villa vs. Leeds injury, suspension list, predicted XIs Sports Mole"
+    },
+    {
+     "title": "‘Too close to call’, ‘Tough one’: Sutton & Shearer agree on Villa v Leeds predictions",
+     "source": "Yorkshire Evening Post",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS1ZNNkZOQ3BlSHBHV0lzM1h1VS1iYWwzdUUtWEladTB5UVp0dUJ1QzdKS3VJR3dnNmhNLVpGd3FFM0dFWXp3QVlXNWJwSzQ5YW1BaWpXR05ySjFubXVmTkF5cmtPQzYxM1BMNTByYkJxd1EzMWlBaEhEX25FajlWTmVpbXpmZFVCbzF4T244N0ptYVFtNUdjUndza0hkTFh5UTFnUGdlRTB5RTBCTC02VGtBMU1KSVoybDZ1SlpSamc2SGdtUFZmVFlUN2ZGT2pvdWVr?oc=5",
+     "published": "2026-12-25T15:59:00+00:00",
+     "snippet": "‘Too close to call’, ‘Tough one’: Sutton & Shearer agree on Villa v Leeds predictions Yorkshire Evening Post"
+    },
+    {
+     "title": "Buendía signs new contract",
+     "source": "Aston Villa",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUZvcEZxbFB0d2pCRmdtQXVIXzh1MmpEcFlrT3pUVTB6NDU5bzR5eGMxRkRBTl96OGNpVXQ0c0JIMThDSkNCSmpvaEZ3Tld1OFRjc1kyYUEyVko4VklTRGJQOVgyN3oxbkhaSy1ON3duQUJ4YTB5Rm0xdUEyWW5acjdjZw?oc=5",
+     "published": "2026-12-25T10:25:30+00:00",
+     "snippet": "Buendía signs new contract Aston Villa"
+    },
+    {
+     "title": "Aston Villa News: Emery Villa Park Rallying Cry Before Leeds",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTHgwYmJmbFRzcUdST1h0V0V3M0tvbGJEQW9mUDNtZE4xMnB4S2tRTjVJUFJMb2trVW9waHRvVzVGUXNDbXgtdGZQNHkyeWl5elo0WXZ6bVhvX0pvc2ZrU2NxTy1VZ2RnMDdvQTJ2b2dfNnFE?oc=5",
+     "published": "2026-12-25T13:22:00+00:00",
+     "snippet": "Aston Villa News: Emery Villa Park Rallying Cry Before Leeds Dave.Sport"
+    }
+   ]
+  },
+  "BOU": {
+   "name": "Bournemouth",
+   "headlines": [
+    {
+     "title": "Spurs vs AFC Bournemouth | How to watch, team news, kit colours, key information",
+     "source": "Tottenham Hotspur",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkt4NDhOcG5yQ21WZGhieTF3Qm1SUE11VlhLb1ZoZ3IzWEkxOENZLW5wb19DQlBhcklsSThRcy1IdFZSLU53VEdFN185RHNvUm0yeXBtcGwtSkZmTzJ6dENaYWhabFgzeTlyaWJQTlBrcEVST1JMRERLYnNtWWdMUGtzZjVGZFhvTENfZXp5MEJVektHalROUWpRbHhsdUZ2RFBTS1dtVEJ0eEF1eU5DVG15RTVCUDJvUlhJTHhR?oc=5",
+     "published": "2026-12-24T19:50:00+00:00",
+     "snippet": "Spurs vs AFC Bournemouth | How to watch, team news, kit colours, key information Tottenham Hotspur"
+    },
+    {
+     "title": "Preview: Tottenham Hotspur vs. Bournemouth - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFQtSFh5eXFjemtuNW1DdTRERU5uZzhLdUxyTDl4dUZiNG9qQWpjT2Vxd0RNUVJLcklVVURRcGNlNkZhRnRRVDdoeXRWZ0tkMS00V044YVA0ckJuTDNfakdmTFZWYTRaQzZXQnRfQ1NDSXFna0NaRERhNVF2d3lseHBzQ3JBNnF4akl6eEpFU05FS0hnV2pZbi1Rdk84d1ZteGNUdEtYRlc4RHBLbmgyY1ZBbw?oc=5",
+     "published": "2026-12-24T13:26:52+00:00",
+     "snippet": "Preview: Tottenham Hotspur vs. Bournemouth - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "Tottenham XI vs Bournemouth: Confirmed team news, predicted lineup and injury latest for Premier League",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTU96SkpHX2JEOXhrcmpHUjRvTUJzNzBqVEhNWkJvbG9mSC1tMWp6SjAwQ281OVIwMnZkNHM2MHVGN20zcnFRRnhsWWdIUFVERDY2VHN3UDB1dmJFblpIMmIzdFBjUGpuNlRNZFhWVExlN2I2aEFTZThHeXFyVmxDc0p6NjVSSFp1blU3ZlpTLXRaRWNWRTV0NFhuQWhqRU5WREhuMlpKcFprTGU3UzZKNU5lbEt3Z0o0VmxoaUdiXzZPRmRDbWxZMDZlaEYtOVItZlZoNTN2bTBtX3NDVTFzMi1SRQ?oc=5",
+     "published": "2026-12-22T18:30:03+00:00",
+     "snippet": "Tottenham XI vs Bournemouth: Confirmed team news, predicted lineup and injury latest for Premier League London Evening Standard"
+    },
+    {
+     "title": "Tottenham Hotspur vs AFC Bournemouth Betting Preview, Tips, Predictions & Odds",
+     "source": "Compare.bet",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6OVpPTjh2U1EwS2JKZ0JRdTFONk5fTUVQTVAwb3BCQ1ZjQlFhUTVaYTVNQWQxbzl4bnN5Ym1QS2E1NTZzMFM3ZU9jazZGdzJSaEQ3ck5fMmpnSHZRTjlfcHRYQ2czUzNzU2NTamFB?oc=5",
+     "published": "2026-12-25T17:21:03+00:00",
+     "snippet": "Tottenham Hotspur vs AFC Bournemouth Betting Preview, Tips, Predictions & Odds Compare.bet"
+    },
+    {
+     "title": "Tottenham vs Bournemouth Betting Tips: Prediction & Lineups",
+     "source": "Squawka",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWFkLVNNNXpUYVMxLUlFT05rR1l1TnhoUHctWjZyRjU5MHllRTBYaktLR1Jfb2N2QTlqWDVDd3NjZTR0MXpUVU1GMHMzb1llWjRJU0o1by01cHFKRU9SVnVnMG1ITVpDTTFoVFBITVU4RUgzX0FkSFAwMWlpQ3lkTVZDN05IMkpTZEpkTDV4azV6UzNQS1RQeFVTZlE4NFlhaEhURVN2SXF1R3MxRVdv?oc=5",
+     "published": "2026-12-25T14:02:46+00:00",
+     "snippet": "Tottenham vs Bournemouth Betting Tips: Prediction & Lineups Squawka"
+    },
+    {
+     "title": "Rose demands ruthlessness in both boxes from Cherries team to turn form",
+     "source": "Bournemouth Echo",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkRjamM2dDRvWnl1YkNBX2RWVVdRVDlKR3hSWjBJYjI4MFZtMFU2R19zUEpLTjJHQkVDYXVzVERWT2JzX3JGZDlORVN4VV9VbjhqNmRfckp4ZFF6Vml1TDNzYnU1NjZKR0wyOGh1dDVOcTlrNkI5MHVveWdWT2hFTDBNR2lrdFMwTmtDbnlBUjNQUXA5YjdiQ09iamE1RWhkMG5MbG45eGdfcFhR?oc=5",
+     "published": "2026-12-26T00:00:00+00:00",
+     "snippet": "Rose demands ruthlessness in both boxes from Cherries team to turn form Bournemouth Echo"
+    }
+   ]
+  },
+  "BRE": {
+   "name": "Brentford",
+   "headlines": [
+    {
+     "title": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSF9uWEN6RlJmMWFpY25ramdtVzlpcTdkMkhHX0tiU0tzUUdCTlZaY0tiREY2VVZzcmhmdEVyMUZwOG1IY3JhY3g2MWxmd1JMdHpueDJzeXV6Z2YwT0pIZS1OTG8tbm9ITFA2ZnZuVDVUYnZpR3hVM2FXVTNOSGZUUVN5RjdGS2g4RllLSDUtcWQxYjdwZVQwelVRdlZmNEhNTmtKNWlGNmpJSGJmMERUV2IzMEZ1N0lscXc?oc=5",
+     "published": "2026-12-23T14:35:45+00:00",
+     "snippet": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension Brentford FC"
+    },
+    {
+     "title": "Aluko: It Will Be My Team Against Brentford - Ipswich Town News",
+     "source": "TWTD",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2t3eFZqZlg3eF8walhocFBZVS1QXzAwS0IzMWhIb2VOLWxqeGFRTVllenJYV0cyT0FaRV9PcVRiRk1uTEVGZjcza2doNmRGNnZ2R0plNGtRVFZ3aTNtekEtb3JTdVd2bGRjaGpWLTF1dEh5dG1zVjZfdHFrV3ljZi1HbUEzX0NPbU9wT2pqQkI0T0E?oc=5",
+     "published": "2026-12-25T22:15:40+00:00",
+     "snippet": "Aluko: It Will Be My Team Against Brentford - Ipswich Town News TWTD"
+    },
+    {
+     "title": "Brentford make Schade transfer decision as contract talks stall",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSENNNWx2MG92VVk2OC11SnN3bXBiRnVSSGl1VmJic3Y1ZnhzUlFmbnlrOVBJRmstUVRLanpReGx6a2NJdUNRajlVVG1tWUxIaE5hZHFLWDh3Ui1Od0NMMnh1VWJjOTRFeDljVEV5NHFaUHF4cGV0bnlEUGxyelVGLUJIUlNkSll1N3ZEZFd6Z0pVZFk?oc=5",
+     "published": "2026-12-24T22:24:57+00:00",
+     "snippet": "Brentford make Schade transfer decision as contract talks stall London Evening Standard"
+    },
+    {
+     "title": "Ipswich Town v Brentford - match preview, kick-off time and more",
+     "source": "Brentford FC",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2tMOW90WjBhN3pLc0R1cTd0YlVJUlBGbEZKV0IyZlRKQmdtYlBGRHI5elVzV2FDUjVxUVQ3Mm1GaWZfMGUzdUFnUmUzMGpZaW1uaFZVR0NOSEhGTm1LaHphZWhheUdnNGQ3dlpHQWl3R2Q4eGtwa09jTmRsbk5nbWlBZFgxRjMxdmdVV1Rha0N1SXNXS1N6SGk2ek11V2dudGV3?oc=5",
+     "published": "2026-12-23T15:10:45+00:00",
+     "snippet": "Ipswich Town v Brentford - match preview, kick-off time and more Brentford FC"
+    },
+    {
+     "title": "Scout Selection: Best Fantasy team for Gameweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5",
+     "published": "2026-12-26T00:11:21+00:00",
+     "snippet": "Scout Selection: Best Fantasy team for Gameweek 17 Premier League"
+    },
+    {
+     "title": "Ipswich vs Brentford: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSm9GOHVYcWRSWi1IQmsyd2FSVzVJQW5WZzRjckxKMnNpUUpxbmpMTW1ETzFYY09NNHUxeGZqZG9DRV8zWHBDZnJ4eFJvcEdZWXpYbll4eGpWOTh4NFIzMnVtRzVCcVdGb1pfRnJ6VlVMOVgtY0tSdmlFX0JhbnVOQ3RPUzY4UVJPOE8yeUJCMmFsZi1kTFpicUNLTllMRjZITDNnSWlWM3pWMTd5al9F?oc=5",
+     "published": "2026-12-25T15:25:08+00:00",
+     "snippet": "Ipswich vs Brentford: Where to Watch, TV Channel, Live Stream and Kick-off Time Goal.com"
+    }
+   ]
+  },
+  "BHA": {
+   "name": "Brighton",
+   "headlines": [
+    {
+     "title": "Team News: Fulham vs. Brighton & Hove Albion injury, suspension list, predicted XIs",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQi1RajZONjU1cXl6NVBaRkl3TkdLS2Fmak9YUWRseUhiNkRPX1RKQTUzMkxfcElJSTdpNUQxN3BKYTRVWFpvZ2J6ZExTUVE4QkRZT0VoeVFfMjkyTERTLVVReU03aEc3UC1xTWV3QkM1QzM5NWZCZkhOSXpnclpoWGxVX2RUT3V2ZVdHZ0FuRUF4VldYTGd0YUZSTTVIQTRTaExWM3hfdFlmWjZFYjUtNEJITUllYWVXbXF0NGp6QVpIZ0I4TzlRWFNQZHZmaW8?oc=5",
+     "published": "2026-12-25T15:00:00+00:00",
+     "snippet": "Team News: Fulham vs. Brighton & Hove Albion injury, suspension list, predicted XIs Sports Mole"
+    },
+    {
+     "title": "Fulham vs Brighton & Hove Albion Betting Preview, Tips, Predictions & Odds",
+     "source": "Compare.bet",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jSU85OTZtTlNXV0VVYy1PV21uVnBlZi1KTzg5dWJaYWFWY0xFWHFjT0VEUlpQQzBsQ3BJY0Yxc09uazZ2bHZPQlFxcmx6MFdxaGFLS3FjRXQ5MmVpZ1k2NXhNdEl1RXloeEZR?oc=5",
+     "published": "2026-12-25T17:20:59+00:00",
+     "snippet": "Fulham vs Brighton & Hove Albion Betting Preview, Tips, Predictions & Odds Compare.bet"
+    },
+    {
+     "title": "Fulham vs Brighton: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjVLa2hGU0xZZHotQTMwQ2F2UEJ1dG5JS0tyOXZaYzFxZmM2N0ZVMXRWcjhTd05uVXhDVEVNUmFZNHQxVE1jZ3l6VzBKak9lQ1d2REJKelk1bGxQRkVTOVdTR3BmZWF1R2FpUVJEVzNGMnBtNW45UGM5cE5tUDlSOTRHZHlsTm9jTy1XM053dnJoVGVHRHNqVk53SkF1b1BBeDRmT0RLZ2YyTmEwbXhkZUh1RzQ5SHM?oc=5",
+     "published": "2026-12-25T15:25:25+00:00",
+     "snippet": "Fulham vs Brighton: Where to Watch, Live Stream, TV Channel and Kick-off Time Goal.com"
+    },
+    {
+     "title": "Brighton transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+     "source": "Sky Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdlVzNlVtMC05LXpTOVZIZldVUnpwalhTSkZqRFRvS1FCdU5jb1VfaERoZmxHTUlRSndjMW1LaXlScmtDYUhGdHlkMlBZR3ltQVFFLXM3dXQtZElDWDZRLTZkYThuTTMydVBYWXdGLTQ4eVFGeGFHdTFmOXY4MnlCbVNLdFpEc3dkUXdnOWVZZUh0TW9TaDg5VXA4VFBXaVQyTVR0cU1hbXFNTGlfQVhqMVVTemlnRm5peFotYkVWSEFReW1FS3N1eWFUNUQ1eFJjUHBr?oc=5",
+     "published": "2026-12-23T15:00:14+00:00",
+     "snippet": "Brighton transfers, latest news, rumours and gossip: Live updates, goals and highlights Sky Sports"
+    },
+    {
+     "title": "Pre-Brighton Press Conference",
+     "source": "Fulham FC",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUm1xb3Z5eWNCNS10UFZzWFpHNlhWWTd6NEhhWldpTUpoOU1URk52dE1rX19nWjZJdzg4bUM5V283YlNzX196WHJtWHdQMmVWTHNhaXd3ckhFUTFaaW5lX2g4YjZPQVREYUljMFpFdk02MXRZd2JXOXJTUDVZLXVCMUZnSQ?oc=5",
+     "published": "2026-12-23T21:11:47+00:00",
+     "snippet": "Pre-Brighton Press Conference Fulham FC"
+    },
+    {
+     "title": "Match report: United Women 1 Brighton 1",
+     "source": "Manchester United",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIbkR3Q2lCVEdubkNfV2VlRGZ1NVFlSmIybi15NVFiVUU1QjVId2tYam81ejJmc0k3YzEzWnF6LVBtWUt3TENwalhkVEwtQTFwUnhQb19jQ0I3ckVlOHh6eVpJMjB1SE9pazlkMDBLczR6LVFYRUgxMg?oc=5",
+     "published": "2026-12-25T04:17:03+00:00",
+     "snippet": "Match report: United Women 1 Brighton 1 Manchester United"
+    }
+   ]
+  },
+  "CHE": {
+   "name": "Chelsea",
+   "headlines": [
+    {
+     "title": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site",
+     "source": "Chelsea Football Club",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXNPTFdORm92dHp5OE4xemxPb1B1QWtTN0RRdGs5Tm00NmtoWGtQYldCMnJNQlpUa0I4TDhwbXlOc2gtd040NkVwV2RJRjBWQzZZTkdPOWhyYTVqUHY0cVFWWWxPNm5kY3haWFprMmRXckFTWWhrajdjamUyZjFhNm9PcDlYbXM5T3ZWZi1SQkE4WElDVk1Jdw?oc=5",
+     "published": "2026-12-23T14:10:00+00:00",
+     "snippet": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site Chelsea Football Club"
+    },
+    {
+     "title": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWUtuTlctUUxibFd4ZS1lRF8tZ21udWp4a25kVkpSblIzaXJDd1o2TEUyaDZEa0hqeTdkdXhIUTdlb09ocGJlRExxYzJZdUJPR29XT2N6QjFJbnFhWGpZM2o5NHVVX3lLTDAtQVN0ZDc5V3E0Q0VwQlhvT09CZHlUSHVTMkdDMW14S21sZVZEcmx5OGRDdXFDSzhia0Q3NUs3UVBXUDB2R25NMTVLS0wzQ1hBRnVBZnVUWUFrRHJvYXFOTzBsV0d4TDlVV3dBcEwwWVBtRA?oc=5",
+     "published": "2026-12-25T22:36:27+00:00",
+     "snippet": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "PREVIEW | Coventry City vs Chelsea: team news, lineups, predictions (Premier League 27/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGRzVVYxYVhCVDg2ajhtMmJZVTdGSHU4T2tpaFhKVkNCek8tVzlEeHdyb3ZrLWMzZlpmX2Nwckt1d00xbW9oZ2xhX29CeDVPM2lrbGpYUGFMM3lNTWtFcmpoYUh4MVJpNW85OEdpVmF6OWFPeGtURGJzRFhObzV3RWNIZ2ZScUJfeHZ5LXdMN29UUQ?oc=5",
+     "published": "2026-12-25T13:00:00+00:00",
+     "snippet": "PREVIEW | Coventry City vs Chelsea: team news, lineups, predictions (Premier League 27/12) Yahoo Sports"
+    },
+    {
+     "title": "Chelsea XI vs Coventry: Confirmed team news and predicted lineup",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUVpEcUpIRTJtdWkxODhKVlc2bzI3S0xSLWxZQWpDSno5ZVgzQnFFVTRzMVZYc1NicGRzdDdPaDEyRW1KNHVrRVVLQmhiNUtLM3NER1BZSWhWWHJxS1kzdXFFYlJReGVia2RGaVNHRDQtZE9yNGxyaFRjY3drWDlQNTlJdk1RNTdpQ1E5eW92a25ZaFpQMVVscVU2MDQzSFoySndzWnpxTkw3anhjT0l3Q2hwcWxFX3pWQTV2cjlnY0hJR1M5MnpzYzZESjFjWDJjZk56SjZnWXp4WmRyV3VPQnMxOHd0SkE?oc=5",
+     "published": "2026-12-23T15:19:39+00:00",
+     "snippet": "Chelsea XI vs Coventry: Confirmed team news and predicted lineup London Evening Standard"
+    },
+    {
+     "title": "A Christmas Day message to Chelsea supporters from Xabi Alonso | News | Official Site",
+     "source": "Chelsea Football Club",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTZkNWo4NTZrMm5HU0h2UTdGSlZTdjBtUURNc3F3MDJvVEpPb0ZoZ1AtNFh0MFRDSnFCclpWNjZpQnFfWGx2R08zMHJCRnhWY0NiaFBtQU1UNmlYZE5CbkZWVmhqUmIzMTNXQzJ6dUYyV3Y0X3RUVGw3dzJXQnVUYzhLYTlfN1NJaDk2dTA5RDR0UGcyNEtRUXFUQUpfZ3ZuQzFkX0tXUQ?oc=5",
+     "published": "2026-12-25T06:02:48+00:00",
+     "snippet": "A Christmas Day message to Chelsea supporters from Xabi Alonso | News | Official Site Chelsea Football Club"
+    },
+    {
+     "title": "Alonso: Chelsea ready to move forward as Coventry await | News | Official Site",
+     "source": "Chelsea Football Club",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVpoLV80dWlabmlRdGpCVHBOS2wwVFBsSkRGSmVfakFjQS12YjlqR0IxS0RvZW02NmRqRGRXZ1NkbzFuNzdXb0dfTzZ5bVJuSnl2VmdWRlBvVHl4bm4xR21vUFZZRHpnWHZLUlJxUkY5UGJ6amdGOVJkZmd3SThTY000SGRjNGNIUkF2a0gyLWZfTWdZekxOYTFUQWI?oc=5",
+     "published": "2026-12-23T16:45:00+00:00",
+     "snippet": "Alonso: Chelsea ready to move forward as Coventry await | News | Official Site Chelsea Football Club"
+    }
+   ]
+  },
+  "EVE": {
+   "name": "Everton",
+   "headlines": [
+    {
+     "title": "Garner Misses Out As Everton Team News Revealed",
+     "source": "Everton FC",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSk5hU0Vlc09EbnlKOWppM1Uxd2N5MFBsbldRcngxSkM3MjdlSVlhaXNSWWdodnV1bjZpdjdrNF9rQUZZdk9zZjJTTGFqVDJ3YnBVRTE5a3lPVkwzaUEyNXpJVXNaSjZscGpTSHR3aXJ2MW5JOTFNaHFobDVPdmIxVmZwcWZZY0dIOE9peEJXQ0lhWW9pa0FwMVpNNkxhNjYyZzlYa01OQU9iVEdWdV8yd1JrSkFZVlk4?oc=5",
+     "published": "2026-12-24T10:22:36+00:00",
+     "snippet": "Garner Misses Out As Everton Team News Revealed Everton FC"
+    },
+    {
+     "title": "Team News: Everton vs. Sunderland injury, suspension list, predicted XIs",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkhfaTVKeTNVb1JnZ1hQWVNZc2ItNFZkM2NmZFRkTEcxaEc5cDNJQnRMT0wyQ24wdWlkMktEd2NCYzJZektzUDVlbkVGNm9TaVJpVW55S0Q3dG1reHNES0I3X3FEUENyTEk4SE1fc0ZDWGI5ZEJKN3hieTV2Q0ZpNER2YlpTbTJOclhmMDJ2SjRUYkhFbmZZUEFaZVpmaFBQMkdneEQ2LWhIbHJQMks4N25OUXd2RG1yWVctQUdSZWl0a01TelRJTGV4OU5ENFktOE1CVw?oc=5",
+     "published": "2026-12-25T15:00:00+00:00",
+     "snippet": "Team News: Everton vs. Sunderland injury, suspension list, predicted XIs Sports Mole"
+    },
+    {
+     "title": "Everton vs Sunderland – Match preview and team news",
+     "source": "ToffeeWeb",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWhvclVmWFI4QkdwdkVXTlNsQndWeHhuREUwUzRydjNQQmJoSDA3bExBOURWMzRMbm1ybmtSMUhyWE5NTk5yZW5yT1VtYlVzemhIX1BqbF9rZHpiVWRBQ0Z1UlVJcmU0aHNfZnFINnVNQkFwMGFoQUhabXYxNEd6ZHVhT1RUU09TTFNKS1U2THlPTWNMZW5jZFVR?oc=5",
+     "published": "2026-12-25T15:28:05+00:00",
+     "snippet": "Everton vs Sunderland – Match preview and team news ToffeeWeb"
+    },
+    {
+     "title": "Everton News: Moyes on Medical Team, Barry and Sunderland",
+     "source": "Dave.Sport",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wLWJVNjlkMmI2ZWllRGVUU2ltcG9RQ2tNZEljT205XzhRM1VXTzg2ZTFzM2xzVl91SHlPc0E5VElPLVVuYUZOOGVPVDgyUzJJaDJZN1JmZEtja0VQbmlub1RkVmVCT2x0cVhTZ2Vkbw?oc=5",
+     "published": "2026-12-25T11:54:00+00:00",
+     "snippet": "Everton News: Moyes on Medical Team, Barry and Sunderland Dave.Sport"
+    },
+    {
+     "title": "Friday’s Everton News: Boxing Day team news, Suarez bid rejected",
+     "source": "Royal Blue Mersey",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1d3N2h3QjFRUVpXbkJZM1lQYjVfOUNZVVBESllrd2tjcnIzMzlEbnd1Y0RMRUhOaTY4OGhyRmZ6STAyeVJDU0o4MXl2R2xlTXJDME5wclNLcWtXSzI0YVdRV2xEUGU2UG5SUU1iRTRVYlBfbVRwRU9sNENhZ1hDVUlOSW1WMi1uUTd0aER2bFFwUGp0bEZFdWhiNVB5UWRCamRnOVVnZmlZSTA?oc=5",
+     "published": "2026-12-25T08:19:34+00:00",
+     "snippet": "Friday’s Everton News: Boxing Day team news, Suarez bid rejected Royal Blue Mersey"
+    },
+    {
+     "title": "12 players could miss Everton vs Sunderland as 'significant' new injury confirmed",
+     "source": "Liverpool Echo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVVXdVk5ODBnUW45Wm9PalVjMVgyRXVPQnBxMmllY2xHal9jeXc4X1NIX3JBbkpjY1ptZ1R2YzBiTGdoV1lYblhXbi1sUFdBZFpuLWVqZklGUXI5SmxWbEMyU3FCTEhVa3h6VGoxUWVHM3lUanFGazFrcDJ3cVJsTEJCeFdYdGhSMmhUb3h4RkRWRWdWR05wbTg1bzBjREI40gGmAUFVX3lxTE93Z282TnNoYXg5WFJtNGdlTUlBR0RqSGhvaGwxRVltNlVObWs5dEtyVzhmZHBWRXBPVmZaUDRyeXF5ZS1ad1ZfOVVoZ3ZUZEhvelN2OGVsM1BlN25PVVMxLW8zdmM3aFAtQXRQVS1UQjZUY0JiUm5qWmV2SS1aTTFIT1BjRWp4S09BYjhXdzB6Q1JNVE1WT0tjS3ZvR1M1R3hrZEdXWUE?oc=5",
+     "published": "2026-12-24T15:36:11+00:00",
+     "snippet": "12 players could miss Everton vs Sunderland as 'significant' new injury confirmed Liverpool Echo"
+    }
+   ]
+  },
+  "LEE": {
+   "name": "Leeds",
+   "headlines": [
+    {
+     "title": "Team news for Leeds encounter",
+     "source": "Aston Villa",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmtvSmpqM0xoLTNrMUxLZmtLTTF5S3QxSTN5cFBOVzdQc09uLVpYR3pHQko5Z2VwZXZrODRTaGh6bTJPVkNXbzhIc1F3QmpOSnhYVEF4aFd0aTRkZEdzN3ZlUEhjVFBSajRGSU51S1U4SDRvWlZtZTJPWnQzY1hWSzRJazhqbTE3VHNNOQ?oc=5",
+     "published": "2026-12-24T13:38:19+00:00",
+     "snippet": "Team news for Leeds encounter Aston Villa"
+    },
+    {
+     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
+     "source": "Leeds United",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFZenFUNUhucUpTMFhfWWZVUWYyeEhTSENFVW9POUdqdmFmbng1ZUZNVHV0RDZyOXhzSVMtRGN0NTg5Z01tak0tUnVvZjBQbjZEVnFNb21DZ1doVVROeTh5TVFoX09GN1M5clRrV2kyMngtUGVYV3FVbTRiS2xwVHpEVjhiN0R5SVVrelVFSXVFb25qMUI0eUVlMWpVUEt5T2RoTGphZ3k4QVdkWU1UZ2FjUWFtZw?oc=5",
+     "published": "2026-12-23T17:46:42+00:00",
+     "snippet": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know Leeds United"
+    },
+    {
+     "title": "‘Too close to call’, ‘Tough one’: Sutton & Shearer agree on Villa v Leeds predictions",
+     "source": "Yorkshire Evening Post",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS1ZNNkZOQ3BlSHBHV0lzM1h1VS1iYWwzdUUtWEladTB5UVp0dUJ1QzdKS3VJR3dnNmhNLVpGd3FFM0dFWXp3QVlXNWJwSzQ5YW1BaWpXR05ySjFubXVmTkF5cmtPQzYxM1BMNTByYkJxd1EzMWlBaEhEX25FajlWTmVpbXpmZFVCbzF4T244N0ptYVFtNUdjUndza0hkTFh5UTFnUGdlRTB5RTBCTC02VGtBMU1KSVoybDZ1SlpSamc2SGdtUFZmVFlUN2ZGT2pvdWVr?oc=5",
+     "published": "2026-12-25T15:59:00+00:00",
+     "snippet": "‘Too close to call’, ‘Tough one’: Sutton & Shearer agree on Villa v Leeds predictions Yorkshire Evening Post"
+    },
+    {
+     "title": "Stefan Borson shares promising Leeds investment verdict amid '£20m' reveal",
+     "source": "Football Insider",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2FvZTd0VFdRTmJZUnpXQlBaRERHNDVBeFhOcjVvbk1UZXg1U3RWcnM0OHdhMnlXYS1vVlpLUS1IbURRc0M0V3FIR3NxLWZwT2g0UmRhSnJVMWhXYjFsUnE4MFJGX25JV2NLWHhZTUV1VU9nc3lrWlo0QVkxY3ZvWkNtcU9fSWtKdGt1REVhaVZFaVNIU1lzZGNqR3RwYndWZmRSVFhzYnJQY0dVR1E5ZS15WWpmTXBZckpz?oc=5",
+     "published": "2026-12-25T18:00:00+00:00",
+     "snippet": "Stefan Borson shares promising Leeds investment verdict amid '£20m' reveal Football Insider"
+    },
+    {
+     "title": "The key TV and streaming details ahead of Aston Villa v Leeds United",
+     "source": "Yorkshire Post",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEhUNUYwU3diT0ttdEFtQVhpbUhZQTROdWwyeklhR0YtY2puMHZLVVQ5eUVnVURMcVpPYS1JTXlYdk9DQWpKNmRGUDM5Zk5TbWR2R2IzNDBkb2hoNHJfSkZXUkRDOVVGd21UNVRqS1cxa1czaVFIRTFzNmFIV1gyRWhWa1l1a3pQcjRlQjVZdE1JSEdYMXZKSXRiSGo4amVGQm5PU3VQai1LYjBDY1hkVkNPaFVyZw?oc=5",
+     "published": "2026-12-25T12:00:00+00:00",
+     "snippet": "The key TV and streaming details ahead of Aston Villa v Leeds United Yorkshire Post"
+    },
+    {
+     "title": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjBWVFh3azZLVDJRMTJCNVpQVlpHNC1pNzNkZlJOX3UtSExySmZDczdnY2ttdDkyT2t1eGJiSUxaWjJaTzgyS3M4N0p1R0tUN2Z5OHFYREVhRWRfWEozTjMwYkgwZDdpblZpLWk5YldxWnlaVkRfckl3WWVqLXhxUTVJdzMyWjh4RHJWQ0EtbnpqWjNuRElna1QxU3RGYi1fYXIwTXg5eHo1SGpTd1hoaWxRNTJYRkhjcTU4?oc=5",
+     "published": "2026-12-24T17:55:10+00:00",
+     "snippet": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups Sports Mole"
+    }
+   ]
+  },
+  "LIV": {
+   "name": "Liverpool",
+   "headlines": [
+    {
+     "title": "Hull City v Liverpool: Team news",
+     "source": "Liverpool FC",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUs0R1hMS2l0RFREaExURk82cTR6LUVDQlgzMF8xUVJ4X3hxek1pLVpqdnJqS0Ric2ZxdkdHNy1LUm4wOVdkNEk3LTBOc0ZMT0NzS0RLcVJlU1ZncjFleHotMW1HOXIxdURCd2t4eDFEZWw5SkJtU2taN3d1UHl1Ng?oc=5",
+     "published": "2026-12-24T09:46:59+00:00",
+     "snippet": "Hull City v Liverpool: Team news Liverpool FC"
+    },
+    {
+     "title": "Hull City vs. Liverpool: Premier League 2026-27 Preview & Team News",
+     "source": "The Liverpool Offside",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZzJXczBVaVhjM0xWY2prYW1BeE9SRkUzU0dFYUZwNjhONWhEM1JDaXB2aUJjbmNyVmxVR245bXFtMDlCNDkxODZOdHBiZXV3QzlZdG9IZ195T2djTWZlckNFZ1dkSGxSVUtneGRmSktkX1FfbHpieHNLVUJ5emhkRUNJTGxiZnZrYVM2U0d5a1QyVnhLb3dTMktEdE1wbVBLOTdyeXJMQUJpZ1dUMHFtVHZqcEtlckwzdGQ5MmtHTHQwN0NxblRWcHpHb0UyQUt1?oc=5",
+     "published": "2026-12-25T17:13:37+00:00",
+     "snippet": "Hull City vs. Liverpool: Premier League 2026-27 Preview & Team News The Liverpool Offside"
+    },
+    {
+     "title": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More",
+     "source": "This Is Anfield",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2dlQWJZNWp0ZjJSbHdVR3dGODdoRTgzTXhZdEZmRHM5ckJiRjBfa2VHMFF6Vjc5NHd6dEdWY1dFZWhlcTZwNUVrNFh6LTRjcnlvcTBETEtLWVZhUmxmUGZJT1JjQ3FDUDFGWU14QV85bDZUbGRCN2hMUDRjamlNM3BrSEk3N0MtZkVmRlBTTXhwYklLQmxDX1p0bw?oc=5",
+     "published": "2026-12-24T16:03:50+00:00",
+     "snippet": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More This Is Anfield"
+    },
+    {
+     "title": "Liverpool's first January transfer 'decided' as Arsenal and Chelsea hijacked for £100m ace",
+     "source": "Daily Express",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbVpYdnFSaWI1THFCTUlOZDdyamtnc1hkeUpUUGZUSjdvZUtQeURDeEI5X052Ulg3ZlpGMENFaUoxSkxMUkRfZk5iVjVsZ2JwZkUwMlBScXJSc2VCaXd4WjQxbnQ1dkR6WlBCeDJlVFc3QkVPbWVMUFA0S0UtYTU2bjZkYzJ5LV9qSGNHY0Y1dEx1QXo5Q2VuZXhRSHJyak43bnEwQ2VMY3rSAa4BQVVfeXFMTzFLa2VUckhoM0IzMEFCaVk3RjRUUnZwUmxmNFlGRXpLa0IxcTJUR0w3S1p3OXNwcmNBRUtZOEROcUNGQjBKd21RTHJYbVpuZ3NVdUZnSm1OSUY3QUZzV2FiMXRMX2xPcDNjZmV3anM3TjcyczVQY21WcDJlajQ5SmxxSVJUZWwzcFM4TGEzTmx6VHd5Y0VSSFY3akE2M19WaTRDN0RUaHM2V2FrMVlR?oc=5",
+     "published": "2026-12-25T18:15:00+00:00",
+     "snippet": "Liverpool's first January transfer 'decided' as Arsenal and Chelsea hijacked for £100m ace Daily Express"
+    },
+    {
+     "title": "Liverpool on alert as January target set for crunch transfer talks",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkpCRk9EWWtiWFlXY29DMnc1YTY2RVRwMWk5NEVBeklRd2ZSQkFEeUlfYjZjLWRyWExDeFJNektOMHFMb0hpc213Sm50Yk9VREQyejlaSDZOdUdZRXZBMUdpbWNBcTNKU1V4UFU3MmpZclZjWjNNdXpieVNLaHpWOW1xMWwtVzlXcS1BdnBQaTFDa1A3dE9rU0Y1Nm0?oc=5",
+     "published": "2026-12-25T17:57:03+00:00",
+     "snippet": "Liverpool on alert as January target set for crunch transfer talks London Evening Standard"
+    },
+    {
+     "title": "Liverpool working to appoint Manu Fajardo as technical director - The Athletic",
+     "source": "The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGhtMDhRY2M2UVZGc1VTMnFydHFtLVBGU3pDWEhlbTc5ZmNGYnNvUDc2UXJkbDlJeW0wOEVRNVBibkFxVHFIcFpPZkJGVGEzS0kzTnRtMFBfTFA3YU5pMk5WejJvS1YwYXE3dzZka0M5SHJyR014cmhEV2RwQlVMSWZSaG54TVFlZW9iczNrZUlRRGVoNjFoa2gwazVMR3FpZkE?oc=5",
+     "published": "2026-12-24T09:05:03+00:00",
+     "snippet": "Liverpool working to appoint Manu Fajardo as technical director - The Athletic The New York Times"
+    }
+   ]
+  },
+  "MCI": {
+   "name": "Man City",
+   "headlines": [
+    {
+     "title": "Newcastle vs. Manchester City: Prediction, date, venue, and how to watch Premier League match",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQlgwQTZVeFlyNGxvMFAyXzQ4NU4tT1RXVTZtVk9sY29LazgxSEhUYlBqX3JMM0g5djhERTJjTzhhOFV2dWRrTjRDRGVXcnBQOU5RSV9xSGppV0Qzb0dSZDhkN19RNGZ2NHpzaGI2RnpfQVd4MkN3eVJuZm8tY2NrSjk4LXNidnJST3hqaTZ3aGlIZ1NLS09GMGo5M0hkcWVTdW54OExwR0ZiUGtaYTVDRk9VOXVXMWtBUy1hcXVHWEY2SFUwbmVpYm41d1NMV2RIS2J1bWx4S24ycC03UVRTd1g3d09ZRXFD?oc=5",
+     "published": "2026-12-25T20:00:00+00:00",
+     "snippet": "Newcastle vs. Manchester City: Prediction, date, venue, and how to watch Premier League match DAZN"
+    },
+    {
+     "title": "Manchester City Fixtures, Results & Standings 2026/27",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wMXRYZWNpLWpGcTRoZGNCUVpWdXotNmNHcFpEQWRYV0VrQUxRcDFqM01KYXZPOVVmQnpUbjFsemFvQlRESEk4VlI2Z0lsdjZRLWFReXJpdFEyMk9Zdi1BZnRUVnJSMU4tUWVtRmI0QU9BSm5aSDc0?oc=5",
+     "published": "2026-12-25T12:14:54+00:00",
+     "snippet": "Manchester City Fixtures, Results & Standings 2026/27 Premier League"
+    },
+    {
+     "title": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkpFeWVVM1BIb2g2cVZYV3BLVU45R19SaTcyTzlJc1ZLQ1RfZHYyY2NOMXZ1N28weVd3MGkwVnNlMkpZQ0QwNTFBUEJzQy1TdUV4SVJMcmx0ZW81WWthNW9qeUlRZk9PQkxqcnBETVFxa1g3cDZRZmRfd0lFVXhnb1B1Q2ZPTy1EQ0NnVW5rZjI4TDFwUXFxeE5LZjJuNVhPX1BUcWNpS0NDelNOdy15allOcG9xQmdy?oc=5",
+     "published": "2026-12-24T09:02:00+00:00",
+     "snippet": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "Newcastle United v Manchester City: Match Preview, Team News & Prediction",
+     "source": "The Newcastle United Blog",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG5zb3RzUV84V1NBcG1JbHZfZmFBWWFzOXZsbHF6cjZxV2l4RUpQN2pVWFlNY04xVjBHa0pyM0tsMzVXZFdYTDh4R3R1NUZma3R6TXRZUzFnUmRHYXpwWTJYVUlTMURWZnpmZkdSZkkyQzRfMmRXVHdZM2hHYTY3Rm5fVHdONGM?oc=5",
+     "published": "2026-12-25T08:24:13+00:00",
+     "snippet": "Newcastle United v Manchester City: Match Preview, Team News & Prediction The Newcastle United Blog"
+    },
+    {
+     "title": "The day the City vs United power balance shifted and Manchester football changed forever",
+     "source": "Manchester Evening News",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjJqWlk2UXozNDlWSERqRkdBQkItQTc2bGV4N0lVTlJXWDNoT3RGOE9yckZyT05ia3pVY2g0Y3VwNGtyM2g4ZGtGYkppLTE4bkxLMDc2TFVKOUFnMUFpX3h6b3hoM25sa1VqdVBYd0o5dzJ6SW9YWkplRk93T0VnemhZZFpqaC1FMm1ncDBoekRBT2FyY2F0Sm1OYUhYcFhZRWo3SA?oc=5",
+     "published": "2026-12-25T16:00:00+00:00",
+     "snippet": "The day the City vs United power balance shifted and Manchester football changed forever Manchester Evening News"
+    },
+    {
+     "title": "Newcastle vs Man City: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWNqNXJITUtYYkdqNnVKNUk1YlFwMEgyVWFUR1h4ZXV1UGN2QmxWR3I2WjVrcFFhOFBfNzdpVllfTDRGZG5OX05PT2J5MGpsUXBwZGkxM0RUQlN0M0pGdDNSYU8tVV83cnQ4TGwwVF9pei1TeXp3SndnbjY2eHRlWnMycHBIanBtMWM2aXlCSE8wblZWaXVvSml5Tm9fU1Q4TFR6blpEZGdSX0c3a3U1VVk3LUdqenBsa0VRdg?oc=5",
+     "published": "2026-12-25T20:26:56+00:00",
+     "snippet": "Newcastle vs Man City: Where to Watch, Live Stream, TV Channel and Kick-off Time Goal.com"
+    }
+   ]
+  },
+  "NEW": {
+   "name": "Newcastle",
+   "headlines": [
+    {
+     "title": "Team News: Newcastle vs. Man City injury, suspension list, predicted XIs before Premier League clash",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0laNEY2d1NFY3gxc0xTWWFKMHN0YU5wanoyUG93RmFzYTI3SXN1bmdldlV6RmRXWkNuMXZYb0NxN0tFaHdPSXVUTHhVdVh5TVpoMUJ5Z2hONWlEUDFXa2t0eVlWZmFtQWhNanZQbE9EOWJRbUFrQkRqSlNhWkc1ZVhIUmhDdGpFNkhfVlN3TnpGdjg0Ui1XbFAwN1RXeGVMenU4VDd2ZkwzU1ZkWmdJdHlRNVBPVEh5b3N0ZC1KeE1ublRacDBxRUg1U3dINFdtY1VuM2p3?oc=5",
+     "published": "2026-12-25T20:00:00+00:00",
+     "snippet": "Team News: Newcastle vs. Man City injury, suspension list, predicted XIs before Premier League clash Sports Mole"
+    },
+    {
+     "title": "Newcastle United v Manchester City: Match Preview, Team News & Prediction",
+     "source": "The Newcastle United Blog",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG5zb3RzUV84V1NBcG1JbHZfZmFBWWFzOXZsbHF6cjZxV2l4RUpQN2pVWFlNY04xVjBHa0pyM0tsMzVXZFdYTDh4R3R1NUZma3R6TXRZUzFnUmRHYXpwWTJYVUlTMURWZnpmZkdSZkkyQzRfMmRXVHdZM2hHYTY3Rm5fVHdONGM?oc=5",
+     "published": "2026-12-25T08:24:13+00:00",
+     "snippet": "Newcastle United v Manchester City: Match Preview, Team News & Prediction The Newcastle United Blog"
+    },
+    {
+     "title": "6 players who could miss Newcastle United vs Man City as Jaissle sweats on key man",
+     "source": "Chronicle Live",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHd3TE9Pa0pVaU1aTTNUZ2I1Z0VYaHRGb0t1VGdJblk1RWFFU3pfOEVzSDk1OVhGb2o5RnZZYmpISGJFSy12ZExtYkhqWlhnVDQtS2VyNURoRUktQUR1aWsxOHRoRDMxNmRIbEpvbnlzS0t4eUlHWkNLeFVCc1RNcUxBNnktZjB4Ymx0MXp2OThaN3J0T0tRTTJB0gGfAUFVX3lxTFA1YnFEaWR1dzJjLWpTcWJqOUx2eVF2Q1lwMmNUeWVfTWNEUDktN3ROVEotX3Z4MDhySjhScEVzbzZwdndnTWQzTkd1MUZUTjE5M2M4TUs2SW44eU9mTjQtbkJybUtDRFI3dDFtSnBodXBfWElMaU5ER3hYX0psMUozcTI1YkZvbFhxR0lpcHVfYkt1X1FjNHhqdVRCSzVNZw?oc=5",
+     "published": "2026-12-25T18:00:00+00:00",
+     "snippet": "6 players who could miss Newcastle United vs Man City as Jaissle sweats on key man Chronicle Live"
+    },
+    {
+     "title": "Newcastle vs Man City predictions: 3-1 Bet Builder tip, team news and odds",
+     "source": "Racing Post",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMmlsVDNYbXZYTU9EYWRlZkZvMUlYVHlRb0IwX3J5c0RjdV9RaXhiR0JYUDYtMy11WC1XRm5SakZQenBwN1RiR1UwOFQxQW9KUU5VM25EU0tWem9MQWtKLTJlcXVURDQxX2o0Z2d1cGlITEJYWlhOWE9fMV9uVFdPZzRnX1UxT0tPSTZ2TzZpWGMwbnI4dmg4ZktnS05NWWNDVmx2dGg4WC11b3VFUm1OeVkyYkpZVFAyWDZmcXBVeUZSenJYOGpQX3lLbU5Xd000V244OGpkNWZaSE5nMzUwbG1aZw?oc=5",
+     "published": "2026-12-25T20:00:00+00:00",
+     "snippet": "Newcastle vs Man City predictions: 3-1 Bet Builder tip, team news and odds Racing Post"
+    },
+    {
+     "title": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
+     "source": "Newcastle United",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWtUNHgyWGhmLVkzcmNVZk5QSFp5dm5JSmtUWWhuOHJQUDViTy11WmV6dWptUXdjR2s5Skdndjh5SGVxZTRUWGRhY1NXNXdNMXVsNDlvWHRGZVpHaEZFekVhLVBKT3plUkxmRUM1bi1pX0hkNEZEd0hzVW5iaVo0cU13R3lORXFyVjZlMFdsOFFkcERrMDVPT1VldHo1NDJNMVQ1bjVwREk5bE5ZWmY2R2tDNHdWWlh1a1dXQkNsODYxWlJMWmdaVzhPSGx2UQ?oc=5",
+     "published": "2026-12-23T15:03:52+00:00",
+     "snippet": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit Newcastle United"
+    },
+    {
+     "title": "Newcastle's first January transfer 'decided' as U-turn made over £33m attacker",
+     "source": "Daily Express",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFRxQW0xVW01SndwQW05S2V3SnJlRE9sbTFibHBfTzNQVlcxNHJ5WkFWMDB6MTFwSS1hTjlEZzZOLThhc0h5Y2pQMGJNYmh0VHBaZVFyd3pCTENINjFwcWtNNkloWWJvREQ3VTBJemdmNTlEQ3JCbXF6eXpZQWFZcDY4YWtXeDVna2NqeHZJTGh1ZXfSAZgBQVVfeXFMTkY4NGpFOExDZTl2QXJqT0xkWFdtb1RaekktRS1pWVg5SVp5YzRZbkJfSHZNMG9Hc2k1NFczOHZDYlVxQUpkc1U5XzByR2w1NjM0Wi1IRF9ZcklPb0swY3RQTDRHUVpyUE92d3VHTmFIZG1Zcm1Pam9TV1VFaTFnb2tjMi00WTM2YlJMOUdwd2FXQ096SzB3c0Y?oc=5",
+     "published": "2026-12-25T12:30:00+00:00",
+     "snippet": "Newcastle's first January transfer 'decided' as U-turn made over £33m attacker Daily Express"
+    }
+   ]
+  },
+  "NFO": {
+   "name": "Nott'm Forest",
+   "headlines": [
+    {
+     "title": "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkJEN0Yzd0RHS3V1cnQ4NG8xMWNEZWxRZnl2QmdrZWJGMk9UMlhaNWtERHlGd05OZ2dHZjJxWnM5RWxJemxVQ0t1S0ZPTy10M0lvUnl4eXpwZW1PSldSWWJzUktxcXB5a2pKcDM0RGp5dVBRa1RpWXVyZkVyY3pWaFNfQTRNZ2lOVk9YdDNsN2dPQnE1N0NKRmJRdzRUTXpZNTM5YUM1UW9iX0xwbkIwQ2E5LS1ORV84enc?oc=5",
+     "published": "2026-12-25T12:34:15+00:00",
+     "snippet": "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups Sports Mole"
+    },
+    {
+     "title": "PREVIEW | Manchester United vs Nottingham Forest: team news, lineups, predictions (Premier League 27/12)",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2c5TGNKZjNfUElwOEZLMFRId25CYW5JTE5vLVU4cHdyallHdXA2b29BcjduSE9mRFprNXJDaGRPWUhOZy1IU2hqTVJjOUJJMUFKekt6WHJqVlpkQXBZSjZkNngzZjcxUnR2VlpaNWZMblpaeW1TN2ZtRkxxLVNadFozRDRiUDBjNWtOYnZIV0xxZUJaV3NJN0lMWQ?oc=5",
+     "published": "2026-12-25T15:30:00+00:00",
+     "snippet": "PREVIEW | Manchester United vs Nottingham Forest: team news, lineups, predictions (Premier League 27/12) Yahoo Sports"
+    },
+    {
+     "title": "WHY FOREST WILL WEAR A NEW LOOK AT OLD TRAFFORD",
+     "source": "Nottingham Forest FC",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkwzb1ZwN3lRWlM5MklFRkFPVS1lU0tzd2JHSks2Y0hXXzBQMzEyNE5NdjlPdUVPbkpKQXJhMzNIcWNzMFNhTGdaVnRvYmlrQS0tT2Z5Q0JvLUhGc1phYmsxb003LTc5NUxIMFczck5qWVRTS3lFMWt1RjBiSVY3aEFvYjE4aTVhcl9NUDVFMUp1U0xlS0drOWVrVVZMa0NqSzg2UVRTbmE?oc=5",
+     "published": "2026-12-24T08:44:33+00:00",
+     "snippet": "WHY FOREST WILL WEAR A NEW LOOK AT OLD TRAFFORD Nottingham Forest FC"
+    },
+    {
+     "title": "Premier League ticket news: Nottingham Forest at home | News | Official Site",
+     "source": "Chelsea Football Club",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWmRydUNEeHpTa19kOG9EcWo2cUwtOGdWY3hmYm5QaFFPMzU3UEdtYVdfNllDZ3RSSEd1NTBMOF9YUDRXRlhobDhlOUJ1UmN0NTBXNE9HVHd3WkU5M0JzdWMwa201N0trejBpNFFWNUtCdTIzRHgtb1prbXMyNmZfalRad1BILWJ3TXZvTmswSnotdnBrSUpDVWhGY2xIaXByOXJxag?oc=5",
+     "published": "2026-12-24T11:30:00+00:00",
+     "snippet": "Premier League ticket news: Nottingham Forest at home | News | Official Site Chelsea Football Club"
+    },
+    {
+     "title": "Man United team news, injury updates vs. Nottingham Forest",
+     "source": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmNyYldZWnlVRko5RjFCYS1NV3BUeWFlMUVvMV94WmFnOHJ4NnRtbFpaM3FCUDVCOWtyNDNOd0hQcDE1RTdsamZ5aHYzbWNvV1dnMmk2QzV4WUR5MjZoNlFIMU1PQ0xIR2hfbUJ2YXplLXdaRDA3NENUSjNIcy1DaWhIQ2dnX1lseklnMXVBRmtDcUYxcEFUbURQUl84NkZ1OVUwMHFPSkxZUm13QlZXa3NXa0d3aGM?oc=5",
+     "published": "2026-12-25T17:40:26+00:00",
+     "snippet": "Man United team news, injury updates vs. Nottingham Forest ESPN"
+    },
+    {
+     "title": "Confirmed: Our Boxing Day press conference",
+     "source": "Manchester United",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjJKaklTNjlfYVVqeGtza0M3QktYcU9zVTE2Q1NCb3ZoZ21PVE10MFFEZDg2VlhyNTJiRy1RVFZEMFlJZFMxN2Y0b1E1ZEpsX2pCSEJObHlNQjQxbldFd1ZnWTYxVmFDaEVFX0U5eGpWSEJ3eW9Qc3FSdm9VaWNGUnh5T296YmZ4TlM4Y0MyblUydnc?oc=5",
+     "published": "2026-12-25T19:17:00+00:00",
+     "snippet": "Confirmed: Our Boxing Day press conference Manchester United"
+    }
+   ]
+  }
+ },
+ "general": [
+  {
+   "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T22:52:40+00:00",
+   "snippet": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+   "kind": "press"
+  },
+  {
+   "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T20:03:21+00:00",
+   "snippet": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+   "kind": "press"
+  },
+  {
+   "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T20:03:18+00:00",
+   "snippet": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+   "kind": "press"
+  },
+  {
+   "title": "Forest withstand nervy finish to earn win over Everton",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T20:30:09+00:00",
+   "snippet": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+   "kind": "press"
+  },
+  {
+   "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T20:02:26+00:00",
+   "snippet": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
+   "kind": "press"
+  },
+  {
+   "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T20:17:15+00:00",
+   "snippet": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+   "kind": "press"
+  },
+  {
+   "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T20:00:18+00:00",
+   "snippet": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+   "kind": "press"
+  },
+  {
+   "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T20:00:34+00:00",
+   "snippet": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+   "kind": "press"
+  },
+  {
+   "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T20:00:31+00:00",
+   "snippet": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+   "kind": "press"
+  },
+  {
+   "title": "Coventry earn late point to extend Bournemouth's winless run",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T20:00:40+00:00",
+   "snippet": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+   "kind": "press"
+  },
+  {
+   "title": "Hull punish Spurs' early errors to extend unbeaten run",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-14T22:32:57+00:00",
+   "snippet": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+   "kind": "press"
+  },
+  {
+   "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T21:37:00+00:00",
+   "snippet": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+   "kind": "press"
+  },
+  {
+   "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T21:29:13+00:00",
+   "snippet": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+   "kind": "press"
+  },
+  {
+   "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T21:28:12+00:00",
+   "snippet": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
+   "kind": "press"
+  },
+  {
+   "title": "Brighton end winless run with victory against Everton",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T21:28:04+00:00",
+   "snippet": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+   "kind": "press"
+  },
+  {
+   "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T21:27:54+00:00",
+   "snippet": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
+   "kind": "press"
+  },
+  {
+   "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T21:01:48+00:00",
+   "snippet": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+   "kind": "press"
+  },
+  {
+   "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T19:59:32+00:00",
+   "snippet": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+   "kind": "press"
+  },
+  {
+   "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T19:59:25+00:00",
+   "snippet": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+   "kind": "press"
+  },
+  {
+   "title": "Brentford move into top four with comfortable win at Fulham",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T19:59:28+00:00",
+   "snippet": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+   "kind": "press"
+  },
+  {
+   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T13:56:24+00:00",
+   "snippet": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "kind": "press"
+  },
+  {
+   "title": "Barry to remain with England as Ipswich move off",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T12:59:24+00:00",
+   "snippet": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+   "kind": "press"
+  },
+  {
+   "title": "Liverpool favour Fajardo as new technical director",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T12:01:03+00:00",
+   "snippet": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+   "kind": "press"
+  },
+  {
+   "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T16:25:39+00:00",
+   "snippet": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+   "kind": "press"
+  },
+  {
+   "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+   "source": "BBC Sport",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T06:20:16+00:00",
+   "snippet": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+   "kind": "press"
+  },
+  {
+   "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+   "published": "2026-12-25T17:00:00+00:00",
+   "snippet": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest football clubs in the world. Manchester United are bottom of the top flight at Ch",
+   "kind": "press"
+  },
+  {
+   "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+   "published": "2026-12-25T08:00:48+00:00",
+   "snippet": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence c",
+   "kind": "press"
+  },
+  {
+   "title": "Premier League: 10 things to look out for this weekend",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+   "published": "2026-12-24T20:00:32+00:00",
+   "snippet": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack",
+   "kind": "press"
+  },
+  {
+   "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+   "published": "2026-12-24T18:00:30+00:00",
+   "snippet": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi",
+   "kind": "press"
+  },
+  {
+   "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+   "published": "2026-12-24T10:00:07+00:00",
+   "snippet": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them ",
+   "kind": "press"
+  },
+  {
+   "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+   "published": "2026-12-24T10:00:03+00:00",
+   "snippet": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive titl",
+   "kind": "press"
+  },
+  {
+   "title": "The 100 best male footballers 2026: what we learned from the data",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+   "published": "2026-12-24T08:05:56+00:00",
+   "snippet": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 20",
+   "kind": "press"
+  },
+  {
+   "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+   "published": "2026-12-23T22:58:11+00:00",
+   "snippet": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
+   "kind": "press"
+  },
+  {
+   "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "published": "2026-12-23T19:00:40+00:00",
+   "snippet": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defe",
+   "kind": "press"
+  },
+  {
+   "title": "After review: a clear and obvious history of football’s first decade with VAR",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+   "published": "2026-12-23T06:00:25+00:00",
+   "snippet": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab), football’s rule-making body, authorised trials of video refereeing technology. It allowed officials to ass",
+   "kind": "press"
+  },
+  {
+   "title": "Miles better? The running data that could help Premier League teams go the distance",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+   "published": "2026-12-22T19:00:11+00:00",
+   "snippet": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are",
+   "kind": "press"
+  },
+  {
+   "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+   "published": "2026-12-22T14:00:04+00:00",
+   "snippet": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when they reached the top flight two years ago. The club jumped up two divisions, from League One to the Premier League, in just 362 days. “From w",
+   "kind": "press"
+  },
+  {
+   "title": "Chelsea 0-2 Aston Villa: Premier League – as it happened",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+   "published": "2026-12-21T22:48:55+00:00",
+   "snippet": "Ten-man Aston Villa deservedly won a riotous rumble at Stamford Bridge, as Alysson scored twice and had a red card rescinded Unai Emery talks to Sky Sports. “Good evening … we are building the team … trying to get our structure strong … understanding tactically … we are improving … but it is not enough … today is a real challenge to keep our good form.” While Austin MacPhee was moving from Villa t",
+   "kind": "press"
+  },
+  {
+   "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+   "published": "2026-12-21T22:07:51+00:00",
+   "snippet": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts Continue reading...",
+   "kind": "press"
+  },
+  {
+   "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+   "published": "2026-12-21T22:00:56+00:00",
+   "snippet": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to argue with them claiming a fourth win f",
+   "kind": "press"
+  },
+  {
+   "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+   "published": "2026-12-21T19:15:27+00:00",
+   "snippet": "Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points on Christmas Day – and you have 11. So ",
+   "kind": "press"
+  },
+  {
+   "title": "Manchester United and the reality of being bottom at Christmas",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+   "published": "2026-12-21T16:15:39+00:00",
+   "snippet": "History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important Sign up for our free newsletter here There are times when statistics in sport take on a weird superstitious element. No one has ever won the Masters after winning the par-three contest at Augusta on the Wednesday. No first-time winner of the World Sn",
+   "kind": "press"
+  },
+  {
+   "title": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/21/manchester-united-bottom-place-misery-echoes-relegation-season-1936-37",
+   "published": "2026-12-21T15:20:21+00:00",
+   "snippet": "United are currently on 11 points, just as they were at this stage of the 1936-37 season, which ended in relegation. Here’s how the Guardian reported their demise Manchester United go into Christmas rooted to the bottom of the Premier League. The last time they occupied the foot of England’s top flight at Christmas was 90 years ago . That season, they finished second from bottom and were relegated",
+   "kind": "press"
+  },
+  {
+   "title": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom: Football Weekly – podcast",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/audio/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-podcast",
+   "published": "2026-12-21T13:20:44+00:00",
+   "snippet": "Max Rushden is joined by John Brewin , Barney Ronay and Jordan Jarrett-Bryan to discuss the latest Premier League action Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: Arsenal make a meal of things, but their win ensures they remain top of the charts at Christmas. Manchester United are rock bottom – but was there enough fight in the second half to ",
+   "kind": "press"
+  },
+  {
+   "title": "Premier League: 10 talking points from the weekend’s action",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+   "published": "2026-12-21T06:00:30+00:00",
+   "snippet": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on Christmas Day after another defeat, their ninth in the league, but the last 30 minutes at the Emirates Stadium suggested Mauricio Pochettino’s side may not be there for long. Yes, they n",
+   "kind": "press"
+  }
+ ],
+ "topics": {
+  "predicted line-ups": [
+   {
+    "title": "Predicted line-ups for Premier League teams in Matchweek 17",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkVHSi12Y1J4dk50d1l2aHNNUmlKNFNQQ3pLZFNLRTRiTW1qQTNIbUJTMTJHM29wZnpLUU54NU14Z0pzcUJYQ0hKTlhfREYtVG5wYWl5c1llYlh1QmdoSlFkNFFZNEZPM3NyVi0wLUNmbWF3WmJoVFFtemZIVWZnN2E4SG0zVUk5VW9WRHZKWlZvTmJrcnR4MkJoRjl3c2Rtb2I2aA?oc=5",
+    "published": "2026-12-23T17:22:22+00:00",
+    "snippet": "Predicted line-ups for Premier League teams in Matchweek 17 Premier League"
+   },
+   {
+    "title": "Arsenal at Crystal Palace preview: Injuries, suspensions, and predicted lineups",
+    "source": "The Short Fuse",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkl1MDQ3aW1MTzlzV2FlbzQySEh0V0U0Tm9VQjFqeGpPcnV6Q0VxRWNMdDZJTTZ3enBmd1U1RWNsTXNBQW1GV2VVNl9ENHpSVTI4cjV0UHl5OXdaM05feDdUZV9PTEpQMjNzR3JhRVBUakZTd1YzaHNId0hHbTJUUDBLUjA5aXVkVUdVNVpsM29neTNWUW5xMW5WTnNjT2lVMHZ0U0cwUEVnMl9LYjlwVVRkeHlwTFhuaEVvX3VYeXR2aFFaSEx1ZWhXZ0xOcHVscWQwd01TVHAtTExKYWRNZXNB?oc=5",
+    "published": "2026-12-25T20:20:13+00:00",
+    "snippet": "Arsenal at Crystal Palace preview: Injuries, suspensions, and predicted lineups The Short Fuse"
+   },
+   {
+    "title": "Hull vs. Liverpool Predicted Lineups: Van Dijk Back to Tame Impressive Tigers",
+    "source": "Sports Illustrated",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYU9TS2hOZUZMMHBhN0U4Q1BwWDlIU1lGN1ZUNDliLWltQ1M0XzBVMzQ0TVZiLXhxaXVWWWM5M055UWUtUW1GRTlkNlR2U1pJMWlKUzJRRG5BT3dadnhoUWEydnlWdVdVNWNTZ3RDSF9WajRmMWNpZEFVWm1JSkowSDU1UWUtSi1lZEZuWDJn?oc=5",
+    "published": "2026-12-25T11:00:01+00:00",
+    "snippet": "Hull vs. Liverpool Predicted Lineups: Van Dijk Back to Tame Impressive Tigers Sports Illustrated"
+   },
+   {
+    "title": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 17",
+    "source": "Fantasy Football Hub",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1ZGX3BZWHRibTV3R2J1RjNkWE9BQ2hnSFh5bFJKU0tYRGo3QzlBWGZkZ0JXc0ExN2JKWHM3NTc3MDZHM0IybXFzRnJZM3hWWkZKdmszbjVWcUdRRUhOYmk1QWdicm5tOUdEbDhVLXFCMVZBUl8xVmtXekdzZDFqa1lza3pFeFFaR0VpblBuSnBGX0lSX0xR?oc=5",
+    "published": "2026-12-24T08:00:00+00:00",
+    "snippet": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 17 Fantasy Football Hub"
+   },
+   {
+    "title": "Tottenham vs Bournemouth Predicted Lineups for December 26",
+    "source": "Last Word On Sports",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmY2dUFUSlJZbl90eXJZdVd3OHM4cTZQNU9sTnpleER6eFZfTEdoMzlZUzJ1VWZWY2FlbWZQMm9kdUt0c29EVnRtaDVxd3JCeGxzSmNoZ2dwZWVwQ3Fyc29fdGxSbkNxVm90ck9Wc3hjVy04Y01QUk5JRWZmLWhiWWhR?oc=5",
+    "published": "2026-12-24T18:00:00+00:00",
+    "snippet": "Tottenham vs Bournemouth Predicted Lineups for December 26 Last Word On Sports"
+   },
+   {
+    "title": "Hull City v Liverpool predicted lineups and team news - Sports & Betting News",
+    "source": "Sports & Betting News - bet365",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkJ6ZC00MG1tQTFuYk81RHR4QkI1MEhKMm5NXzBIWUFCLXdWelV5aHh2cGNOTEhSVm0wWjNRQm5HSHFNcHZLaDI0QzBJU0IyenJsNWtfdVM0RDRzWWNMcmM5MWpzdmdzX3Z1b3BETDR4ZHBjd2EyRlRmUFUzVFlELVJORm5jdWR2bXpsM1Nka200OFl3dnBUS1F2ZDYzVXM0LXNhdVJkTnVzaDI0bm1FMA?oc=5",
+    "published": "2026-12-24T12:07:55+00:00",
+    "snippet": "Hull City v Liverpool predicted lineups and team news Sports & Betting News - bet365"
+   }
+  ],
+  "press conferences": [
+   {
+    "title": "Watch: Graham Potter’s first West Ham press conference in full",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZV96XzIzYzZuWF9SZWFWOFdnTzZRVnY3b194blRlYXVOYmpHN3pBMGVKQ1l3VF9WTjZyOW1lcENfbTA4ZTJLbEh2Tk16QUxvNDVZQmZoa1dHZU1xeGIwSktuazdIaXcxZlNUWW16bzgxQndjX2xDaWdqdENXal9ya3pyM2k?oc=5",
+    "published": "2026-12-24T23:03:50+00:00",
+    "snippet": "Watch: Graham Potter’s first West Ham press conference in full Premier League"
+   },
+   {
+    "title": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
+    "source": "Liverpool FC",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFpPUnZ4dk5lOU8xQng0amRva2VIWXRrTy1URzVSNndsRGtEc05oSFI2Nk5zak5rYmNOU0p5OEdndVc1NXUzOUtJT3N4dm1tMTRxZ0NjTHdlZVg0c0lrOHp2Mk4yS25CQW1ONUZGYWdtSm56OU9YZXE0dzdfVDZyc3pfdGs1YmR4ZWFpV0hBT3pxdGsycC1WYndDV1Y4QQ?oc=5",
+    "published": "2026-12-23T14:44:32+00:00",
+    "snippet": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike Liverpool FC"
+   },
+   {
+    "title": "Crystal Palace News: Frank on Arsenal Title and Injuries",
+    "source": "Dave.Sport",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KTHY0TkZ0Yk9nQzhfX0xaeHVyRHRrTE5ZMm93ejI5TkJDN1I0eGlwX1NKOFNtN1hmRzVVcGZqZmh3bmNHNndrOXFPbTNONnlhakhDLUpuemxIWEJLWkFiRi1YMFJ3MVRkTzN0WUc3NDFfVFhY?oc=5",
+    "published": "2026-12-25T13:06:00+00:00",
+    "snippet": "Crystal Palace News: Frank on Arsenal Title and Injuries Dave.Sport"
+   },
+   {
+    "title": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site",
+    "source": "Chelsea Football Club",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXNPTFdORm92dHp5OE4xemxPb1B1QWtTN0RRdGs5Tm00NmtoWGtQYldCMnJNQlpUa0I4TDhwbXlOc2gtd040NkVwV2RJRjBWQzZZTkdPOWhyYTVqUHY0cVFWWWxPNm5kY3haWFprMmRXckFTWWhrajdjamUyZjFhNm9PcDlYbXM5T3ZWZi1SQkE4WElDVk1Jdw?oc=5",
+    "published": "2026-12-23T14:10:00+00:00",
+    "snippet": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site Chelsea Football Club"
+   },
+   {
+    "title": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension",
+    "source": "Brentford FC",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSF9uWEN6RlJmMWFpY25ramdtVzlpcTdkMkhHX0tiU0tzUUdCTlZaY0tiREY2VVZzcmhmdEVyMUZwOG1IY3JhY3g2MWxmd1JMdHpueDJzeXV6Z2YwT0pIZS1OTG8tbm9ITFA2ZnZuVDVUYnZpR3hVM2FXVTNOSGZUUVN5RjdGS2g4RllLSDUtcWQxYjdwZVQwelVRdlZmNEhNTmtKNWlGNmpJSGJmMERUV2IzMEZ1N0lscXc?oc=5",
+    "published": "2026-12-23T14:35:45+00:00",
+    "snippet": "Ipswich Town v Brentford team news: Keith Andrews on Hákon Valdimarsson and Caoimhín Kelleher's suspension Brentford FC"
+   },
+   {
+    "title": "Manchester United receive huge team news boost ahead of Premier League clash",
+    "source": "Manchester Evening News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnpLN3VEMU1TM01sU3ZVa1ZtQ3lRSVlJdDVxcEJ1bXZoaDN2bDNSdlJDYVdXOFMtZU9jemRZTUdCMVdxd0hPbmUxdWh5U3ZUbnlPSm1LaXcta1NWWHBUNlJOSjUtM2l0aVVFQ1BtUUtRQTctampjbm9ybUlHS2doUU1wcU1hbGRYSnk1YzdlY2RLTHpMdkEwajdBQ19GT0tJ0gGmAUFVX3lxTFBmb3paT0ZkSHRDZzFlcjR1ckZqOWNSeUJvbUM5OHBIakREVE43ZDBOVmIzTU1VWWNKV1ZEMVFnZW4xQ0VkTnhjVG9WaGpwV21Mc3Q4NlNfczZVcFFkejdBZEJNYWtyZmxnSG1oeXlCRENFMEc3aGtIQ21mcS12eGNOVDdQVkdwbTU3YUtEWUdsWXdSSmVJaS1zMkFMLXB5UWREUlFTLXc?oc=5",
+    "published": "2026-12-24T12:10:00+00:00",
+    "snippet": "Manchester United receive huge team news boost ahead of Premier League clash Manchester Evening News"
+   }
+  ],
+  "rotation": [
+   {
+    "title": "The Scout’s FPL Gameweek 17 transfer radar",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUxpeUIzTm1xUGRZNU1fek1xMWVwdTN3LXFUcnZQcTJReUd5T1ZBYkJia2NIalZpbGMxbUpoc0l6ZGxuRm8zSnhWZWJ3RE9DNWpaOU15OE1BeXVQNEF0am5qV2xpZkUtMjIzRXBxN21YTVVObDNhaFFlSkhRc3dtc1RMdXNyTUF6aWxYYUFoMlc?oc=5",
+    "published": "2026-12-26T00:31:23+00:00",
+    "snippet": "The Scout’s FPL Gameweek 17 transfer radar Premier League"
+   },
+   {
+    "title": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks",
+    "source": "Opta Analyst",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1RPRl9oRWptYW9CdHdSaVpvWVFMZDZ3Z3FPR1c5VFVaSG9IeS1GeVBMc05VRDdoNklhMjJaMTVnMW9NLTB3cm5ka1pfbG8yTGpXQW1tME9pRzFmcHlyU3pMNU1yVzBja3pGWHMxbjMxZWN1Ylc0bTk1T19OTnVpb054cEtob0VPejkzME01dVg2N3dP?oc=5",
+    "published": "2026-12-23T12:28:17+00:00",
+    "snippet": "FPL Festive Fixtures Guide: Rotation Risks, Suspensions and Best Picks Opta Analyst"
+   },
+   {
+    "title": "Maresca: Forget Conference League final because Newcastle match is HUGE",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVdabjJWTE9QbEhHN0wzMUFFbVNSTGhDQ0dEZTNnNUZ4Rk5Db0IteG9ONUdMYVJuYjloOHI5RWhHWENqcTNyV0hMOGtoUTgtR0RfYWhqUzRxbW93NXd1X3JJVU95UTIxRXptWFI5Q2xtZHBocFRid29lNlJhMUFwVm5CeTFSM2FuUzZuaUp2Q2pkRGtJdDl4c1lqWTFxVmM?oc=5",
+    "published": "2026-12-25T09:31:13+00:00",
+    "snippet": "Maresca: Forget Conference League final because Newcastle match is HUGE Premier League"
+   },
+   {
+    "title": "Play the Premier League Christmas QUIZ! Can you get 15/15?",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzROS19zbkpmdnY2a1ZhbDRPVnl0a0N0dEpCYU83Y2lLc194NHNvRWpaVF8ycXUweVpNRHBucFJBR1dwNzk5V3Rpem94cEZWRGlNWXJXNEtWRDZLeXU1YlVkQWhDTVQyejJiNHNFR3Q0aWxmNGVhQ0ZfWThuNUhidFQ0RUJaWDA5WldsZw?oc=5",
+    "published": "2026-12-23T12:44:19+00:00",
+    "snippet": "Play the Premier League Christmas QUIZ! Can you get 15/15? Premier League"
+   },
+   {
+    "title": "REVEALED: Official Premier League Fan Team of Matchweek 16",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qeGNHcFVSM1dMcF9qQmF6dTBfdDIzVWFYdVBrOTEtc1hrd0diNW00X2Z2S2psRjhrcFlBZVBxOUYzY3JHaHRaQ29JeWJJMUdpckRMOVJnRnY?oc=5",
+    "published": "2026-12-24T06:23:07+00:00",
+    "snippet": "REVEALED: Official Premier League Fan Team of Matchweek 16 Premier League"
+   },
+   {
+    "title": "Predicted line-ups for Premier League teams in Matchweek 17",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2ZEtpZnJCVEg1T3FzZHZuNHJqeWNCUC1uR3dFWm50OUlkYU1QSnlKNVJJaHU0V21zZmxHQ2RqemFsamdkNzBuUDA1TXJnRXFlRmI1WGwydXA?oc=5",
+    "published": "2026-12-23T17:50:49+00:00",
+    "snippet": "Predicted line-ups for Premier League teams in Matchweek 17 Premier League"
+   }
+  ],
+  "FPL views": [
+   {
+    "title": "The Scout’s FPL Gameweek 17 transfer radar",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUxpeUIzTm1xUGRZNU1fek1xMWVwdTN3LXFUcnZQcTJReUd5T1ZBYkJia2NIalZpbGMxbUpoc0l6ZGxuRm8zSnhWZWJ3RE9DNWpaOU15OE1BeXVQNEF0am5qV2xpZkUtMjIzRXBxN21YTVVObDNhaFFlSkhRc3dtc1RMdXNyTUF6aWxYYUFoMlc?oc=5",
+    "published": "2026-12-26T00:31:23+00:00",
+    "snippet": "The Scout’s FPL Gameweek 17 transfer radar Premier League"
+   },
+   {
+    "title": "Scout Selection: Best Fantasy team for Gameweek 17",
+    "source": "Premier League",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTdxVmxUWDYtSXlmRXFvcFQ3WG1faUdTcTdTazZmN0xXeXNqWDNkRWpZRndXYmdndmZzN1pXeVJaVUNhVUhuT0NoRkh5ZWN4OUwxbk1iZTY5RFl0aGhrYUZMSWxnXzcwRFF6V1dCTjRBM1pFMkNyZmVSSFlHRnBGLXJMZXlCX1NXZmNfakdQNEI1UERWeGZ5ZnFaYw?oc=5",
+    "published": "2026-12-26T00:11:21+00:00",
+    "snippet": "Scout Selection: Best Fantasy team for Gameweek 17 Premier League"
+   },
+   {
+    "title": "FPL Gameweek 17 Tips: Best Free Hit Team & Captain Picks",
+    "source": "Fantasy Football Fix",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjBxX0xpcXMxeTVBUjY4SXhWVWpCTEtZd3NiX1ZvQnRTSWtTNGwyb2s5RGxGZi1QdnJMWk1VMDFXQmJTQjF2cHJ4RE5OcHJ3SGZGUVg4VVBLN2FqY3hDdVp3ZGs1TXZNOU1uRzgtWWtVczFnSmNmbURlMTlxZHVrdkgtY1ByRjhPMFFuTjVfTVh2eGN2?oc=5",
+    "published": "2026-12-24T12:14:10+00:00",
+    "snippet": "FPL Gameweek 17 Tips: Best Free Hit Team & Captain Picks Fantasy Football Fix"
+   },
+   {
+    "title": "AK's FPL GW17 Team Reveal & Transfer Plans | 3x Top 5K Finishes",
+    "source": "ALLABOUTFPL",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmY5bFEwMnhxeldIdko3YXhXUUNjdjZ1UmVOOWpUVFVqaVIxZnlPVThLV1VYU0RDbVNaa2o0NDF3VTNwUzE2c1B6Qm1PcUsxaUpsVHZwTDYtc0hnTl9wcHZySUhpLTF5Z0o5TzZSdnFXWHNLRTJvUnYtWDllYTI2VFktZ3kyMkZ3ejludHpyaEVYMHNGbGc?oc=5",
+    "published": "2026-12-25T09:55:55+00:00",
+    "snippet": "AK's FPL GW17 Team Reveal & Transfer Plans | 3x Top 5K Finishes ALLABOUTFPL"
+   },
+   {
+    "title": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 17",
+    "source": "Fantasy Football Hub",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1ZGX3BZWHRibTV3R2J1RjNkWE9BQ2hnSFh5bFJKU0tYRGo3QzlBWGZkZ0JXc0ExN2JKWHM3NTc3MDZHM0IybXFzRnJZM3hWWkZKdmszbjVWcUdRRUhOYmk1QWdicm5tOUdEbDhVLXFCMVZBUl8xVmtXekdzZDFqa1lza3pFeFFaR0VpblBuSnBGX0lSX0xR?oc=5",
+    "published": "2026-12-24T08:00:00+00:00",
+    "snippet": "FPL tips for 2026/27: The Ultimate Guide to Gameweek 17 Fantasy Football Hub"
+   },
+   {
+    "title": "FPL GW17 Tips: Boxing Day Captain Picks, Fixtures and Team News",
+    "source": "Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG1oSFRGYnhiSThKOW8zVWNSZFRyZlBzMlVYbTJTR29mSU9wcFRVRzdXSVc4WFFtUThIMmd2Z3UwZ2NYcG4wN2xxdElwQzBhQkt0dmxOZWNjWlB6SWdXSVJ3bTQ3V0hyeFFVWmZDcU1RQlRxUjFfOHJaQlB2ZnU5UWZJVVhzM1lW?oc=5",
+    "published": "2026-12-25T02:45:00+00:00",
+    "snippet": "FPL GW17 Tips: Boxing Day Captain Picks, Fixtures and Team News Yahoo Sports"
+   }
+  ],
+  "fan views": [
+   {
+    "title": "The 2026 This Is Anfield Christmas Quiz – Test your LFC knowledge!",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFlBSXQ3Q1VfSVZSQjRDMFV1TlVuWmRLeWJUb0ZwY2Q2TE1uSkdMM3V6LUIzMUtXSFc4Y2w2TFdvdFg1TXNLS2w5NEFhRHBCZmJkYlRHaEduSW1xMllLbjg3ZFp3QkhOekVuZDRWd04tSkFsUXB6WXkyZU9fZVNjbHVJYWFtVlZMU3htb1NJWWx6dw?oc=5",
+    "published": "2026-12-25T07:03:30+00:00",
+    "snippet": "The 2026 This Is Anfield Christmas Quiz – Test your LFC knowledge! This Is Anfield"
+   },
+   {
+    "title": "Virgil Van Dijk Makes Emotional Pledge to Join Fans on the Kop",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0dWYm9yTnNhTFhhR1prb1JERGlGN296MDlfVEt4ZEQ4d2djckNzUDI4QUFING9nNnd2UkwzZ0pvNl95QXRwZFJGY3plUzlkS01UMkhBT2I2LWt1TFVOLXhIcHRzZUlzY1hvajZCcUMxX2NJOWhYMk41Skljak51Q0hZbDBXNGhYLWNmcTY1Z2w5SmJWY1E?oc=5",
+    "published": "2026-12-24T17:03:50+00:00",
+    "snippet": "Virgil Van Dijk Makes Emotional Pledge to Join Fans on the Kop This Is Anfield"
+   },
+   {
+    "title": "Hull’s season is “beyond a dream” – Fans back win over 6/10 Liverpool!",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmI5UHdLWmlvQy1fQ2daWE9RQzZsN3J0aWJ1dzZVN1h4ajdLajFTS1JIM0Nyb1MtNk1XR01kR3p3WG5KUG14MU10enItRHdWYzJkSy00X2JEMnlmVGZfOFZVa0lJWWFQVEdZX1QxU25qUWdzekZmY3ptbUZWeU9oVXVLamxQR25qUk1VRHppcGUyTTR6dlFQTXpiczNTd0NUT0JreQ?oc=5",
+    "published": "2026-12-24T10:03:47+00:00",
+    "snippet": "Hull’s season is “beyond a dream” – Fans back win over 6/10 Liverpool! This Is Anfield"
+   },
+   {
+    "title": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2dlQWJZNWp0ZjJSbHdVR3dGODdoRTgzTXhZdEZmRHM5ckJiRjBfa2VHMFF6Vjc5NHd6dEdWY1dFZWhlcTZwNUVrNFh6LTRjcnlvcTBETEtLWVZhUmxmUGZJT1JjQ3FDUDFGWU14QV85bDZUbGRCN2hMUDRjamlNM3BrSEk3N0MtZkVmRlBTTXhwYklLQmxDX1p0bw?oc=5",
+    "published": "2026-12-24T16:03:50+00:00",
+    "snippet": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More This Is Anfield"
+   },
+   {
+    "title": "Rio Ngumoha “felt uneasy” at £123m Bradley Barcola signing – but still “happy”",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUwyb3ltWjF4dE1PaTF5Y3Q4U1FqZjRoTERQMHo5Nk43OHBBcFNRX0VsLU1pdGd2VXlGUTB2R1pNM0lVNDJHdjN3bG1udVUya1NaTGdYSDdGRC1ROTFtVEgzTWY3WjBNU3AySW40UUs0c2xRTEVuQlR6elhyU0hYWHZpWjRHTWhDdllV?oc=5",
+    "published": "2026-12-24T10:58:49+00:00",
+    "snippet": "Rio Ngumoha “felt uneasy” at £123m Bradley Barcola signing – but still “happy” This Is Anfield"
+   },
+   {
+    "title": "Andoni Iraola admits Conor Bradley and Hugo Ekitike returns “slower than expected”",
+    "source": "This Is Anfield",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa05sM0VIQ3ZnZ1BiSi1uUlY5bFZ3ZllwYXVaR2dRNmdEelR5b0R1VW9RZkR0ZmJhRjNMNGtOVHEtcjJ4MFNiQnlHUkwtRHI3SFVYSUR1dGt3R3ZQODd2YlVHX2NjZnIxeHVCTmJCdVYzRWNlaXhCYUx4UElBREh2M21ESjFmT3hBcTNaU29SSVUtTE41eTZrVXNhOG1LRnJyRkE?oc=5",
+    "published": "2026-12-23T14:58:27+00:00",
+    "snippet": "Andoni Iraola admits Conor Bradley and Hugo Ekitike returns “slower than expected” This Is Anfield"
+   }
+  ]
+ },
+ "feeds": {
+  "BBC Sport": 25,
+  "The Guardian": 20
+ },
+ "counts": {
+  "players": 28,
+  "clubs": 12,
+  "headlines": 280
+ }
+}
