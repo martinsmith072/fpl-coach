@@ -19,6 +19,14 @@
   {"gw": 17, "type": "transfer", "by": "contrarian", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 3},
   {"gw": 17, "type": "transfer", "by": "coach", "chose": "Wirtz", "over": "Rayan", "weeks": 5, "why": "slight lean over Schade > Ødegaard"},
   {"gw": 17, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Wirtz", "why": "rest possible, not reported"},
-  {"gw": 17, "type": "lineup", "by": "owner", "chose": "Raya", "over": "Trafford", "why": "easier fixture; coach had Trafford first"}
+  {"gw": 17, "type": "lineup", "by": "owner", "chose": "Raya", "over": "Trafford", "why": "easier fixture; coach had Trafford first"},
+  {"gw": 18, "type": "transfer", "by": "bookie", "chose": "Mbeumo", "over": "Wirtz", "weeks": 3},
+  {"gw": 18, "type": "hold", "by": "scout", "chose": "Wirtz", "over": "Ødegaard", "weeks": 3},
+  {"gw": 18, "type": "transfer", "by": "analyst", "chose": "Ødegaard", "over": "Wirtz", "weeks": 3},
+  {"gw": 18, "type": "hold", "by": "planner", "chose": "Wirtz", "over": "Ødegaard", "weeks": 3},
+  {"gw": 18, "type": "transfer", "by": "contrarian", "chose": "Ndoye", "over": "Schade", "weeks": 3},
+  {"gw": 18, "type": "hold", "by": "coach", "chose": "Wirtz", "over": "Ødegaard", "weeks": 3, "why": "ill, not dropped; save the transfer"},
+  {"gw": 18, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Barnes", "why": "rest hinted, not reported"},
+  {"gw": 18, "type": "captain", "by": "contrarian", "chose": "Barnes", "over": "Haaland", "why": "rest risk after the deadline"}
  ]
 }

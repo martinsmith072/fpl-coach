@@ -1,57 +1,53 @@
 {
- "gameweek": 17,
- "generated_at": "2026-12-25T17:12:19Z",
- "summary": "Maresca says Haaland can't play every game over Christmas but hasn't said which one he'll miss; most previews expect him to start at Newcastle. Rayan is widely predicted to be back in Bournemouth's line-up, so his place is less lost than it looked. Several Liverpool players have been ill, but no report names Wirtz.",
+ "gameweek": 18,
+ "generated_at": "2026-12-29T13:12:11Z",
+ "summary": "Maresca says City need to think about resting players, so Haaland at Everton is a real doubt, though most predicted line-ups include him. Wirtz was benched at Hull because of illness and is expected back at Villa.",
  "captain": {
   "pick": "Haaland",
-  "alternative": "Wirtz",
-  "reason": "Still the top projection (5.8) with an 80% chance of starting built in; Wirtz as vice covers a full rest."
+  "alternative": "Barnes",
+  "reason": "Projected 5.9 to Barnes's 5.4 with a 25% chance of being rested already counted; Barnes as vice covers a full rest."
  },
  "players": [
   {
    "id": 411,
    "name": "Haaland",
-   "start_chance": 80,
+   "start_chance": 75,
    "confidence": "medium",
-   "verdict": "Maresca says it's impossible for him to play every festive game, without naming the one he'll miss. Most previews still have him starting at Newcastle.",
+   "verdict": "Maresca says City 'need to think about resting players' but hasn't named Haaland as out. He was missing from some training footage, then City posted a picture of him training. Most predicted line-ups have him starting.",
    "sources": [
     {
-     "title": "Maresca issues Haaland fitness warning ahead of Newcastle",
-     "source": "Yahoo Sports",
-     "link": "https://sports.yahoo.com/soccer/articles/enzo-maresca-issues-erling-haaland-115000238.html"
+     "title": "Haaland could be rested for Everton clash, Maresca hints",
+     "source": "Brit Brief",
+     "link": "https://britbrief.co.uk/sports/football/haaland-could-be-rested-for-man-citys-everton-clash.html"
     },
     {
-     "title": "Haaland's starting berth in question",
-     "source": "Sports Mole",
-     "link": "https://www.sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html"
-    }
-   ]
-  },
-  {
-   "id": 67,
-   "name": "Rayan",
-   "start_chance": 70,
-   "confidence": "low",
-   "verdict": "Benched against Coventry, but several predicted line-ups have him starting at Spurs. His manager's view wasn't found.",
-   "sources": [
+     "title": "Man City ease Haaland injury fears",
+     "source": "Brit Brief",
+     "link": "https://britbrief.co.uk/sports/football/man-city-ease-haaland-injury-fears-before-everton-clash.html"
+    },
     {
-     "title": "Predicted XIs: Spurs v Bournemouth",
-     "source": "Sports Mole",
-     "link": "https://sportsmole.co.uk/football/spurs/injury-news/team-news/spurs-vs-bournemouth-injury-suspension-list-predicted-xis_611721.html"
+     "title": "Everton vs. Man City predicted lineups",
+     "source": "Sports Illustrated",
+     "link": "https://www.si.com/soccer/everton-vs-man-city-predicted-lineups-premier-league-12-29-26"
     }
    ]
   },
   {
-   "id": 362,
-   "name": "Jacquet",
+   "id": 366,
+   "name": "Wirtz",
    "start_chance": 80,
-   "confidence": "low",
-   "verdict": "One of several Liverpool players his manager said had been ill this week.",
+   "confidence": "medium",
+   "verdict": "Benched at Hull because he had been ill, not dropped. Predicted to return at Villa on Wednesday.",
    "sources": [
     {
-     "title": "Iraola reveals squad struck by illness",
-     "source": "Click Liverpool",
-     "link": "https://www.clickliverpool.com/sport/liverpool-fc/70207-iraola-reveals-liverpool-squad-illness-bout/"
+     "title": "Liverpool XI vs Aston Villa: team news",
+     "source": "Brit Brief",
+     "link": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html"
+    },
+    {
+     "title": "Why Barcola, Gakpo and Wirtz weren't starting v Hull",
+     "source": "Empire of the Kop",
+     "link": "https://www.empireofthekop.com/2026/12/26/why-barcola-gakpo-wirtz-arent-in-liverpool-starting-xi-v-hull/"
     }
    ]
   }
@@ -60,57 +56,64 @@
  "panel": {
   "633619": {
    "chair": {
-    "summary": "Close, but Wirtz stays. The Scout is right that Schade is the worse player to own, but both he and Rayan would be on our bench, and Wirtz is the better player to add to the starting XI. Haaland stays captain because the rest is a possibility, not a report.",
-    "move": "Rayan → Wirtz",
-    "captain": "Haaland, vice Wirtz",
+    "summary": "The Scout wins: Wirtz missed out through illness, so the projected gain from selling him rests on a start chance the model has marked down too far. Saving the transfer keeps options open for GW19. Haaland stays captain because he still leads Barnes with the rest risk counted.",
+    "move": "Hold, save the transfer",
+    "captain": "Haaland, vice Barnes",
     "confidence": 60,
-    "expected_gain": "+6.0 projected over 5 gameweeks; expect about 2",
-    "downside": "Rayan may start again, and only £0.4m is left",
-    "alternative": "Schade → Ødegaard, leaving £1.2m",
-    "verdict": "act"
+    "expected_gain": "None this week; two free transfers for GW19",
+    "downside": "Wirtz may be left out again, and Haaland could come on late as captain",
+    "alternative": "Wirtz → Ødegaard, leaving £1.7m",
+    "verdict": "wait"
    },
    "roles": {
     "bookie": {
-     "opinion": "Liverpool are priced for 2.1 goals at Hull, down from my 2.4 estimate but still among the three highest, and we own nobody there. Arsenal (2.2) are the only side rated higher, and we have just Raya.",
-     "transfer": "Rayan → Wirtz",
-     "captain": "Haaland (vice Wirtz)",
-     "confidence": 65,
-     "change_my_mind": "Liverpool drifting below 2 goals by the morning"
+     "opinion": "Manchester United (1.98 goals) and Arsenal (1.99) are at the top of the market with City (2.05), and we have no attacker from the first two. Mbeumo is at home to Sunderland.",
+     "transfer": "Wirtz → Mbeumo",
+     "captain": "Haaland (vice Barnes)",
+     "confidence": 55,
+     "change_my_mind": "United drifting below 1.7 goals"
     },
     "scout": {
-     "opinion": "I was too quick to write Rayan off: most previews have him starting at Spurs. Schade is the one who isn't playing, with five substitute-length appearances in six. Sell him instead.",
-     "transfer": "Schade → Ødegaard",
-     "captain": "Haaland",
-     "confidence": 60,
-     "change_my_mind": "Schade named in reliable predicted line-ups, or a knock to Ødegaard"
-    },
-    "analyst": {
-     "opinion": "Wirtz creates more than Ødegaard: 0.73 expected goals and assists per 90 against 0.49. That matters more than which bench player we sell.",
-     "transfer": "Rayan → Wirtz",
+     "opinion": "Wirtz was ill, not dropped, and is predicted to start at Villa. Selling a regular over one illness is how you waste a transfer.",
+     "transfer": "Hold",
      "captain": "Haaland",
      "confidence": 65,
-     "change_my_mind": "Haaland's chance of starting falling below about two in three"
+     "change_my_mind": "A report that Wirtz is still ill"
+    },
+    "analyst": {
+     "opinion": "Wirtz to Ødegaard is the biggest single gain on the board at +4.3 over five weeks, though part of that is Wirtz's illness being read as a lost place.",
+     "transfer": "Wirtz → Ødegaard",
+     "captain": "Haaland",
+     "confidence": 50,
+     "change_my_mind": "Wirtz's start chance going back above 90%"
     },
     "planner": {
-     "opinion": "Wirtz now, N.Jackson → Calvert-Lewin next. N.Jackson's price is falling and Calvert-Lewin's rising, so that second step shouldn't wait beyond GW18.",
-     "transfer": "Rayan → Wirtz",
+     "opinion": "Nothing here beats having two free transfers and a Wildcard that expires in GW19. Decide on Friday with more information.",
+     "transfer": "Hold",
      "captain": "Haaland",
-     "confidence": 60,
-     "change_my_mind": "The price gap between N.Jackson and Calvert-Lewin closing"
+     "confidence": 65,
+     "change_my_mind": "An injury to a starter before the deadline"
     },
     "contrarian": {
-     "opinion": "City don't kick off until 20:00, nine hours after the deadline, and their manager is openly planning to rest Haaland. Captain Wirtz at Hull. And upgrade Barry, who has just been told off by his manager, before a bench player.",
-     "transfer": "Barry → Calvert-Lewin",
-     "captain": "Wirtz if we buy him, otherwise Haaland",
-     "confidence": 45,
-     "change_my_mind": "Maresca saying plainly that Haaland starts"
+     "opinion": "City's line-up comes out after the deadline and their manager is openly talking about resting players. Barnes is at home, on penalties and starts every week. Captain him.",
+     "transfer": "Schade → Ndoye",
+     "captain": "Barnes",
+     "confidence": 50,
+     "change_my_mind": "A reliable report that Haaland starts"
     }
+   },
+   "review": {
+    "gw": 17,
+    "recommended": "Rayan → Wirtz, captain Haaland, Raya in goal",
+    "happened": "67 points against an average of about 60. Haaland's 24 as captain made the week; Wirtz scored 1 from the bench, Rayan 2.",
+    "process": "sound",
+    "lesson": "Reported illness in a squad is a warning about every player in it, even those not named."
    }
   },
   "258412": {
    "chair": {
-    "summary": "Kelleher is suspended, so Raya starts. Calvert-Lewin is on penalties and creating far more than Evanilson. Jacquet has been ill, so keep Muharemović first on the bench.",
-    "move": "Evanilson → Calvert-Lewin",
+    "summary": "Two free transfers, and both sales are weak spots: Evanilson has lost minutes and Rogers is creating little. Haaland was benched last week and must start.",
+    "move": "Evanilson → Calvert-Lewin and Rogers → Gibbs-White",
     "captain": "Haaland, vice Barnes",
     "confidence": 60,
     "verdict": "act"
