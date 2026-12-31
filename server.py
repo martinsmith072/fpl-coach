@@ -177,6 +177,7 @@ def load_team(team_id: int) -> Dict[str, Any]:
     squad = [p["element"] for p in picks.get("picks") or []]
     try:
         core = core_insights.load(bootstrap)
+        core_insights.fill_from_fpl(core, bootstrap, lambda gw: fpl_get(f"/event/{gw}/live/", ttl=300))
         if not core["team_matches"]:
             core = None
     except Exception:  # the extra data is a bonus; never fail the page over it

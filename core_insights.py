@@ -17,7 +17,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import defaultdict
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional
 
 RAW = "https://raw.githubusercontent.com/olbauday/FPL-Core-Insights/main/data"
 UA = "FPL-Coach/1.2 (personal use)"
@@ -93,11 +93,13 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
     team_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
     player_matches: Dict[int, List[Dict[str, Any]]] = defaultdict(list)
     kickoff: Dict[str, str] = {}
+    unscored: List[Dict[str, Any]] = []  # finished games whose player stats aren't published yet
     loaded = 0
     for gw, matches, pms in results:
         if not matches:
             continue
         loaded += 1
+        covered = {r.get("match_id") for r in pms or []}
         for m in matches:
             if m.get("tournament") != "prem" or str(m.get("finished")).lower() != "true":
                 continue
@@ -110,6 +112,8 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
             hs, as_ = _f(m.get("home_score")), _f(m.get("away_score"))
             ko = m.get("kickoff_time") or ""
             kickoff[m["match_id"]] = ko
+            if m["match_id"] not in covered:
+                unscored.append({"gw": gw, "match_id": m["match_id"], "kickoff": ko, "teams": (h, a)})
             team_matches[h].append({"gw": gw, "kickoff": ko, "home": True, "opp": a, "xgf": hx, "xga": ax, "gf": hs, "ga": as_})
             team_matches[a].append({"gw": gw, "kickoff": ko, "home": False, "opp": h, "xgf": ax, "xga": hx, "gf": as_, "ga": hs})
         for r in pms or []:
@@ -158,10 +162,37 @@ def load(bootstrap: Dict[str, Any], workers: int = 6) -> Dict[str, Any]:
                         break
     for lst in list(team_matches.values()) + list(player_matches.values()):
         lst.sort(key=lambda x: (x["gw"], x["kickoff"]))
-    return {"team_matches": dict(team_matches), "player_matches": dict(player_matches),
+    return {"team_matches": dict(team_matches), "player_matches": dict(player_matches), "unscored": unscored,
             "euro": {k: sorted(set(v)) for k, v in euro.items()},
             "cups": {k: sorted(v, key=lambda x: x["kickoff"]) for k, v in cups.items()},
             "gameweeks_loaded": loaded, "gameweeks_expected": len(gws), "season": season}
+
+
+def fill_from_fpl(core: Dict[str, Any], bootstrap: Dict[str, Any], live: Callable[[int], Dict[str, Any]]) -> None:
+    """Add player lines from FPL's live data for finished games the source hasn't published player stats for.
+
+    Results arrive before player stats. Without this, everyone in those games counts as having missed them.
+    """
+    team_of = {p["id"]: (p.get("team"), p.get("element_type")) for p in bootstrap.get("elements") or []}
+    todo, core["unscored"] = core.get("unscored") or [], []
+    for gw in sorted({g["gw"] for g in todo}):
+        games = {t: g for g in todo if g["gw"] == gw for t in g["teams"]}
+        try:
+            stats = {e["id"]: e["stats"] for e in live(gw)["elements"]}
+        except Exception:
+            stats = {}
+        for pid, s in stats.items():
+            g = games.get(team_of.get(pid, (None, None))[0])
+            if not g or not _f(s.get("minutes")):
+                continue
+            core["player_matches"].setdefault(pid, []).append({
+                "gw": gw, "match_id": g["match_id"], "kickoff": g["kickoff"], "minutes": _f(s.get("minutes")),
+                "started": _f(s.get("starts")) > 0, "xg": _f(s.get("expected_goals")), "xa": _f(s.get("expected_assists")),
+                "shots": 0.0, "box_touches": 0.0, "defcon": _f(s.get("defensive_contribution")),
+            })
+            core["player_matches"][pid].sort(key=lambda x: (x["gw"], x["kickoff"]))
+        if not stats:  # no data either way: drop these games from the minutes record rather than count them as missed
+            core["unscored"] += [g for g in todo if g["gw"] == gw]
 
 
 def recent_summary(core: Optional[Dict[str, Any]], pid: int, n: int = RECENT_MATCHES,
@@ -175,8 +206,10 @@ def recent_summary(core: Optional[Dict[str, Any]], pid: int, n: int = RECENT_MAT
     last = ms[-n:]
     mins = sum(m["minutes"] for m in last)
     started = {m["gw"]: int(m["started"]) for m in ms}
+    unknown = {(g["gw"], t) for g in core.get("unscored") or [] for t in g["teams"]}
     # Every team game since the player's first appearance; games they missed completely count as 0.
-    team_gws = sorted({m["gw"] for m in (core.get("team_matches") or {}).get(team, []) if m["gw"] >= ms[0]["gw"]})
+    team_gws = sorted({m["gw"] for m in (core.get("team_matches") or {}).get(team, [])
+                       if m["gw"] >= ms[0]["gw"] and (m["gw"], team) not in unknown})
     return {
         "apps": [int(m["started"]) for m in ms],
         "all_games": [started.get(g, 0) for g in team_gws] or [int(m["started"]) for m in ms],

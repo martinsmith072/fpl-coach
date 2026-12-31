@@ -107,3 +107,9 @@ evidence.
 - **Decision:** none added. Chances created is the only candidate: a small gain, one of many comparisons, and no reliable
   improvement in the top 15 picks (+0.13 points, standard error 0.16). Test it again after GW25.
 - **StatsBomb open data:** no current Premier League season (only 2003/04 and 2015/16), so not usable.
+
+### Bug fix: missing player stats no longer count as missed games (GW19)
+- FPL-Core-Insights publishes results before player stats. Everyone who played on 30 December was treated as having missed that
+  game, so regulars dropped to about 78% to start (one fell to 49%) and the best XI for 633619 read 57.1 instead of 61.9.
+- `core_insights.fill_from_fpl` now fills those games from FPL's live data. If that is unavailable, the game is ignored.
+- No model settings changed. Reports run within about a day of a match before this fix may have been affected.
