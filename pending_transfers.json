@@ -1,25 +1,53 @@
 {
  "_help": "Transfers you've already made for the next gameweek. FPL only shows them publicly after the deadline, so list them here to see updated advice now. Use player names as shown in FPL (add the club if two players share a name, e.g. \"Palmer (CHE)\"). Entries for an old gameweek are ignored automatically.",
  "633619": {
-  "gameweek": 17,
+  "gameweek": 19,
   "moves": [
    {
-    "out": "Rayan",
-    "in": "Wirtz"
+    "out": "Trafford",
+    "in": "Steele"
+   },
+   {
+    "out": "Hill",
+    "in": "Elvedi"
+   },
+   {
+    "out": "Kayode",
+    "in": "Diop"
+   },
+   {
+    "out": "Muharemović",
+    "in": "Thomas (COV)"
+   },
+   {
+    "out": "Groß",
+    "in": "Szoboszlai"
+   },
+   {
+    "out": "Schade",
+    "in": "B.Fernandes"
+   },
+   {
+    "out": "Barry",
+    "in": "Calvert-Lewin"
+   },
+   {
+    "out": "N.Jackson",
+    "in": "Walle Egeli"
    }
   ],
   "starting": [
    "Raya",
-   "Hill",
    "De Cuyper",
    "Vuskovic",
-   "Groß",
+   "Elvedi",
    "Gibbs-White",
-   "Barnes",
    "Wirtz",
+   "Szoboszlai",
+   "B.Fernandes",
+   "Barnes",
    "Haaland",
-   "Barry",
-   "N.Jackson"
+   "Calvert-Lewin"
   ],
   "captain": "Haaland",
   "vice": "Wirtz"

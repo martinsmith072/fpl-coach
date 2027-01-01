@@ -34,10 +34,14 @@
   {"gw": 19, "type": "transfer", "by": "planner", "chose": "Silva", "over": "Muharemović", "weeks": 3},
   {"gw": 19, "type": "hold", "by": "contrarian", "chose": "Raya", "over": "Kinsky", "weeks": 3},
   {"gw": 19, "type": "transfer", "by": "coach", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 5, "why": "light Wildcard"},
-  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Ødegaard", "over": "Schade", "weeks": 5, "why": "light Wildcard"},
-  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Silva", "over": "Muharemović", "weeks": 5, "why": "light Wildcard"},
-  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Hume", "over": "Kayode", "weeks": 5, "why": "light Wildcard"},
-  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Kinsky", "over": "Raya", "weeks": 5, "why": "light Wildcard"},
-  {"gw": 19, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Gibbs-White"}
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Ødegaard", "over": "Schade", "weeks": 5, "why": "first advice, not played"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Silva", "over": "Muharemović", "weeks": 5, "why": "first advice, not played"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Hume", "over": "Kayode", "weeks": 5, "why": "first advice, not played"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Kinsky", "over": "Raya", "weeks": 5, "why": "first advice, not played"},
+  {"gw": 19, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Gibbs-White"},
+  {"gw": 19, "type": "transfer", "by": "final", "chose": "B.Fernandes", "over": "Schade", "weeks": 5, "why": "Wildcard as played"},
+  {"gw": 19, "type": "transfer", "by": "final", "chose": "Szoboszlai", "over": "Groß", "weeks": 5, "why": "Wildcard as played"},
+  {"gw": 19, "type": "transfer", "by": "final", "chose": "Elvedi", "over": "Hill", "weeks": 5, "why": "Wildcard as played"},
+  {"gw": 19, "type": "hold", "by": "final", "chose": "Vuskovic", "over": "Silva", "weeks": 5, "why": "Wildcard as played"}
  ]
 }
