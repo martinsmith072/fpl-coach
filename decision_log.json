@@ -27,6 +27,17 @@
   {"gw": 18, "type": "transfer", "by": "contrarian", "chose": "Ndoye", "over": "Schade", "weeks": 3},
   {"gw": 18, "type": "hold", "by": "coach", "chose": "Wirtz", "over": "Ødegaard", "weeks": 3, "why": "ill, not dropped; save the transfer"},
   {"gw": 18, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Barnes", "why": "rest hinted, not reported"},
-  {"gw": 18, "type": "captain", "by": "contrarian", "chose": "Barnes", "over": "Haaland", "why": "rest risk after the deadline"}
+  {"gw": 18, "type": "captain", "by": "contrarian", "chose": "Barnes", "over": "Haaland", "why": "rest risk after the deadline"},
+  {"gw": 19, "type": "transfer", "by": "bookie", "chose": "Ødegaard", "over": "Schade", "weeks": 3},
+  {"gw": 19, "type": "transfer", "by": "scout", "chose": "Hume", "over": "Kayode", "weeks": 3},
+  {"gw": 19, "type": "transfer", "by": "analyst", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 3},
+  {"gw": 19, "type": "transfer", "by": "planner", "chose": "Silva", "over": "Muharemović", "weeks": 3},
+  {"gw": 19, "type": "hold", "by": "contrarian", "chose": "Raya", "over": "Kinsky", "weeks": 3},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Calvert-Lewin", "over": "Barry", "weeks": 5, "why": "light Wildcard"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Ødegaard", "over": "Schade", "weeks": 5, "why": "light Wildcard"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Silva", "over": "Muharemović", "weeks": 5, "why": "light Wildcard"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Hume", "over": "Kayode", "weeks": 5, "why": "light Wildcard"},
+  {"gw": 19, "type": "transfer", "by": "coach", "chose": "Kinsky", "over": "Raya", "weeks": 5, "why": "light Wildcard"},
+  {"gw": 19, "type": "captain", "by": "coach", "chose": "Haaland", "over": "Gibbs-White"}
  ]
 }

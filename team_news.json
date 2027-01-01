@@ -1,53 +1,66 @@
 {
- "gameweek": 18,
- "generated_at": "2026-12-29T13:12:11Z",
- "summary": "Maresca says City need to think about resting players, so Haaland at Everton is a real doubt, though most predicted line-ups include him. Wirtz was benched at Hull because of illness and is expected back at Villa.",
+ "gameweek": 19,
+ "generated_at": "2027-01-01T13:11:21Z",
+ "summary": "Maresca says Haaland has had time to recover and he is expected to start against Spurs. Barry was rested on Tuesday and his manager has been openly critical. Hill needs assessing after a head clash but has no concussion.",
  "captain": {
   "pick": "Haaland",
-  "alternative": "Barnes",
-  "reason": "Projected 5.9 to Barnes's 5.4 with a 25% chance of being rested already counted; Barnes as vice covers a full rest."
+  "alternative": "Gibbs-White",
+  "reason": "Top projection at 6.5, at home to Spurs, with any rest more likely in the FA Cup."
  },
  "players": [
   {
    "id": 411,
    "name": "Haaland",
-   "start_chance": 75,
-   "confidence": "medium",
-   "verdict": "Maresca says City 'need to think about resting players' but hasn't named Haaland as out. He was missing from some training footage, then City posted a picture of him training. Most predicted line-ups have him starting.",
+   "start_chance": 95,
+   "confidence": "high",
+   "verdict": "Maresca said he has four days before the next game and time to recover. The rest is more likely in the FA Cup.",
    "sources": [
     {
-     "title": "Haaland could be rested for Everton clash, Maresca hints",
-     "source": "Brit Brief",
-     "link": "https://britbrief.co.uk/sports/football/haaland-could-be-rested-for-man-citys-everton-clash.html"
-    },
-    {
-     "title": "Man City ease Haaland injury fears",
-     "source": "Brit Brief",
-     "link": "https://britbrief.co.uk/sports/football/man-city-ease-haaland-injury-fears-before-everton-clash.html"
-    },
-    {
-     "title": "Everton vs. Man City predicted lineups",
-     "source": "Sports Illustrated",
-     "link": "https://www.si.com/soccer/everton-vs-man-city-predicted-lineups-premier-league-12-29-26"
+     "title": "Maresca expects Haaland to start against Tottenham",
+     "source": "Tribuna",
+     "link": "https://tribuna.com/en/news/2026-12-30-maresca-expects-haaland-to-start-against-tottenham-after-rest-update/"
     }
    ]
   },
   {
-   "id": 366,
-   "name": "Wirtz",
-   "start_chance": 80,
-   "confidence": "medium",
-   "verdict": "Benched at Hull because he had been ill, not dropped. Predicted to return at Villa on Wednesday.",
+   "id": 60,
+   "name": "Hill",
+   "start_chance": 60,
+   "confidence": "high",
+   "verdict": "No concussion, but his manager says he needs some assessment before Villa.",
    "sources": [
     {
-     "title": "Liverpool XI vs Aston Villa: team news",
-     "source": "Brit Brief",
-     "link": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html"
-    },
+     "title": "Rose provides James Hill injury update",
+     "source": "Khel Now",
+     "link": "https://khelnow.com/football/james-hill-injury-update-bournemouth-vs-aston-villa-202612"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "name": "Barry",
+   "start_chance": 70,
+   "confidence": "low",
+   "verdict": "Came on for the last few minutes against City after being rested. Predicted to return at Leeds.",
+   "sources": [
     {
-     "title": "Why Barcola, Gakpo and Wirtz weren't starting v Hull",
-     "source": "Empire of the Kop",
-     "link": "https://www.empireofthekop.com/2026/12/26/why-barcola-gakpo-wirtz-arent-in-liverpool-starting-xi-v-hull/"
+     "title": "Leeds vs Everton line-ups and team news",
+     "source": "The False 9",
+     "link": "https://thefalse9.com/2026/12/leeds-vs-everton-lineups-team-news-okafor-grealish-1-january.html"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Ødegaard",
+   "start_chance": 85,
+   "confidence": "low",
+   "verdict": "In most predicted line-ups, though Arsenal are expected to rotate a little.",
+   "sources": [
+    {
+     "title": "Predicted Arsenal XI vs Ipswich",
+     "source": "Sports Mole",
+     "link": "https://www.sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html"
     }
    ]
   }
@@ -56,65 +69,65 @@
  "panel": {
   "633619": {
    "chair": {
-    "summary": "The Scout wins: Wirtz missed out through illness, so the projected gain from selling him rests on a start chance the model has marked down too far. Saving the transfer keeps options open for GW19. Haaland stays captain because he still leads Barnes with the rest risk counted.",
-    "move": "Hold, save the transfer",
-    "captain": "Haaland, vice Barnes",
-    "confidence": 60,
-    "expected_gain": "None this week; two free transfers for GW19",
-    "downside": "Wirtz may be left out again, and Haaland could come on late as captain",
-    "alternative": "Wirtz → Ødegaard, leaving £1.7m",
-    "verdict": "wait"
+    "summary": "The Scout and Planner win: the Wildcard lapses tonight and clears two players who aren't regulars. Five changes is enough. The Contrarian has a fair point on Raya this week, but the money improves the outfield for five weeks.",
+    "move": "Wildcard, five changes: Barry, Schade, Muharemović, Kayode and Raya out; Calvert-Lewin, Ødegaard, Silva, Hume and Kinsky in",
+    "captain": "Haaland, vice Gibbs-White",
+    "confidence": 65,
+    "expected_gain": "+17 projected over 5 gameweeks; expect about 5-6",
+    "downside": "Raya has a 52% clean sheet chance against Ipswich and would be gone",
+    "alternative": "No chip: Barry and Kayode → Calvert-Lewin and Diop",
+    "verdict": "act"
    },
    "roles": {
     "bookie": {
-     "opinion": "Manchester United (1.98 goals) and Arsenal (1.99) are at the top of the market with City (2.05), and we have no attacker from the first two. Mbeumo is at home to Sunderland.",
-     "transfer": "Wirtz → Mbeumo",
-     "captain": "Haaland (vice Barnes)",
-     "confidence": 55,
-     "change_my_mind": "United drifting below 1.7 goals"
+     "opinion": "Arsenal are priced for 2.75 goals against Ipswich and our only Arsenal player is a goalkeeper. Get an attacker.",
+     "transfer": "Schade → Ødegaard",
+     "captain": "Haaland",
+     "confidence": 65,
+     "change_my_mind": "Arsenal drifting below 2.3 goals"
     },
     "scout": {
-     "opinion": "Wirtz was ill, not dropped, and is predicted to start at Villa. Selling a regular over one illness is how you waste a transfer.",
-     "transfer": "Hold",
+     "opinion": "Hume plays 90 minutes every week and has been involved in goals in each of his last four. Kayode is a bench player with harder games ahead.",
+     "transfer": "Kayode → Hume",
      "captain": "Haaland",
      "confidence": 65,
-     "change_my_mind": "A report that Wirtz is still ill"
+     "change_my_mind": "A booking or knock for Hume: he is one card from a ban"
     },
     "analyst": {
-     "opinion": "Wirtz to Ødegaard is the biggest single gain on the board at +4.3 over five weeks, though part of that is Wirtz's illness being read as a lost place.",
-     "transfer": "Wirtz → Ødegaard",
+     "opinion": "Calvert-Lewin takes Leeds' penalties and is projected 5.5 this week against Barry's 2.6. It is the biggest gap in the squad.",
+     "transfer": "Barry → Calvert-Lewin",
      "captain": "Haaland",
-     "confidence": 50,
-     "change_my_mind": "Wirtz's start chance going back above 90%"
+     "confidence": 70,
+     "change_my_mind": "Calvert-Lewin missing from tonight's squad news"
     },
     "planner": {
-     "opinion": "Nothing here beats having two free transfers and a Wildcard that expires in GW19. Decide on Friday with more information.",
-     "transfer": "Hold",
+     "opinion": "The chip is gone after tonight. Leeds face City, Spurs and Chelsea next, while Bournemouth's run is kinder.",
+     "transfer": "Muharemović → Silva",
      "captain": "Haaland",
      "confidence": 65,
-     "change_my_mind": "An injury to a starter before the deadline"
+     "change_my_mind": "A change to Bournemouth's back line"
     },
     "contrarian": {
-     "opinion": "City's line-up comes out after the deadline and their manager is openly talking about resting players. Barnes is at home, on penalties and starts every week. Captain him.",
-     "transfer": "Schade → Ndoye",
-     "captain": "Barnes",
-     "confidence": 50,
-     "change_my_mind": "A reliable report that Haaland starts"
+     "opinion": "Selling Raya the day before Ipswich at home is upside down: 52% for a clean sheet against Trafford's 39%. Keep him and start him.",
+     "transfer": "Hold (keep Raya)",
+     "captain": "Haaland",
+     "confidence": 45,
+     "change_my_mind": "Raya being rested"
     }
    },
    "review": {
-    "gw": 17,
-    "recommended": "Rayan → Wirtz, captain Haaland, Raya in goal",
-    "happened": "67 points against an average of about 60. Haaland's 24 as captain made the week; Wirtz scored 1 from the bench, Rayan 2.",
+    "gw": 18,
+    "recommended": "Hold, captain Haaland",
+    "happened": "60 points against an average of about 56. Wirtz scored 16 and Barnes 15, but Haaland managed 2 before doubling. The Free Hit suggested late wasn't entered before the deadline.",
     "process": "sound",
-    "lesson": "Reported illness in a squad is a warning about every player in it, even those not named."
+    "lesson": "Settle the chip question a day early, not in the last few hours."
    }
   },
   "258412": {
    "chair": {
-    "summary": "Two free transfers, and both sales are weak spots: Evanilson has lost minutes and Rogers is creating little. Haaland was benched last week and must start.",
-    "move": "Evanilson → Calvert-Lewin and Rogers → Gibbs-White",
-    "captain": "Haaland, vice Barnes",
+    "summary": "Three free transfers and three players worth moving on: Rogers creates little, Evanilson is losing minutes and O.Dango was off after 17 minutes.",
+    "move": "Rogers → Gibbs-White, Evanilson → Calvert-Lewin, O.Dango → Ødegaard",
+    "captain": "Haaland, vice Gibbs-White",
     "confidence": 60,
     "verdict": "act"
    }
